@@ -122,11 +122,11 @@ describe('Smogon', () => {
         .toBe('Utility');
 
       expect((await smogon.sets(gen(9), 'Garchomp', 'championsvgc2026' as ID))[0].name)
-        .toBe('Fast Attacker');
+        .toBe('Choice Scarf Attacker');
       expect((await smogon.sets(gen(9), 'Garchomp', 'championsvgc2026regfoo' as ID))[0].name)
-        .toBe('Fast Attacker');
+        .toBe('Choice Scarf Attacker');
       expect((await smogon.sets(gen(9), 'Garchomp', 'gen9championsvgc2026regfoo' as ID))[0].name)
-        .toBe('Fast Attacker');
+        .toBe('Choice Scarf Attacker');
       expect((await smogon.sets(gen(9), 'Garchomp', 'championsou' as ID))[0].name)
         .toBe('Mixed Life Orb');
       expect((await smogon.sets(gen(9), 'Garchomp', 'gen9championsou' as ID))[0].name)
