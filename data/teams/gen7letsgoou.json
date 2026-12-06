@@ -1,50 +1,110 @@
 [
   {
-    "name": "Wishkiller",
-    "author": "Hayburner",
+    "name": "Aero + Mie",
+    "author": "Eve",
     "data": [
-      {"species": "Venusaur", "gender": "M", "item": "Venusaurite", "level": 50, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Leech Seed", "Mega Drain", "Sleep Powder", "Sludge Bomb"], "evs": {"hp": 252, "atk": 248, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Chansey", "level": 50, "nature": "Calm", "moves": ["Seismic Toss", "Soft-Boiled", "Teleport", "Thunder Wave"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Melmetal", "level": 50, "nature": "Impish", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Toxic"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Mew", "level": 50, "nature": "Bold", "ivs": {"spe": 23}, "moves": ["Flamethrower", "Psychic", "Roost", "U-turn"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Rhydon", "gender": "M", "level": 50, "nature": "Impish", "moves": ["Earthquake", "Rock Slide", "Stealth Rock", "Toxic"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Zapdos", "level": 50, "nature": "Bold", "moves": ["Roost", "Thunderbolt", "Toxic", "U-turn"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}}
+      {"species": "Aerodactyl", "gender": "M", "nature": "Jolly", "moves": ["Crunch", "Earthquake", "Rock Slide", "Wing Attack"]},
+      {"species": "Melmetal", "nature": "Jolly", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Thunder Wave"]},
+      {"species": "Mew", "nature": "Timid", "moves": ["Psychic", "Roost", "Stealth Rock", "U-turn"]},
+      {"species": "Rhydon", "gender": "M", "nature": "Adamant", "moves": ["Earthquake", "Megahorn", "Rock Slide", "Substitute"]},
+      {"species": "Starmie", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Hydro Pump", "Psychic", "Recover", "Thunderbolt"]},
+      {"species": "Zapdos", "nature": "Timid", "moves": ["Reflect", "Roost", "Thunderbolt", "U-turn"]}
+    ]
+  },
+  {
+    "name": "Aero + NP Mew",
+    "author": "diegoyuhhi",
+    "data": [
+      {"species": "Aerodactyl", "gender": "M", "nature": "Adamant", "moves": ["Crunch", "Earthquake", "Rock Slide", "Wing Attack"]},
+      {"species": "Clefable", "gender": "M", "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Fire Blast", "Moonblast", "Stealth Rock", "Thunder Wave"]},
+      {"species": "Dugtrio-Alola", "gender": "M", "nature": "Jolly", "moves": ["Earthquake", "Rock Slide", "Sucker Punch", "Toxic"]},
+      {"species": "Melmetal", "nature": "Jolly", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Thunder Wave"]},
+      {"species": "Mew", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Nasty Plot", "Psychic", "Roost", "Thunderbolt"]},
+      {"species": "Zapdos", "nature": "Timid", "moves": ["Reflect", "Roost", "Thunderbolt", "U-turn"]}
+    ]
+  },
+  {
+    "name": "Stoise + NP Mew",
+    "author": "Lily",
+    "data": [
+      {"species": "Blastoise", "gender": "M", "nature": "Modest", "moves": ["Aqua Jet", "Dark Pulse", "Ice Beam", "Surf"]},
+      {"species": "Clefable", "gender": "M", "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Moonblast", "Stealth Rock", "Thunder Wave"]},
+      {"species": "Dugtrio-Alola", "gender": "M", "nature": "Jolly", "moves": ["Earthquake", "Rock Slide", "Substitute", "Toxic"]},
+      {"species": "Melmetal", "nature": "Jolly", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Thunder Wave"]},
+      {"species": "Mew", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Nasty Plot", "Psychic", "Roost", "Thunderbolt"]},
+      {"species": "Zapdos", "nature": "Timid", "moves": ["Reflect", "Roost", "Thunderbolt", "U-turn"]}
+    ]
+  },
+  {
+    "name": "ScreenSeed Venu + NP Mew",
+    "author": "Sabelette",
+    "data": [
+      {"species": "Clefable", "gender": "M", "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Moonblast", "Stealth Rock", "Toxic"]},
+      {"species": "Melmetal", "nature": "Jolly", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Self-Destruct"]},
+      {"species": "Mew", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Mega Drain", "Nasty Plot", "Psychic"]},
+      {"species": "Starmie", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Hydro Pump", "Psychic", "Recover", "Thunderbolt"]},
+      {"species": "Venusaur", "gender": "M", "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Leech Seed", "Mega Drain", "Reflect", "Sludge Bomb"]},
+      {"species": "Zapdos", "nature": "Timid", "moves": ["Reflect", "Roost", "Thunderbolt", "U-turn"]}
+    ]
+  },
+  {
+    "name": "ZardX Status Spam",
+    "author": "Lily",
+    "data": [
+      {"species": "Charizard", "gender": "M", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dragon Pulse", "Fire Blast", "Roost", "Will-O-Wisp"]},
+      {"species": "Dugtrio-Alola", "gender": "M", "nature": "Jolly", "moves": ["Earthquake", "Rock Slide", "Stealth Rock", "Toxic"]},
+      {"species": "Melmetal", "nature": "Jolly", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Toxic"]},
+      {"species": "Mew", "nature": "Timid", "moves": ["Psychic", "Roost", "U-turn", "Will-O-Wisp"]},
+      {"species": "Starmie", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Psychic", "Recover", "Surf", "Thunderbolt"]},
+      {"species": "Zapdos", "nature": "Timid", "moves": ["Roost", "Thunderbolt", "Toxic", "U-turn"]}
+    ]
+  },
+  {
+    "name": "GyaraVee",
+    "author": "Eve",
+    "data": [
+      {"species": "Eevee-Starter", "gender": "M", "nature": "Jolly", "moves": ["Glitzy Glow", "Sappy Seed", "Sizzly Slide", "Sparkly Swirl"]},
+      {"species": "Gyarados", "gender": "M", "nature": "Jolly", "moves": ["Crunch", "Earthquake", "Rest", "Waterfall"]},
+      {"species": "Melmetal", "nature": "Adamant", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Toxic"]},
+      {"species": "Mew", "nature": "Calm", "ivs": {"atk": 0, "spe": 23}, "moves": ["Psychic", "Roost", "Stealth Rock", "Will-O-Wisp"]},
+      {"species": "Rhydon", "gender": "M", "nature": "Adamant", "moves": ["Earthquake", "Megahorn", "Rock Slide", "Substitute"]},
+      {"species": "Zapdos", "nature": "Bold", "moves": ["Reflect", "Roost", "Thunderbolt", "U-turn"]}
     ]
   },
   {
     "name": "Standard",
     "author": "Ezaphs",
     "data": [
-      {"species": "Charizard", "gender": "M", "item": "Charizardite X", "level": 50, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Dragon Pulse", "Fire Blast", "Roost", "Toxic"], "evs": {"hp": 252, "atk": 248, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Eevee-Starter", "gender": "M", "ability": "Run Away", "level": 50, "nature": "Bold", "moves": ["Glitzy Glow", "Protect", "Sappy Seed", "Sparkly Swirl"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Melmetal", "level": 50, "nature": "Adamant", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Rest"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Mew", "level": 50, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Roost", "Scald", "Taunt"], "evs": {"hp": 252, "atk": 248, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Muk-Alola", "gender": "M", "ability": "Poison Touch", "level": 50, "nature": "Sassy", "moves": ["Crunch", "Fire Blast", "Rest", "Toxic"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Sandslash", "gender": "M", "level": 50, "nature": "Impish", "moves": ["Earthquake", "Rock Slide", "Stealth Rock", "Toxic"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}}
+      {"species": "Charizard", "gender": "M", "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Dragon Pulse", "Fire Blast", "Roost", "Toxic"]},
+      {"species": "Eevee-Starter", "gender": "M", "nature": "Bold", "moves": ["Glitzy Glow", "Protect", "Sappy Seed", "Sparkly Swirl"]},
+      {"species": "Melmetal", "nature": "Adamant", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Rest"]},
+      {"species": "Mew", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Roost", "Scald", "Taunt"]},
+      {"species": "Muk-Alola", "gender": "M", "nature": "Sassy", "moves": ["Crunch", "Fire Blast", "Rest", "Toxic"]},
+      {"species": "Sandslash", "gender": "M", "nature": "Impish", "moves": ["Earthquake", "Rock Slide", "Stealth Rock", "Toxic"]}
     ]
   },
   {
     "name": "Mega Gyarados + Clef?",
     "author": "Ryota Mitarai",
     "data": [
-      {"species": "Gyarados", "gender": "M", "item": "Gyaradosite", "ability": "Mold Breaker", "level": 50, "nature": "Jolly", "moves": ["Crunch", "Earthquake", "Substitute", "Waterfall"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Clefable", "gender": "M", "ability": "Cute Charm", "level": 50, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Encore", "Flamethrower", "Moonblast", "Stealth Rock"], "evs": {"hp": 252, "atk": 248, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Dragonite", "gender": "M", "ability": "Inner Focus", "level": 50, "nature": "Adamant", "moves": ["Agility", "Earthquake", "Outrage", "Roost"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Melmetal", "ability": "Iron Fist", "level": 50, "nature": "Adamant", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Thunder Wave"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Mew", "ability": "Synchronize", "level": 50, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Fire Blast", "Ice Beam", "Nasty Plot", "Thunderbolt"], "evs": {"hp": 252, "atk": 248, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Snorlax", "gender": "M", "ability": "Immunity", "level": 50, "nature": "Careful", "moves": ["Earthquake", "Facade", "Self-Destruct", "Toxic"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}}
+      {"species": "Clefable", "gender": "M", "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Encore", "Flamethrower", "Moonblast", "Stealth Rock"]},
+      {"species": "Dragonite", "gender": "M", "nature": "Adamant", "moves": ["Agility", "Earthquake", "Outrage", "Roost"]},
+      {"species": "Gyarados", "gender": "M", "nature": "Jolly", "moves": ["Crunch", "Earthquake", "Substitute", "Waterfall"]},
+      {"species": "Melmetal", "nature": "Adamant", "moves": ["Double Iron Bash", "Earthquake", "Ice Punch", "Thunder Wave"]},
+      {"species": "Mew", "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Fire Blast", "Ice Beam", "Nasty Plot", "Thunderbolt"]},
+      {"species": "Snorlax", "gender": "M", "nature": "Careful", "moves": ["Earthquake", "Facade", "Self-Destruct", "Toxic"]}
     ]
   },
   {
     "name": "Mega Bee Team",
     "author": "Yoshi",
     "data": [
-      {"species": "Dragonite", "gender": "M", "level": 50, "nature": "Adamant", "moves": ["Agility", "Earthquake", "Outrage", "Roost"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Beedrill", "gender": "M", "item": "Beedrillite", "ability": "Adaptability", "level": 50, "nature": "Jolly", "moves": ["Drill Run", "Poison Jab", "U-turn", "X-Scissor"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Melmetal", "ability": "Iron Fist", "level": 50, "nature": "Adamant", "moves": ["Double Iron Bash", "Earthquake", "Thunder Punch", "Thunder Wave"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Mew", "ability": "Synchronize", "level": 50, "nature": "Relaxed", "ivs": {"spe": 23}, "moves": ["Psychic", "Roost", "U-turn", "Will-O-Wisp"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Poliwrath", "gender": "M", "ability": "Water Absorb", "level": 50, "nature": "Impish", "moves": ["Earthquake", "Ice Punch", "Superpower", "Waterfall"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}},
-      {"species": "Rhydon", "gender": "M", "ability": "Lightning Rod", "level": 50, "nature": "Adamant", "moves": ["Earthquake", "Rock Slide", "Stealth Rock", "Toxic"], "evs": {"hp": 252, "atk": 252, "def": 252, "spa": 252, "spd": 252, "spe": 252}}
+      {"species": "Beedrill", "gender": "M", "nature": "Jolly", "moves": ["Drill Run", "Poison Jab", "U-turn", "X-Scissor"]},
+      {"species": "Dragonite", "gender": "M", "nature": "Adamant", "moves": ["Agility", "Earthquake", "Outrage", "Roost"]},
+      {"species": "Melmetal", "nature": "Adamant", "moves": ["Double Iron Bash", "Earthquake", "Thunder Punch", "Thunder Wave"]},
+      {"species": "Mew", "nature": "Relaxed", "ivs": {"spe": 23}, "moves": ["Psychic", "Roost", "U-turn", "Will-O-Wisp"]},
+      {"species": "Poliwrath", "gender": "M", "nature": "Impish", "moves": ["Earthquake", "Ice Punch", "Superpower", "Waterfall"]},
+      {"species": "Rhydon", "gender": "M", "nature": "Adamant", "moves": ["Earthquake", "Rock Slide", "Stealth Rock", "Toxic"]}
     ]
   }
 ]

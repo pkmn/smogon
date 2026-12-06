@@ -15,8 +15,8 @@
     "name": "Diancie Cresselia HO",
     "author": "Niko",
     "data": [
-      {"species": "Diancie", "item": "Diancite", "ability": "Clear Body", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Naive", "moves": ["Diamond Storm", "Earth Power", "Moonblast", "Protect"]},
       {"species": "Cresselia", "item": "Rocky Helmet", "ability": "Levitate", "evs": {"hp": 248, "def": 76, "spd": 32, "spe": 152}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Lunar Dance", "Moonlight", "Thunder Wave"]},
+      {"species": "Diancie", "item": "Diancite", "ability": "Clear Body", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Naive", "moves": ["Diamond Storm", "Earth Power", "Moonblast", "Protect"]},
       {"species": "Dragonite", "gender": "M", "item": "Lum Berry", "ability": "Inner Focus", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Dragon Dance", "Earthquake", "Extreme Speed", "Fire Punch"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 120, "spd": 136, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
       {"species": "Volcanion", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 208, "spa": 252, "spe": 48}, "nature": "Modest", "ivs": {"atk": 0, "spa": 30}, "moves": ["Flamethrower", "Hidden Power Grass", "Steam Eruption", "Substitute"]},
@@ -39,11 +39,11 @@
     "name": "Gallade Beat Up Offense",
     "author": "Ruffles",
     "data": [
-      {"species": "Volcanion", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 248, "def": 100, "spa": 96, "spd": 8, "spe": 56}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Protect", "Sludge Bomb", "Steam Eruption"]},
       {"species": "Excadrill", "gender": "M", "item": "Choice Scarf", "ability": "Mold Breaker", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Rock Slide"]},
       {"species": "Gallade", "item": "Galladite", "ability": "Justified", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Drain Punch", "Knock Off", "Psycho Cut", "Swords Dance"]},
       {"species": "Kyurem-Black", "item": "Choice Specs", "ability": "Teravolt", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30, "spe": 30}, "moves": ["Draco Meteor", "Earth Power", "Hidden Power Fire", "Ice Beam"]},
       {"species": "Landorus-Therian", "item": "Rocky Helmet", "ability": "Intimidate", "evs": {"hp": 248, "def": 172, "spe": 88}, "nature": "Impish", "moves": ["Earthquake", "Stealth Rock", "Stone Edge", "U-turn"]},
+      {"species": "Volcanion", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 248, "def": 100, "spa": 96, "spd": 8, "spe": 56}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Protect", "Sludge Bomb", "Steam Eruption"]},
       {"species": "Weavile", "gender": "M", "item": "Choice Band", "ability": "Pickpocket", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Beat Up", "Ice Shard", "Icicle Crash", "Knock Off"]}
     ]
   },
@@ -51,8 +51,8 @@
     "name": "Royal Jesters",
     "author": "Ruffles",
     "data": [
-      {"species": "Diancie", "item": "Diancite", "ability": "Clear Body", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Diamond Storm", "Earth Power", "Explosion", "Protect"]},
       {"species": "Crawdaunt", "gender": "M", "item": "Choice Band", "ability": "Adaptability", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Aqua Jet", "Crabhammer", "Crunch", "Knock Off"]},
+      {"species": "Diancie", "item": "Diancite", "ability": "Clear Body", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Diamond Storm", "Earth Power", "Explosion", "Protect"]},
       {"species": "Ferrothorn", "gender": "M", "item": "Chople Berry", "ability": "Iron Barbs", "evs": {"hp": 252, "atk": 144, "def": 88, "spd": 24}, "nature": "Relaxed", "ivs": {"spe": 0}, "moves": ["Explosion", "Gyro Ball", "Power Whip", "Spikes"]},
       {"species": "Landorus-Therian", "item": "Rocky Helmet", "ability": "Intimidate", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Impish", "moves": ["Earthquake", "Smack Down", "Stealth Rock", "U-turn"]},
       {"species": "Latias", "item": "Choice Specs", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Draco Meteor", "Healing Wish", "Psychic"]},
@@ -75,9 +75,9 @@
     "name": "Gardevoir Volcarona Offense",
     "author": "Xray",
     "data": [
-      {"species": "Gardevoir", "gender": "M", "item": "Gardevoirite", "ability": "Trace", "evs": {"hp": 112, "def": 56, "spa": 216, "spe": 124}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Hyper Voice", "Psyshock", "Taunt"]},
       {"species": "Bisharp", "gender": "M", "item": "Assault Vest", "ability": "Defiant", "evs": {"hp": 248, "atk": 252, "spd": 8}, "nature": "Adamant", "moves": ["Iron Head", "Knock Off", "Pursuit", "Sucker Punch"]},
       {"species": "Garchomp", "gender": "M", "item": "Rocky Helmet", "ability": "Rough Skin", "evs": {"hp": 240, "def": 112, "spd": 148, "spe": 8}, "nature": "Jolly", "moves": ["Earthquake", "Rock Tomb", "Stealth Rock", "Toxic"]},
+      {"species": "Gardevoir", "gender": "M", "item": "Gardevoirite", "ability": "Trace", "evs": {"hp": 112, "def": 56, "spa": 216, "spe": 124}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Hyper Voice", "Psyshock", "Taunt"]},
       {"species": "Latias", "item": "Rocky Helmet", "ability": "Levitate", "evs": {"hp": 168, "spa": 88, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Healing Wish", "Surf", "Thunder Wave"]},
       {"species": "Thundurus", "item": "Rocky Helmet", "ability": "Prankster", "evs": {"hp": 8, "def": 160, "spa": 88, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Focus Blast", "Hidden Power Ice", "Thunder Wave", "Volt Switch"]},
       {"species": "Volcarona", "gender": "M", "item": "Lum Berry", "ability": "Flame Body", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Bug Buzz", "Flamethrower", "Giga Drain", "Quiver Dance"]}
@@ -87,10 +87,10 @@
     "name": "Gyarados Cresselia Offense",
     "author": "Metallica",
     "data": [
-      {"species": "Gyarados", "gender": "M", "item": "Gyaradosite", "ability": "Intimidate", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Crunch", "Dragon Dance", "Substitute", "Waterfall"]},
       {"species": "Cresselia", "item": "Rocky Helmet", "ability": "Levitate", "evs": {"hp": 248, "def": 76, "spa": 32, "spe": 152}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Lunar Dance", "Moonlight", "Toxic"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 32, "atk": 40, "def": 56, "spd": 128, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Swords Dance"]},
       {"species": "Garchomp", "gender": "M", "item": "Rocky Helmet", "ability": "Rough Skin", "evs": {"hp": 240, "def": 68, "spe": 200}, "nature": "Jolly", "moves": ["Earthquake", "Stealth Rock", "Stone Edge", "Swords Dance"]},
+      {"species": "Gyarados", "gender": "M", "item": "Gyaradosite", "ability": "Intimidate", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Crunch", "Dragon Dance", "Substitute", "Waterfall"]},
       {"species": "Serperior", "gender": "M", "item": "Lum Berry", "ability": "Contrary", "evs": {"hp": 240, "spa": 16, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30, "spe": 30}, "moves": ["Glare", "Hidden Power Fire", "Leaf Storm", "Synthesis"]},
       {"species": "Talonflame", "gender": "M", "item": "Leftovers", "ability": "Gale Wings", "evs": {"hp": 248, "atk": 252, "def": 8}, "nature": "Adamant", "moves": ["Brave Bird", "Roost", "Swords Dance", "Will-O-Wisp"]}
     ]
@@ -111,9 +111,9 @@
     "name": "Metagross Lando Offense",
     "author": "Ruffles",
     "data": [
-      {"species": "Metagross", "item": "Metagrossite", "ability": "Clear Body", "evs": {"hp": 4, "atk": 252, "spe": 252}, "nature": "Jolly", "moves": ["Bullet Punch", "Power-Up Punch", "Thunder Punch", "Zen Headbutt"]},
       {"species": "Landorus-Therian", "item": "Rocky Helmet", "ability": "Intimidate", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Impish", "moves": ["Earthquake", "Rock Tomb", "Stealth Rock", "U-turn"]},
       {"species": "Latias", "item": "Choice Scarf", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Draco Meteor", "Healing Wish", "Psyshock"]},
+      {"species": "Metagross", "item": "Metagrossite", "ability": "Clear Body", "evs": {"hp": 4, "atk": 252, "spe": 252}, "nature": "Jolly", "moves": ["Bullet Punch", "Power-Up Punch", "Thunder Punch", "Zen Headbutt"]},
       {"species": "Rotom-Wash", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 252, "def": 128, "spe": 128}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Hydro Pump", "Pain Split", "Volt Switch", "Will-O-Wisp"]},
       {"species": "Serperior", "gender": "F", "item": "Rocky Helmet", "ability": "Contrary", "evs": {"hp": 208, "spa": 48, "spe": 252}, "nature": "Timid", "ivs": {"atk": 1, "def": 30, "spd": 30, "spe": 30}, "moves": ["Glare", "Hidden Power Rock", "Leaf Storm", "Synthesis"]},
       {"species": "Weavile", "gender": "M", "item": "Choice Band", "ability": "Pickpocket", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Ice Shard", "Icicle Crash", "Knock Off", "Pursuit"]}
@@ -123,9 +123,9 @@
     "name": "Metagross Weavile BO",
     "author": "Xray, Ruffles",
     "data": [
-      {"species": "Metagross", "item": "Metagrossite", "ability": "Clear Body", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Bullet Punch", "Power-Up Punch", "Thunder Punch", "Zen Headbutt"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 32, "atk": 40, "def": 56, "spd": 128, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Rapid Spin", "Rock Slide", "Swords Dance"]},
       {"species": "Garchomp", "gender": "M", "item": "Rocky Helmet", "ability": "Rough Skin", "evs": {"hp": 240, "def": 112, "spd": 148, "spe": 8}, "nature": "Jolly", "moves": ["Dragon Tail", "Earthquake", "Stealth Rock", "Toxic"]},
+      {"species": "Metagross", "item": "Metagrossite", "ability": "Clear Body", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Bullet Punch", "Power-Up Punch", "Thunder Punch", "Zen Headbutt"]},
       {"species": "Volcanion", "item": "Assault Vest", "ability": "Water Absorb", "evs": {"hp": 248, "spa": 140, "spd": 60, "spe": 60}, "nature": "Modest", "ivs": {"atk": 0, "spa": 30}, "moves": ["Flamethrower", "Hidden Power Grass", "Sludge Bomb", "Steam Eruption"]},
       {"species": "Weavile", "gender": "M", "item": "Choice Band", "ability": "Pickpocket", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Ice Shard", "Icicle Crash", "Knock Off", "Pursuit"]},
       {"species": "Zapdos", "item": "Leftovers", "ability": "Static", "evs": {"hp": 248, "def": 224, "spd": 20, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0, "def": 30}, "moves": ["Heat Wave", "Hidden Power Ice", "Roost", "Volt Switch"]}
@@ -147,20 +147,20 @@
     "name": "Manectric Spikes BO",
     "author": "Garay Oak",
     "data": [
-      {"species": "Manectric", "gender": "M", "item": "Manectite", "ability": "Lightning Rod", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Hidden Power Ice", "Overheat", "Thunderbolt", "Volt Switch"]},
       {"species": "Ferrothorn", "gender": "M", "item": "Chople Berry", "ability": "Iron Barbs", "evs": {"hp": 252, "atk": 144, "def": 88, "spd": 24}, "nature": "Relaxed", "ivs": {"spe": 0}, "moves": ["Gyro Ball", "Knock Off", "Power Whip", "Spikes"]},
       {"species": "Heatran", "gender": "M", "item": "Air Balloon", "ability": "Flash Fire", "evs": {"hp": 248, "spa": 56, "spd": 4, "spe": 200}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Earth Power", "Magma Storm", "Taunt", "Will-O-Wisp"]},
       {"species": "Keldeo-Resolute", "item": "Choice Specs", "ability": "Justified", "evs": {"hp": 40, "spa": 224, "spd": 36, "spe": 208}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30}, "moves": ["Hidden Power Grass", "Hydro Pump", "Scald", "Secret Sword"]},
       {"species": "Landorus-Therian", "item": "Rocky Helmet", "ability": "Intimidate", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Impish", "moves": ["Earthquake", "Knock Off", "Stealth Rock", "U-turn"]},
-      {"species": "Latios", "item": "Choice Scarf", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Draco Meteor", "Psyshock", "Trick"]}
+      {"species": "Latios", "item": "Choice Scarf", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Draco Meteor", "Psyshock", "Trick"]},
+      {"species": "Manectric", "gender": "M", "item": "Manectite", "ability": "Lightning Rod", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Hidden Power Ice", "Overheat", "Thunderbolt", "Volt Switch"]}
     ]
   },
   {
     "name": "Metagross Sand Offense",
     "author": "CBB",
     "data": [
-      {"species": "Metagross", "item": "Metagrossite", "ability": "Clear Body", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Bullet Punch", "Stealth Rock", "Thunder Punch", "Zen Headbutt"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Sand Rush", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Rock Slide"]},
+      {"species": "Metagross", "item": "Metagrossite", "ability": "Clear Body", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Bullet Punch", "Stealth Rock", "Thunder Punch", "Zen Headbutt"]},
       {"species": "Serperior", "gender": "M", "item": "Chesto Berry", "ability": "Contrary", "evs": {"hp": 48, "spa": 208, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30, "spe": 30}, "moves": ["Hidden Power Fire", "Leaf Storm", "Rest", "Taunt"]},
       {"species": "Tyranitar", "gender": "M", "item": "Choice Band", "ability": "Sand Stream", "evs": {"hp": 172, "atk": 252, "spe": 84}, "nature": "Adamant", "moves": ["Crunch", "Ice Punch", "Pursuit", "Stone Edge"]},
       {"species": "Volcanion", "item": "Choice Scarf", "ability": "Water Absorb", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30}, "moves": ["Flamethrower", "Hidden Power Grass", "Sludge Bomb", "Steam Eruption"]},
@@ -183,8 +183,8 @@
     "name": "Scizor Talonflame Balanced ",
     "author": "Ruffles",
     "data": [
-      {"species": "Scizor", "gender": "M", "item": "Scizorite", "ability": "Technician", "evs": {"hp": 248, "atk": 56, "def": 40, "spd": 144, "spe": 20}, "nature": "Adamant", "moves": ["Bullet Punch", "Knock Off", "Roost", "Swords Dance"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 40, "def": 252, "spd": 88, "spe": 128}, "nature": "Impish", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
+      {"species": "Scizor", "gender": "M", "item": "Scizorite", "ability": "Technician", "evs": {"hp": 248, "atk": 56, "def": 40, "spd": 144, "spe": 20}, "nature": "Adamant", "moves": ["Bullet Punch", "Knock Off", "Roost", "Swords Dance"]},
       {"species": "Serperior", "gender": "F", "item": "Rocky Helmet", "ability": "Contrary", "evs": {"hp": 56, "spa": 200, "spe": 252}, "nature": "Timid", "ivs": {"atk": 1, "def": 30, "spd": 30, "spe": 30}, "moves": ["Glare", "Hidden Power Rock", "Leaf Storm", "Synthesis"]},
       {"species": "Slowbro", "gender": "M", "item": "Leftovers", "ability": "Regenerator", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Psyshock", "Scald", "Slack Off"]},
       {"species": "Talonflame", "gender": "M", "item": "Leftovers", "ability": "Gale Wings", "evs": {"hp": 248, "atk": 8, "spd": 252}, "nature": "Careful", "moves": ["Brave Bird", "Roost", "Taunt", "Will-O-Wisp"]},
@@ -195,10 +195,10 @@
     "name": "Latias Sand Spikes",
     "author": "ABR, Fade",
     "data": [
-      {"species": "Latias", "item": "Latiasite", "ability": "Levitate", "evs": {"hp": 252, "def": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Recover", "Thunderbolt", "Thunder Wave"]},
       {"species": "Clefable", "gender": "F", "item": "Leftovers", "ability": "Magic Guard", "evs": {"hp": 252, "def": 248, "spd": 4, "spe": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Flamethrower", "Moonblast", "Soft-Boiled"]},
       {"species": "Ferrothorn", "gender": "M", "item": "Leftovers", "ability": "Iron Barbs", "evs": {"hp": 252, "def": 8, "spd": 248}, "nature": "Impish", "moves": ["Knock Off", "Leech Seed", "Power Whip", "Spikes"]},
       {"species": "Hippowdon", "gender": "M", "item": "Leftovers", "ability": "Sand Stream", "evs": {"hp": 248, "def": 8, "spd": 252}, "nature": "Careful", "moves": ["Earthquake", "Rock Slide", "Slack Off", "Stealth Rock"]},
+      {"species": "Latias", "item": "Latiasite", "ability": "Levitate", "evs": {"hp": 252, "def": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Recover", "Thunderbolt", "Thunder Wave"]},
       {"species": "Slowbro", "gender": "M", "item": "Leftovers", "ability": "Regenerator", "evs": {"hp": 252, "def": 248, "spd": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Protect", "Scald", "Slack Off", "Thunder Wave"]},
       {"species": "Tornadus-Therian", "item": "Rocky Helmet", "ability": "Regenerator", "evs": {"hp": 252, "def": 40, "spe": 216}, "nature": "Timid", "moves": ["Hurricane", "Knock Off", "Taunt", "U-turn"]}
     ]
@@ -219,10 +219,10 @@
     "name": "Venusaur Weavile Semi-Stall",
     "author": "LittleBigPlanet, WillOfFire",
     "data": [
-      {"species": "Venusaur", "gender": "M", "item": "Venusaurite", "ability": "Chlorophyll", "evs": {"hp": 248, "def": 4, "spa": 200, "spe": 56}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Giga Drain", "Growth", "Sludge Bomb", "Synthesis"]},
       {"species": "Chansey", "item": "Eviolite", "ability": "Natural Cure", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Healing Wish", "Seismic Toss", "Soft-Boiled", "Thunder Wave"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 216, "spd": 252, "spe": 40}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
       {"species": "Manaphy", "item": "Leftovers", "ability": "Hydration", "evs": {"hp": 252, "spa": 200, "spe": 56}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Energy Ball", "Substitute", "Surf", "Tail Glow"]},
+      {"species": "Venusaur", "gender": "M", "item": "Venusaurite", "ability": "Chlorophyll", "evs": {"hp": 248, "def": 4, "spa": 200, "spe": 56}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Giga Drain", "Growth", "Sludge Bomb", "Synthesis"]},
       {"species": "Weavile", "gender": "M", "item": "Choice Band", "ability": "Pressure", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Ice Shard", "Icicle Crash", "Knock Off", "Pursuit"]},
       {"species": "Zapdos", "item": "Leftovers", "ability": "Static", "evs": {"hp": 248, "def": 224, "spa": 20, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0, "def": 30}, "moves": ["Heat Wave", "Hidden Power Ice", "Roost", "Volt Switch"]}
     ]
@@ -231,11 +231,11 @@
     "name": "Lopunny Cofagrigus Semi-Stall",
     "author": "Ruffles",
     "data": [
-      {"species": "Lopunny", "gender": "F", "item": "Lopunnite", "ability": "Limber", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Encore", "Fake Out", "High Jump Kick", "Return"], "happiness": 255},
       {"species": "Chansey", "item": "Eviolite", "ability": "Natural Cure", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Seismic Toss", "Soft-Boiled", "Stealth Rock", "Thunder Wave"]},
       {"species": "Clefable", "gender": "M", "item": "Life Orb", "ability": "Magic Guard", "evs": {"hp": 252, "def": 172, "spa": 72, "spe": 12}, "nature": "Modest", "moves": ["Calm Mind", "Knock Off", "Moonblast", "Soft-Boiled"]},
       {"species": "Cofagrigus", "gender": "M", "item": "Leftovers", "ability": "Mummy", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Night Shade", "Pain Split", "Toxic Spikes", "Will-O-Wisp"]},
       {"species": "Gastrodon", "gender": "M", "item": "Leftovers", "ability": "Storm Drain", "evs": {"hp": 252, "def": 4, "spd": 252}, "nature": "Sassy", "moves": ["Clear Smog", "Earthquake", "Recover", "Scald"]},
+      {"species": "Lopunny", "gender": "F", "item": "Lopunnite", "ability": "Limber", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Encore", "Fake Out", "High Jump Kick", "Return"], "happiness": 255},
       {"species": "Skarmory", "gender": "M", "item": "Rocky Helmet", "ability": "Sturdy", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Impish", "moves": ["Iron Head", "Roost", "Spikes", "Whirlwind"]}
     ]
   },
@@ -243,12 +243,12 @@
     "name": "Venusaur Magnezone Stall ",
     "author": "TDK, ABR, Mannat",
     "data": [
-      {"species": "Venusaur", "gender": "M", "item": "Venusaurite", "ability": "Chlorophyll", "evs": {"hp": 248, "def": 40, "spa": 80, "spd": 84, "spe": 56}, "nature": "Modest", "moves": ["Giga Drain", "Knock Off", "Sludge Bomb", "Synthesis"]},
       {"species": "Chansey", "item": "Eviolite", "ability": "Natural Cure", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Heal Bell", "Seismic Toss", "Soft-Boiled", "Thunder Wave"]},
       {"species": "Clefable", "gender": "F", "item": "Leftovers", "ability": "Magic Guard", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "moves": ["Knock Off", "Moonblast", "Soft-Boiled", "Stealth Rock"]},
       {"species": "Magnezone", "item": "Choice Scarf", "ability": "Magnet Pull", "evs": {"hp": 24, "spa": 232, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30, "spe": 30}, "moves": ["Hidden Power Fire", "Thunderbolt", "Thunder Wave", "Volt Switch"]},
       {"species": "Quagsire", "gender": "M", "item": "Leftovers", "ability": "Unaware", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Haze", "Recover", "Scald", "Toxic"]},
-      {"species": "Skarmory", "gender": "M", "item": "Rocky Helmet", "ability": "Sturdy", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Counter", "Defog", "Roost", "Spikes"]}
+      {"species": "Skarmory", "gender": "M", "item": "Rocky Helmet", "ability": "Sturdy", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Counter", "Defog", "Roost", "Spikes"]},
+      {"species": "Venusaur", "gender": "M", "item": "Venusaurite", "ability": "Chlorophyll", "evs": {"hp": 248, "def": 40, "spa": 80, "spd": 84, "spe": 56}, "nature": "Modest", "moves": ["Giga Drain", "Knock Off", "Sludge Bomb", "Synthesis"]}
     ]
   },
   {
@@ -267,10 +267,10 @@
     "name": "Scizor Gastrodon Stall ",
     "author": "Italians",
     "data": [
-      {"species": "Scizor", "gender": "M", "item": "Scizorite", "ability": "Light Metal", "evs": {"hp": 248, "atk": 16, "def": 184, "spe": 60}, "nature": "Adamant", "moves": ["Bullet Punch", "Defog", "Roost", "Superpower"]},
       {"species": "Chansey", "item": "Eviolite", "ability": "Natural Cure", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "moves": ["Heal Bell", "Seismic Toss", "Soft-Boiled", "Stealth Rock"]},
       {"species": "Clefable", "gender": "M", "item": "Leftovers", "ability": "Unaware", "evs": {"hp": 248, "def": 160, "spd": 96, "spe": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Moonblast", "Protect", "Wish"]},
       {"species": "Gastrodon", "gender": "F", "item": "Leftovers", "ability": "Storm Drain", "evs": {"hp": 248, "def": 116, "spd": 144}, "nature": "Sassy", "moves": ["Earthquake", "Recover", "Scald", "Toxic"]},
+      {"species": "Scizor", "gender": "M", "item": "Scizorite", "ability": "Light Metal", "evs": {"hp": 248, "atk": 16, "def": 184, "spe": 60}, "nature": "Adamant", "moves": ["Bullet Punch", "Defog", "Roost", "Superpower"]},
       {"species": "Slowbro", "gender": "M", "item": "Rocky Helmet", "ability": "Regenerator", "evs": {"hp": 248, "def": 236, "spd": 16, "spe": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Scald", "Slack Off", "Toxic"]},
       {"species": "Zapdos", "item": "Safety Goggles", "ability": "Pressure", "evs": {"hp": 248, "def": 176, "spd": 68, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Discharge", "Heat Wave", "Roost"]}
     ]
@@ -279,9 +279,9 @@
     "name": "Gyarados Screens HO by Sylvi, Edit",
     "author": "Mixnite",
     "data": [
-      {"species": "Gyarados", "gender": "M", "item": "Gyaradosite", "ability": "Intimidate", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Crunch", "Dragon Dance", "Taunt", "Waterfall"]},
       {"species": "Cloyster", "gender": "M", "item": "Focus Sash", "ability": "Skill Link", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Icicle Spear", "Rapid Spin", "Shell Smash", "Toxic Spikes"]},
       {"species": "Dragonite", "gender": "M", "item": "Choice Band", "ability": "Multiscale", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Extreme Speed", "Iron Head", "Outrage", "Superpower"]},
+      {"species": "Gyarados", "gender": "M", "item": "Gyaradosite", "ability": "Intimidate", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Crunch", "Dragon Dance", "Taunt", "Waterfall"]},
       {"species": "Mew", "item": "Mental Herb", "ability": "Synchronize", "evs": {"hp": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Explosion", "Stealth Rock", "Taunt", "Thunder Wave"]},
       {"species": "Serperior", "gender": "M", "item": "Light Clay", "ability": "Contrary", "evs": {"hp": 252, "def": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Leaf Storm", "Light Screen", "Reflect", "Taunt"]},
       {"species": "Thundurus-Therian", "item": "Leftovers", "ability": "Volt Absorb", "evs": {"hp": 24, "def": 20, "spa": 212, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Focus Blast", "Hidden Power Ice", "Nasty Plot", "Thunderbolt"]}
@@ -291,12 +291,12 @@
     "name": "Tyranitar Sand Offense",
     "author": "Savouras",
     "data": [
-      {"species": "Tyranitar", "gender": "M", "item": "Tyranitarite", "ability": "Sand Stream", "evs": {"hp": 168, "atk": 252, "spe": 88}, "nature": "Adamant", "moves": ["Crunch", "Ice Punch", "Stone Edge", "Superpower"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Sand Rush", "evs": {"hp": 104, "atk": 152, "spe": 252}, "nature": "Adamant", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
       {"species": "Garchomp", "gender": "M", "item": "Life Orb", "ability": "Rough Skin", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Dragon Claw", "Earthquake", "Outrage", "Swords Dance"]},
       {"species": "Keldeo-Resolute", "item": "Choice Specs", "ability": "Justified", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Hydro Pump", "Scald", "Secret Sword"]},
       {"species": "Slowbro", "gender": "M", "item": "Rocky Helmet", "ability": "Regenerator", "evs": {"hp": 252, "def": 176, "spd": 80}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Future Sight", "Scald", "Slack Off", "Thunder Wave"]},
-      {"species": "Tornadus-Therian", "item": "Assault Vest", "ability": "Regenerator", "evs": {"hp": 252, "spa": 4, "spe": 252}, "nature": "Timid", "moves": ["Heat Wave", "Hurricane", "Knock Off", "U-turn"]}
+      {"species": "Tornadus-Therian", "item": "Assault Vest", "ability": "Regenerator", "evs": {"hp": 252, "spa": 4, "spe": 252}, "nature": "Timid", "moves": ["Heat Wave", "Hurricane", "Knock Off", "U-turn"]},
+      {"species": "Tyranitar", "gender": "M", "item": "Tyranitarite", "ability": "Sand Stream", "evs": {"hp": 168, "atk": 252, "spe": 88}, "nature": "Adamant", "moves": ["Crunch", "Ice Punch", "Stone Edge", "Superpower"]}
     ]
   },
   {
@@ -315,8 +315,8 @@
     "name": "Gallade Hydreigon BO",
     "author": "Devin",
     "data": [
-      {"species": "Gallade", "item": "Galladite", "ability": "Justified", "evs": {"hp": 224, "atk": 32, "spe": 252}, "nature": "Jolly", "moves": ["Drain Punch", "Psycho Cut", "Shadow Sneak", "Swords Dance"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 32, "def": 56, "spd": 168, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
+      {"species": "Gallade", "item": "Galladite", "ability": "Justified", "evs": {"hp": 224, "atk": 32, "spe": 252}, "nature": "Jolly", "moves": ["Drain Punch", "Psycho Cut", "Shadow Sneak", "Swords Dance"]},
       {"species": "Hydreigon", "gender": "M", "item": "Black Glasses", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Dark Pulse", "Flash Cannon", "Roost", "Thunder Wave"]},
       {"species": "Landorus-Therian", "item": "Choice Scarf", "ability": "Intimidate", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Knock Off", "Stone Edge", "U-turn"]},
       {"species": "Tornadus-Therian", "item": "Assault Vest", "ability": "Regenerator", "evs": {"hp": 248, "spd": 8, "spe": 252}, "nature": "Timid", "moves": ["Heat Wave", "Hurricane", "Knock Off", "U-turn"]},
@@ -327,11 +327,11 @@
     "name": "Manectric Sand BO",
     "author": "Lighthouses",
     "data": [
-      {"species": "Manectric", "gender": "M", "item": "Manectite", "ability": "Lightning Rod", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Flamethrower", "Hidden Power Ice", "Thunderbolt", "Volt Switch"]},
       {"species": "Clefable", "gender": "M", "item": "Leftovers", "ability": "Magic Guard", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "moves": ["Calm Mind", "Knock Off", "Moonblast", "Soft-Boiled"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Sand Rush", "evs": {"atk": 216, "spd": 40, "spe": 252}, "nature": "Adamant", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Toxic"]},
       {"species": "Hippowdon", "gender": "M", "item": "Leftovers", "ability": "Sand Stream", "evs": {"hp": 252, "def": 4, "spd": 252}, "nature": "Impish", "moves": ["Earthquake", "Rock Slide", "Slack Off", "Stealth Rock"]},
       {"species": "Keldeo-Resolute", "item": "Leftovers", "ability": "Justified", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Calm Mind", "Scald", "Secret Sword", "Substitute"]},
+      {"species": "Manectric", "gender": "M", "item": "Manectite", "ability": "Lightning Rod", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Flamethrower", "Hidden Power Ice", "Thunderbolt", "Volt Switch"]},
       {"species": "Tornadus-Therian", "item": "Assault Vest", "ability": "Regenerator", "evs": {"hp": 100, "spa": 156, "spe": 252}, "nature": "Timid", "moves": ["Hidden Power Ice", "Hurricane", "Knock Off", "U-turn"], "ivs": {"atk": 30, "def": 30}}
     ]
   },
@@ -339,8 +339,8 @@
     "name": "Standard Lopunny BO by erz",
     "author": "Seasons",
     "data": [
-      {"species": "Lopunny", "gender": "F", "item": "Lopunnite", "ability": "Limber", "happiness": 0, "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Fake Out", "Frustration", "High Jump Kick", "Quick Attack"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 176, "def": 252, "spd": 40, "spe": 40}, "nature": "Impish", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
+      {"species": "Lopunny", "gender": "F", "item": "Lopunnite", "ability": "Limber", "happiness": 0, "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Fake Out", "Frustration", "High Jump Kick", "Quick Attack"]},
       {"species": "Serperior", "gender": "F", "item": "Chesto Berry", "ability": "Contrary", "evs": {"hp": 208, "spa": 48, "spe": 252}, "nature": "Timid", "ivs": {"atk": 1, "def": 30, "spd": 30, "spe": 30}, "moves": ["Glare", "Hidden Power Rock", "Leaf Storm", "Rest"]},
       {"species": "Volcanion", "item": "Assault Vest", "ability": "Water Absorb", "evs": {"hp": 248, "spa": 56, "spd": 144, "spe": 60}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Earth Power", "Flamethrower", "Sludge Bomb", "Steam Eruption"]},
       {"species": "Weavile", "gender": "M", "item": "Choice Band", "ability": "Pressure", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Ice Shard", "Icicle Crash", "Knock Off", "Pursuit"]},
@@ -351,10 +351,10 @@
     "name": "Lopunny Kyurem Cresselia Balanced by Santu, WoF",
     "author": "LBP2",
     "data": [
-      {"species": "Lopunny", "gender": "F", "item": "Lopunnite", "ability": "Limber", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Fake Out", "High Jump Kick", "Quick Attack", "Return"], "happiness": 255},
       {"species": "Cresselia", "item": "Rocky Helmet", "ability": "Levitate", "evs": {"hp": 236, "def": 136, "spe": 136}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Lunar Dance", "Moonlight", "Thunder Wave"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 4, "atk": 20, "def": 68, "spd": 248, "spe": 168}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
       {"species": "Kyurem", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 56, "spa": 228, "spe": 224}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Ice Beam", "Roost", "Substitute"]},
+      {"species": "Lopunny", "gender": "F", "item": "Lopunnite", "ability": "Limber", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Fake Out", "High Jump Kick", "Quick Attack", "Return"], "happiness": 255},
       {"species": "Volcanion", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 248, "def": 136, "spd": 112, "spe": 12}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Roar", "Steam Eruption", "Toxic"]},
       {"species": "Zapdos", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 184, "def": 216, "spe": 108}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Discharge", "Heat Wave", "Roost"]}
     ]
@@ -363,11 +363,11 @@
     "name": "Lopunny Cofagrigus Semi-Stall",
     "author": "Fade",
     "data": [
-      {"species": "Lopunny", "gender": "F", "item": "Lopunnite", "ability": "Limber", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Encore", "Fake Out", "High Jump Kick", "Return"], "happiness": 255},
       {"species": "Clefable", "gender": "M", "item": "Life Orb", "ability": "Magic Guard", "evs": {"hp": 252, "def": 152, "spa": 80, "spe": 24}, "nature": "Modest", "moves": ["Calm Mind", "Knock Off", "Moonblast", "Soft-Boiled"]},
       {"species": "Cofagrigus", "gender": "M", "item": "Leftovers", "ability": "Mummy", "evs": {"hp": 252, "def": 252, "spe": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Night Shade", "Pain Split", "Toxic Spikes", "Will-O-Wisp"]},
       {"species": "Gastrodon", "gender": "M", "item": "Leftovers", "ability": "Storm Drain", "evs": {"hp": 248, "spd": 240, "spe": 20}, "nature": "Sassy", "moves": ["Clear Smog", "Earthquake", "Recover", "Scald"]},
       {"species": "Heatran", "gender": "M", "item": "Leftovers", "ability": "Flash Fire", "evs": {"hp": 252, "def": 4, "spd": 252}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Lava Plume", "Protect", "Roar", "Stealth Rock"]},
+      {"species": "Lopunny", "gender": "F", "item": "Lopunnite", "ability": "Limber", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Encore", "Fake Out", "High Jump Kick", "Return"], "happiness": 255},
       {"species": "Skarmory", "gender": "M", "item": "Rocky Helmet", "ability": "Sturdy", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Impish", "moves": ["Iron Head", "Roost", "Spikes", "Whirlwind"]}
     ]
   }

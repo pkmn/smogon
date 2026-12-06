@@ -13,10 +13,10 @@
   {
     "name": "EVIRE OFFENSE",
     "data": [
-      {"species": "Rhydon", "gender": "M", "item": "Eviolite", "ability": "Rock Head", "evs": {"hp": 252, "spd": 240, "spe": 16}, "nature": "Adamant", "moves": ["Earthquake", "Megahorn", "Rock Blast", "Stealth Rock"]},
       {"species": "Electivire", "gender": "M", "item": "Assault Vest", "ability": "Vital Spirit", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Hasty", "moves": ["Earthquake", "Flamethrower", "Hidden Power Grass", "Volt Switch"], "ivs": {"atk": 30, "spa": 30}},
       {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 252, "def": 200, "spe": 56}, "nature": "Impish", "moves": ["Gunk Shot", "Seed Bomb", "Spikes", "Toxic Spikes"]},
       {"species": "Mesprit", "item": "Mind Plate", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Ice Beam", "Psyshock", "Signal Beam"]},
+      {"species": "Rhydon", "gender": "M", "item": "Eviolite", "ability": "Rock Head", "evs": {"hp": 252, "spd": 240, "spe": 16}, "nature": "Adamant", "moves": ["Earthquake", "Megahorn", "Rock Blast", "Stealth Rock"]},
       {"species": "Shiftry", "gender": "M", "item": "Choice Scarf", "ability": "Chlorophyll", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Hasty", "moves": ["Dark Pulse", "Defog", "Knock Off", "Leaf Storm"]},
       {"species": "Tauros", "item": "Life Orb", "ability": "Sheer Force", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Earthquake", "Pursuit", "Rock Climb", "Rock Slide"]}
     ]
@@ -24,10 +24,10 @@
   {
     "name": "PILO SEMISTALL",
     "data": [
-      {"species": "Piloswine", "gender": "M", "item": "Eviolite", "ability": "Thick Fat", "evs": {"hp": 244, "atk": 252, "spe": 12}, "nature": "Adamant", "moves": ["Earthquake", "Ice Shard", "Icicle Crash", "Stealth Rock"]},
       {"species": "Kabutops", "gender": "M", "item": "Choice Scarf", "ability": "Swift Swim", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Knock Off", "Stone Edge", "Superpower", "Waterfall"]},
       {"species": "Klinklang", "item": "Leftovers", "ability": "Clear Body", "happiness": 0, "evs": {"hp": 160, "atk": 252, "spe": 96}, "nature": "Adamant", "moves": ["Frustration", "Gear Grind", "Shift Gear", "Substitute"]},
       {"species": "Lanturn", "gender": "M", "item": "Assault Vest", "ability": "Volt Absorb", "evs": {"spa": 252, "spd": 132, "spe": 124}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Scald", "Signal Beam", "Volt Switch"]},
+      {"species": "Piloswine", "gender": "M", "item": "Eviolite", "ability": "Thick Fat", "evs": {"hp": 244, "atk": 252, "spe": 12}, "nature": "Adamant", "moves": ["Earthquake", "Ice Shard", "Icicle Crash", "Stealth Rock"]},
       {"species": "Vileplume", "gender": "M", "item": "Black Sludge", "ability": "Effect Spore", "evs": {"hp": 200, "spa": 252, "spd": 4, "spe": 52}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Giga Drain", "Moonblast", "Sludge Bomb", "Synthesis"]},
       {"species": "Xatu", "gender": "M", "item": "Rocky Helmet", "ability": "Magic Bounce", "evs": {"hp": 252, "def": 240, "spe": 16}, "nature": "Timid", "moves": ["Heat Wave", "Psychic", "Roost", "U-turn"]}
     ]
@@ -46,9 +46,9 @@
   {
     "name": "GRUMPIG STALL",
     "data": [
-      {"species": "Mantine", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 252, "def": 240, "spe": 16}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Air Slash", "Defog", "Rest", "Scald"]},
       {"species": "Audino", "gender": "M", "item": "Audinite", "ability": "Regenerator", "evs": {"hp": 252, "def": 128, "spd": 128}, "nature": "Calm", "moves": ["Dazzling Gleam", "Knock Off", "Protect", "Wish"]},
       {"species": "Grumpig", "gender": "M", "item": "Leftovers", "ability": "Thick Fat", "evs": {"hp": 252, "def": 4, "spd": 252}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Heal Bell", "Psychic", "Thunder Wave", "Whirlwind"]},
+      {"species": "Mantine", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 252, "def": 240, "spe": 16}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Air Slash", "Defog", "Rest", "Scald"]},
       {"species": "Quagsire", "gender": "M", "item": "Leftovers", "ability": "Unaware", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Relaxed", "moves": ["Curse", "Earthquake", "Recover", "Scald"]},
       {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 252, "def": 56, "spd": 200}, "nature": "Impish", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]},
       {"species": "Vileplume", "gender": "M", "item": "Black Sludge", "ability": "Effect Spore", "evs": {"hp": 252, "def": 160, "spd": 96}, "nature": "Bold", "ivs": {"atk": 0, "spa": 30, "spe": 30}, "moves": ["Giga Drain", "Hidden Power Fire", "Moonlight", "Sludge Bomb"]}
@@ -70,10 +70,10 @@
     "name": "Shell Smash Omastar Offense",
     "author": "Rapture",
     "data": [
-      {"species": "Omastar", "gender": "M", "item": "Shuca Berry", "ability": "Shell Armor", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Modest", "moves": ["Earth Power", "Hydro Pump", "Ice Beam", "Shell Smash"]},
       {"species": "Magmortar", "gender": "M", "item": "Assault Vest", "ability": "Vital Spirit", "evs": {"hp": 64, "spa": 252, "spe": 192}, "nature": "Mild", "moves": ["Earthquake", "Fire Blast", "Hidden Power Grass", "Thunderbolt"], "ivs": {"atk": 30, "spa": 30}},
       {"species": "Mesprit", "item": "Colbur Berry", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "moves": ["Ice Beam", "Psychic", "Signal Beam", "Stealth Rock"]},
       {"species": "Mismagius", "gender": "M", "item": "Colbur Berry", "ability": "Levitate", "evs": {"hp": 252, "def": 4, "spe": 252}, "nature": "Timid", "moves": ["Hex", "Memento", "Taunt", "Will-O-Wisp"]},
+      {"species": "Omastar", "gender": "M", "item": "Shuca Berry", "ability": "Shell Armor", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Modest", "moves": ["Earth Power", "Hydro Pump", "Ice Beam", "Shell Smash"]},
       {"species": "Shiftry", "gender": "M", "item": "Life Orb", "ability": "Chlorophyll", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Lonely", "moves": ["Defog", "Knock Off", "Leaf Storm", "Sucker Punch"]},
       {"species": "Tauros", "item": "Life Orb", "ability": "Sheer Force", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Earthquake", "Fire Blast", "Iron Tail", "Rock Climb"]}
     ]
@@ -82,22 +82,22 @@
     "name": "Work Up Tauros",
     "author": "Eternally",
     "data": [
-      {"species": "Tauros", "item": "Life Orb", "ability": "Sheer Force", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Earthquake", "Fire Blast", "Rock Climb", "Work Up"]},
       {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Guts", "evs": {"atk": 252, "spd": 204, "spe": 52}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Knock Off", "Stone Edge"]},
       {"species": "Magmortar", "gender": "M", "item": "Assault Vest", "ability": "Vital Spirit", "evs": {"hp": 96, "spa": 252, "spe": 160}, "nature": "Modest", "moves": ["Earthquake", "Fire Blast", "Hidden Power Grass", "Thunderbolt"], "ivs": {"atk": 30, "spa": 30}},
       {"species": "Mesprit", "item": "Choice Specs", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Healing Wish", "Ice Beam", "Psychic", "Signal Beam"]},
       {"species": "Pelipper", "gender": "M", "item": "Leftovers", "ability": "Keen Eye", "evs": {"hp": 248, "def": 156, "spd": 104}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Hurricane", "Roost", "Scald"]},
-      {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 244, "atk": 96, "spd": 164}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]}
+      {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 244, "atk": 96, "spd": 164}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]},
+      {"species": "Tauros", "item": "Life Orb", "ability": "Sheer Force", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Earthquake", "Fire Blast", "Rock Climb", "Work Up"]}
     ]
   },
   {
     "name": "Malamar Bulky Offense",
     "author": "Abejas",
     "data": [
-      {"species": "Malamar", "gender": "M", "item": "Leftovers", "ability": "Contrary", "evs": {"hp": 252, "spd": 240, "spe": 16}, "nature": "Careful", "moves": ["Knock Off", "Rest", "Sleep Talk", "Superpower"]},
       {"species": "Archeops", "gender": "M", "ability": "Defeatist", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Acrobatics", "Earthquake", "Roost", "Stone Edge"]},
       {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 252, "def": 200, "spe": 56}, "nature": "Impish", "moves": ["Gunk Shot", "Seed Bomb", "Spikes", "Toxic Spikes"]},
       {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Thick Fat", "evs": {"atk": 216, "spd": 220, "spe": 72}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Fake Out", "Knock Off"]},
+      {"species": "Malamar", "gender": "M", "item": "Leftovers", "ability": "Contrary", "evs": {"hp": 252, "spd": 240, "spe": 16}, "nature": "Careful", "moves": ["Knock Off", "Rest", "Sleep Talk", "Superpower"]},
       {"species": "Pelipper", "gender": "M", "item": "Leftovers", "ability": "Keen Eye", "evs": {"hp": 252, "def": 252, "spa": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Hurricane", "Roost", "Scald"]},
       {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 248, "atk": 56, "spd": 204}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]}
     ]
@@ -118,10 +118,10 @@
     "name": "Copycat + Nasty Plot Liepard",
     "author": "Abejas",
     "data": [
-      {"species": "Liepard", "gender": "M", "item": "Black Glasses", "ability": "Prankster", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Copycat", "Dark Pulse", "Encore", "Nasty Plot"]},
       {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 52, "atk": 252, "spe": 204}, "nature": "Jolly", "moves": ["Drain Punch", "Gunk Shot", "Seed Bomb", "Spikes"]},
       {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Thick Fat", "evs": {"atk": 216, "spd": 220, "spe": 72}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Knock Off", "Thunder Punch"]},
       {"species": "Kangaskhan", "item": "Silk Scarf", "ability": "Scrappy", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Double-Edge", "Earthquake", "Fake Out", "Sucker Punch"]},
+      {"species": "Liepard", "gender": "M", "item": "Black Glasses", "ability": "Prankster", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Copycat", "Dark Pulse", "Encore", "Nasty Plot"]},
       {"species": "Rotom", "item": "Choice Scarf", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Shadow Ball", "Thunderbolt", "Trick", "Volt Switch"]},
       {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 248, "atk": 56, "spd": 204}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]}
     ]

@@ -27,9 +27,9 @@
     "name": "taunt nm fini",
     "author": "aiwla",
     "data": [
-      {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 104, "atk": 56, "def": 56, "spd": 172, "spe": 120}, "nature": "Adamant", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
       {"species": "Aerodactyl", "gender": "M", "item": "Aerodactylite", "ability": "Rock Head", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Dual Wingbeat", "Earthquake", "Pursuit", "Stone Edge"]},
       {"species": "Buzzwole", "item": "Life Orb", "ability": "Beast Boost", "evs": {"hp": 56, "atk": 252, "spe": 200}, "nature": "Adamant", "moves": ["Close Combat", "Darkest Lariat", "Dual Wingbeat", "Roost"]},
+      {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 104, "atk": 56, "def": 56, "spd": 172, "spe": 120}, "nature": "Adamant", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
       {"species": "Scizor", "gender": "M", "item": "Heavy-Duty Boots", "ability": "Technician", "evs": {"hp": 248, "atk": 128, "def": 120, "spe": 12}, "nature": "Adamant", "moves": ["Bullet Punch", "Roost", "Swords Dance", "U-turn"]},
       {"species": "Sinistcha", "item": "Ghostium Z", "ability": "Heatproof", "evs": {"hp": 248, "def": 228, "spa": 24, "spe": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Matcha Gotcha", "Shadow Ball", "Strength Sap"]},
       {"species": "Tapu Fini", "item": "Leftovers", "ability": "Misty Surge", "evs": {"hp": 248, "def": 108, "spe": 152}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Moonblast", "Nature's Madness", "Scald", "Taunt"]}
@@ -39,9 +39,9 @@
     "name": "Specs Keld + CB Sciz ft. Slowking speed fix",
     "author": "BM Ursaluna",
     "data": [
-      {"species": "Keldeo-Resolute", "item": "Choice Specs", "ability": "Justified", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Flip Turn", "Hydro Pump", "Secret Sword", "Vacuum Wave"]},
       {"species": "Aerodactyl", "gender": "M", "item": "Aerodactylite", "ability": "Pressure", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Dual Wingbeat", "Earthquake", "Roost", "Stone Edge"]},
       {"species": "Excadrill", "gender": "M", "item": "Leftovers", "ability": "Mold Breaker", "evs": {"hp": 104, "atk": 56, "def": 56, "spd": 176, "spe": 116}, "nature": "Adamant", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Stealth Rock"]},
+      {"species": "Keldeo-Resolute", "item": "Choice Specs", "ability": "Justified", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Flip Turn", "Hydro Pump", "Secret Sword", "Vacuum Wave"]},
       {"species": "Scizor", "gender": "M", "item": "Choice Band", "ability": "Technician", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Bullet Punch", "Dual Wingbeat", "Knock Off", "U-turn"]},
       {"species": "Serperior", "gender": "M", "item": "Heavy-Duty Boots", "ability": "Contrary", "evs": {"hp": 164, "spa": 92, "spe": 252}, "nature": "Timid", "moves": ["Defog", "Glare", "Leaf Storm", "Synthesis"]},
       {"species": "Slowbro", "gender": "M", "item": "Heavy-Duty Boots", "ability": "Regenerator", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Relaxed", "ivs": {"atk": 0, "spe": 0}, "moves": ["Scald", "Slack Off", "Teleport", "Thunder Wave"]}
@@ -63,23 +63,23 @@
     "name": "wish clef offense",
     "author": "Rafadude",
     "data": [
-      {"species": "Victini", "item": "Heavy-Duty Boots", "ability": "Victory Star", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Bolt Strike", "Toxic", "U-turn", "V-create"]},
       {"species": "Aegislash", "gender": "M", "item": "Ghostium Z", "ability": "Stance Change", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Shadow Claw", "Shadow Sneak", "Swords Dance"]},
       {"species": "Clefable", "gender": "M", "item": "Leftovers", "ability": "Magic Guard", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Moonblast", "Protect", "Thunder Wave", "Wish"]},
       {"species": "Hydreigon", "gender": "M", "item": "Choice Scarf", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Dark Pulse", "Draco Meteor", "Fire Blast", "U-turn"]},
       {"species": "Serperior", "gender": "M", "item": "Rocky Helmet", "ability": "Contrary", "evs": {"hp": 164, "spa": 92, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Glare", "Leaf Storm", "Synthesis"]},
-      {"species": "Swampert", "gender": "M", "item": "Leftovers", "ability": "Torrent", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Relaxed", "ivs": {"spe": 0}, "moves": ["Earthquake", "Flip Turn", "Stealth Rock", "Toxic"]}
+      {"species": "Swampert", "gender": "M", "item": "Leftovers", "ability": "Torrent", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Relaxed", "ivs": {"spe": 0}, "moves": ["Earthquake", "Flip Turn", "Stealth Rock", "Toxic"]},
+      {"species": "Victini", "item": "Heavy-Duty Boots", "ability": "Victory Star", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Bolt Strike", "Toxic", "U-turn", "V-create"]}
     ]
   },
   {
     "name": "LO Hydreigon + Fini Lure Balance",
     "author": "Niadev",
     "data": [
-      {"species": "Hydreigon", "gender": "M", "item": "Life Orb", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Dark Pulse", "Draco Meteor", "Fire Blast", "Roost"]},
       {"species": "Aerodactyl", "gender": "M", "item": "Aerodactylite", "ability": "Pressure", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Dual Wingbeat", "Earthquake", "Roost", "Stone Edge"]},
       {"species": "Buzzwole", "item": "Poisonium Z", "ability": "Beast Boost", "evs": {"hp": 56, "atk": 252, "spe": 200}, "nature": "Adamant", "moves": ["Close Combat", "Earthquake", "Poison Jab", "Roost"]},
       {"species": "Celesteela", "item": "Leftovers", "ability": "Beast Boost", "evs": {"hp": 252, "def": 4, "spd": 252}, "nature": "Careful", "moves": ["Earthquake", "Heavy Slam", "Leech Seed", "Protect"]},
       {"species": "Hippowdon", "gender": "M", "item": "Rocky Helmet", "ability": "Sand Force", "evs": {"hp": 248, "atk": 8, "def": 80, "spd": 172}, "nature": "Impish", "moves": ["Earthquake", "Slack Off", "Stealth Rock", "Toxic"]},
+      {"species": "Hydreigon", "gender": "M", "item": "Life Orb", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Dark Pulse", "Draco Meteor", "Fire Blast", "Roost"]},
       {"species": "Rotom-Wash", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 248, "def": 204, "spe": 56}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Hydro Pump", "Pain Split", "Volt Switch"]}
     ]
   }
