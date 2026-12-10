@@ -1,6 +1,6 @@
 {
   "Bulbasaur": {"lc": {"sets": {"Sleeper": {}}}, "petitcup": {"sets": {"Swords Dance": {}}}, "lclevel100": {"sets": {"Sleeper": {}}}},
-  "Ivysaur": {"middlecup": {"sets": {"Sleeper": {}}}},
+  "Ivysaur": {"su": {"sets": {"Sleeper": {"description": "<p>Other Options: Substitute</p>"}}}, "middlecup": {"sets": {"Sleeper": {}}}},
   "Venusaur": {
     "pu": {"sets": {"Sleeper": {}}},
     "ou": {
@@ -17,7 +17,7 @@
     "nc1997": {"sets": {"Status Support": {}}}
   },
   "Charmander": {"lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Slash": {}, "Swords Dance": {}}}, "lclevel100": {"sets": {"Slash": {}}}},
-  "Charmeleon": {"zu": {"sets": {"Mixed Attacker": {"description": "<p>Other Options: Seismic Toss, Submission</p>"}}}, "middlecup": {"sets": {"Slash": {}}}},
+  "Charmeleon": {"zu": {"sets": {"Mixed Attacker": {"description": "<p>Other Options: Seismic Toss, Submission</p>"}}}, "su": {"sets": {"Mixed Attacker": {"description": "<p>Other Options: Body Slam, Seismic Toss</p>"}}}, "middlecup": {"sets": {"Slash": {}}}},
   "Charizard": {
     "ou": {
       "overview": "<p>Charizard is completely unviable in RBY OU, being outclassed by fellow Fire / Flying type Pokemon Moltres in almost every way. Moltres packs a higher Special stat and Agility, making it a more powerful threat better suited for the OU metagame. Charizard finds itself overwhelmed by common Water-types like Starmie, Slowbro, and Cloyster, and there's very little it can do in return. Additionally, while Swords Dance could make you assume it has some sort of niche, many better Swords Dance users exist such as Kingler, Kabutops, and Sandslash. The only benefits to using Charizard over Moltres are its base 100 Speed, Swords Dance, and Slash. +2 Hyper Beam or Earthquake can threaten most Pokemon, but it's difficult to use Swords Dance due to the omnipresence of Thunder Wave users like Alakazam and Starmie, and being paralyzed makes Charizard's fragility much more apparent. Its weaknesses to common attacking types leave it 2HKOed by Starmie, Slowbro, Zapdos, Jolteon, most Blizzards, and Gengar, as well as OHKOed by Rhydon and Golem. While Charizard is explosive after setting up, it just requires too much support and risk compared to its reward.</p>",
@@ -33,12 +33,12 @@
     "nc1997": {"sets": {"Fire Spin Pivot": {}}}
   },
   "Squirtle": {"lc": {"sets": {"Special Attacker": {}}}, "petitcup": {"sets": {"Bulky Attacker": {}}}, "lclevel100": {"sets": {"Bulky Attacker": {}}}},
-  "Wartortle": {"middlecup": {"sets": {"Mixed Attacker": {}}}},
+  "Wartortle": {"su": {"sets": {"Bulky Attacker": {"description": "<p>Other Options: Substitute</p>"}}}, "middlecup": {"sets": {"Mixed Attacker": {}}}},
   "Blastoise": {"nu": {"sets": {"Bulky Attacker": {"description": "<p>Other Options: Rest, Counter</p>"}}}, "nc1999": {"sets": {"Bulky Attacker": {}}}, "nc1997": {"sets": {"Dig": {}}}},
   "Caterpie": {"lc": {"sets": {"\"Support\"": {"description": "<p>Sample \"set.\"</p>"}}}},
   "Butterfree": {"zu": {"sets": {"Double Powder": {}}}},
   "Weedle": {"lc": {"sets": {"\"Support\"": {"description": "<p>Sample \"set.\"</p>"}}}},
-  "Beedrill": {"zu": {"sets": {"Don't use Beedrill": {"description": "<p>Other Options: Mega Drain</p>"}}}},
+  "Beedrill": {"zu": {"sets": {"Don't use Beedrill": {"description": "<p>Other Options: Mega Drain</p>"}}}, "su": {"sets": {"Setup Attacker": {"description": "<p>Other Options: Double-Edge, Mega Drain</p>"}}}},
   "Pidgey": {"lc": {"sets": {"Priority Attacker": {}}}, "lclevel100": {"sets": {"Mirror Move": {}}}},
   "Pidgeotto": {"middlecup": {"sets": {"Mirror Move": {}}}},
   "Pidgeot": {"pu": {"sets": {"Offensive": {"description": "<p>Other Options: Sand Attack, Wing Attack</p>"}}}},
@@ -60,13 +60,14 @@
   "Ekans": {"lc": {"sets": {"Physical Attacker": {}}}, "petitcup": {"sets": {"Glare": {}}}, "lclevel100": {"sets": {"Glare + Wrap": {}}}},
   "Arbok": {
     "zu": {"sets": {"Glare": {"description": "<p><strong>Other Options:</strong> Screech</p>"}}},
+    "su": {"sets": {"Fast Attacker": {"description": "<p>Other Options: Body Slam, Substitute</p>"}}},
     "ou": {
       "overview": "<p>Arbok is mostly outclassed by Victreebel in RBY OU in its only viable role as a Wrap user. Middling stats, being crippled by any status, lacking a viable Poison-type STAB move, and an awful typing for the metagame all make it difficult for Arbok to function. At best, Arbok is a mediocre addition to RBY OU Wrap teams.</p>",
       "sets": {"Wrapper": {"description": "<p>If Arbok is to be used at all, it should be using this set alongside Thunder Wave Dragonite and Stun Spore Victreebel in the hopes of overwhelming the opponent with Wrap and paralysis. Glare and Wrap are essential, allowing Arbok to paralyze faster threats and use Wrap to wear them down or safely switch out to a teammate. Earthquake 2HKOes Gengar, preventing it from PP stalling Wrap. Hyper Beam finishes off weakened threats. Rock Slide, Double-Edge, and Acid are weaker but lower-risk alternatives to Hyper Beam to hit Pokemon that resist Earthquake.</p>"}},
       "credits": {"writtenBy": [{"user_id": 233818, "username": "Enigami"}], "teams": [{"name": "Quality checked by", "members": [{"user_id": 265630, "username": "Amaranth"}, {"user_id": 424525, "username": "FriendOfMrGolem120"}]}, {"name": "Grammar checked by", "members": [{"user_id": 517429, "username": "Adeleine"}]}]}
     }
   },
-  "Pikachu": {"lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Offensive": {}}}, "lclevel100": {"sets": {"Offensive": {}}}},
+  "Pikachu": {"su": {"sets": {"Fast Attacker": {"description": "<p>Other Options: Agility, Substitute</p>"}}}, "lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Offensive": {}}}, "lclevel100": {"sets": {"Offensive": {}}}},
   "Raichu": {
     "uu": {"sets": {"Offensive": {"description": "<p>Other Options:</p>"}, "Agility": {"description": "<p>Other Options:</p>"}}},
     "tradebacksou": {"sets": {"Sleeper": {}}},
@@ -102,7 +103,7 @@
   "Nidorina": {"middlecup": {"sets": {"Mixed Attacker": {}}}},
   "Nidoqueen": {"tradebacksou": {"sets": {"Sleeper": {}}}, "nc1999": {"sets": {"Mixed Attacker": {}}}, "nc1997": {"sets": {"Mixed Sweeper": {}}}, "zu": {"sets": {"Mixed Attacker": {"description": "<p>Other Options: Counter, Rock Slide</p>"}}}},
   "Nidoran-M": {"lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Focus Energy Sweeper": {}}}, "lclevel100": {"sets": {"Mixed Attacker": {}}}},
-  "Nidorino": {"middlecup": {"sets": {"Mixed Attacker": {}}}},
+  "Nidorino": {"su": {"sets": {"BlizzBolt Attacker": {}}}, "middlecup": {"sets": {"Mixed Attacker": {}}}},
   "Nidoking": {
     "uu": {"sets": {"Mixed Attacker": {}}},
     "tradebacksou": {"sets": {"Lovely Kiss": {}, "Amnesia": {}}},
@@ -121,7 +122,7 @@
     "nc1999": {"sets": {"Focus Energy": {}}},
     "nc1997": {"sets": {"Mixed Sweeper": {}}}
   },
-  "Clefairy": {"lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Bulky Attacker": {}}}, "lclevel100": {"sets": {"Bulky Attacker": {}}}},
+  "Clefairy": {"su": {"sets": {"Support": {"description": "<p>Other Options: Counter, Seismic Toss, Sing, Thunderbolt</p>"}}}, "lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Bulky Attacker": {}}}, "lclevel100": {"sets": {"Bulky Attacker": {}}}},
   "Clefable": {
     "uu": {"sets": {"Support": {"description": "<p><strong>NOTE: Almost any Combination of the last two moves is viable</strong></p>"}}},
     "tradebacksou": {"sets": {"Amnesia": {}}},
@@ -149,7 +150,7 @@
   "Jigglypuff": {"lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Counter": {}}}, "lclevel100": {"sets": {"Mixed Attacker": {}}}},
   "Wigglytuff": {"pu": {"sets": {"Bulky Support": {"description": "<p>Other Options: Body Slam, Psychic</p>"}}}, "zu": {"sets": {"Support": {"description": "<p>Other Options: Sing, Counter, Body Slam</p>"}}}, "nu": {"sets": {"Support": {"description": "<p>Other Options: Sing</p>"}}}},
   "Zubat": {"lc": {"sets": {"Mixed Attacker": {}}}, "lclevel100": {"sets": {"Offensive": {}}}},
-  "Golbat": {"zu": {"sets": {"Don't use Golbat": {}}}},
+  "Golbat": {"zu": {"sets": {"Don't use Golbat": {}}}, "su": {"sets": {"Fast Attacker": {"description": "<p>Other Options: Screech</p>"}}}},
   "Oddish": {"lc": {"sets": {"Status Spreader": {}}}, "lclevel100": {"sets": {"Sleeper": {}}}},
   "Gloom": {"middlecup": {"sets": {"Double Powder": {}}}},
   "Vileplume": {"zu": {"sets": {"Double Powder": {}}}},
@@ -157,9 +158,9 @@
   "Parasect": {"nc1997": {"sets": {"Double Powder": {}}}, "zu": {"sets": {"Double Powder": {}}}},
   "Venonat": {"lc": {"sets": {"Status Spreader": {}}}, "lclevel100": {"sets": {"Sleeper": {}}}},
   "Venomoth": {"uu": {"sets": {"Double Powder": {}}}, "nu": {"sets": {"Double Powder": {"description": "<p>Other options: Substitute</p>"}}}, "nc1999": {"sets": {"Paralysis Support": {}}}, "nc1997": {"sets": {"Double Powder": {}}}},
-  "Diglett": {"lc": {"sets": {"Physical Sweeper": {}}}, "petitcup": {"sets": {"Physical Sweeper": {}}}, "lclevel100": {"sets": {"Physical Sweeper": {}}}},
+  "Diglett": {"su": {"sets": {"Fast Attacker": {"description": "<p>Other Options: Body Slam</p>"}}}, "lc": {"sets": {"Physical Sweeper": {}}}, "petitcup": {"sets": {"Physical Sweeper": {}}}, "lclevel100": {"sets": {"Physical Sweeper": {}}}},
   "Dugtrio": {"uu": {"sets": {"Offensive": {}}}, "pikacup": {"sets": {"Physical Sweeper": {}}}, "nc1997": {"sets": {"Physical Sweeper": {}}}},
-  "Meowth": {"lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Revenge Killer": {}}}, "lclevel100": {"sets": {"Slash": {}}}},
+  "Meowth": {"su": {"sets": {"Fast Attacker": {"description": "<p>Other Options: Body Slam</p>"}}}, "lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Revenge Killer": {}}}, "lclevel100": {"sets": {"Slash": {}}}},
   "Persian": {
     "uu": {"sets": {"Offensive": {"description": "<p>Other Options: Substitute, Growl</p>"}}},
     "stadiumou": {
@@ -255,7 +256,7 @@
     }
   },
   "Machop": {"lc": {"sets": {"Physical Attacker": {}}}, "petitcup": {"sets": {"All-Out Attacker": {}}}, "lclevel100": {"sets": {"All-Out Attacker": {}}}},
-  "Machoke": {"middlecup": {"sets": {"All-Out Attacker": {}}}},
+  "Machoke": {"su": {"sets": {"Bulky Attacker": {"description": "<p>Other Options: Counter, Low Kick</p>"}}}, "middlecup": {"sets": {"All-Out Attacker": {}}}},
   "Machamp": {
     "1v1": {"sets": {"All-Out Attacker": {}}},
     "pu": {"sets": {"Bulky Attacker": {"description": "<p>Other Options: Fire Blast</p>"}}},
@@ -271,7 +272,7 @@
     }
   },
   "Bellsprout": {"lc": {"sets": {"Status Spreader": {}}}, "petitcup": {"sets": {"Swords Dance": {}}}, "lclevel100": {"sets": {"Swords Dance + Wrap": {}}}},
-  "Weepinbell": {"middlecup": {"sets": {"Wrapper": {}}}},
+  "Weepinbell": {"su": {"sets": {"Double Powder": {}}}, "middlecup": {"sets": {"Wrapper": {}}}},
   "Victreebel": {
     "uu": {"sets": {"Double Powder": {"description": "<p>Other Options: Body Slam / Substitute</p>"}}},
     "stadiumou": {"sets": {"Swords Dance + Wrap": {}}},
@@ -305,7 +306,7 @@
   },
   "Tentacool": {"lc": {"sets": {"Special Attacker": {}}}, "lclevel100": {"sets": {"Swords Dance + Wrap": {}, "Wrap Pivot": {}}}, "zu": {"sets": {"Special Attacker": {}}}},
   "Tentacruel": {"uu": {"sets": {"Swords Dance": {}, "Substitute + Toxic": {}}}, "tradebacksou": {"sets": {"Wrap": {}}}, "pikacup": {"sets": {"Wrap": {}}}, "nu": {"sets": {"Swords Dance": {"description": "<p>Other Options: Double-Edge</p>"}}}, "nc1999": {"sets": {"Wrapper": {}}}, "nc1997": {"sets": {"Wrap Pivot": {}}}, "stabmons": {"sets": {"STABmons": {}}}},
-  "Geodude": {"lc": {"sets": {"Physical Attacker": {}}}, "petitcup": {"sets": {"Explosion": {}}}, "lclevel100": {"sets": {"Explosion": {}}}},
+  "Geodude": {"su": {"sets": {"Explosion": {"description": "<p>Other Options: Body Slam</p>"}}}, "lc": {"sets": {"Physical Attacker": {}}}, "petitcup": {"sets": {"Explosion": {}}}, "lclevel100": {"sets": {"Explosion": {}}}},
   "Graveler": {"pu": {"sets": {"Tank": {"description": "<p>Other Options: Body Slam, Counter</p>"}}}, "middlecup": {"sets": {"Explosion": {}}}},
   "Golem": {
     "uu": {"sets": {"Explosion": {}}},
@@ -345,7 +346,7 @@
     "1v1": {"sets": {"Rest 3 Attacks": {}}, "credits": {"writtenBy": [], "teams": [{"name": "Set(s) by", "members": [{"user_id": 298753, "username": "Elo Bandit"}]}]}},
     "nc1997": {"sets": {"Explosion": {}}}
   },
-  "Ponyta": {"lc": {"sets": {"Agility Sweeper": {}}}, "lclevel100": {"sets": {"AgiliSpin": {}}}, "zu": {"sets": {"Offensive": {"description": "<p>Other Options: Stomp</p>"}}}},
+  "Ponyta": {"su": {"sets": {"Fast Attacker": {"description": "<p>Other Options: Stomp</p>"}}}, "lc": {"sets": {"Agility Sweeper": {}}}, "lclevel100": {"sets": {"AgiliSpin": {}}}, "zu": {"sets": {"Offensive": {"description": "<p>Other Options: Stomp</p>"}}}},
   "Rapidash": {"uu": {"sets": {"Offensive": {}}}, "tradebacksou": {"sets": {"Sleeper": {}}}, "nc1999": {"sets": {"AgiliSpin": {}}}, "nc1997": {"sets": {"AgiliSpin": {}}}},
   "Slowpoke": {"lc": {"sets": {"Mixed Attacker": {}}}, "lclevel100": {"sets": {"Amnesia": {}}}, "zu": {"sets": {"Amnesia": {"description": "<p><strong>Other Options:</strong> Blizzard, Fire Blast, Reflect, Rest</p>"}}}},
   "Slowbro": {
@@ -380,8 +381,8 @@
   },
   "Magnemite": {"lc": {"sets": {"Special Attacker": {}}}, "lclevel100": {"sets": {"Special Wallbreaker": {}}}},
   "Magneton": {"nu": {"sets": {"Support": {"description": "<p>Other Options: Substitute</p>"}}}, "nc1997": {"sets": {"Double Team + Rest": {}}}},
-  "Farfetch’d": {"petitcup": {"sets": {"Swords Dance": {}}}, "zu": {"sets": {"Don't use Farfetch'd": {"description": "<p>Other Options: Swords Dance</p>"}}}},
-  "Doduo": {"lc": {"sets": {"Agility Sweeper": {}}}, "lclevel100": {"sets": {"Agility Sweeper": {}}}},
+  "Farfetch’d": {"su": {"sets": {"Agility": {"description": "<p>Other Options: Reflect, Swords Dance</p>"}}}, "petitcup": {"sets": {"Swords Dance": {}}}, "zu": {"sets": {"Don't use Farfetch'd": {"description": "<p>Other Options: Swords Dance</p>"}}}},
+  "Doduo": {"su": {"sets": {"Agility": {"description": "<p>Other Options: Substitute</p>"}}}, "lc": {"sets": {"Agility Sweeper": {}}}, "lclevel100": {"sets": {"Agility Sweeper": {}}}},
   "Dodrio": {
     "uu": {"sets": {"Offensive": {"description": "<p>Other Options: Substitute</p>"}}},
     "ou": {
@@ -401,7 +402,7 @@
   "Dewgong": {"nu": {"sets": {"Bulky Attacker": {}}}, "nc1999": {"sets": {"Horn Drill": {}}}, "nc1997": {"sets": {"Double Team + Rest": {}}}},
   "Grimer": {"lc": {"sets": {"Mixed Attacker": {}}}, "lclevel100": {"sets": {"Explosion": {}}}},
   "Muk": {"pikacup": {"sets": {"Explosion": {}}}, "zu": {"sets": {"Explosion": {"description": "<p><strong>Other Options:</strong> Acid Armor, Hyper Beam, Mega Drain, Sludge</p>"}}}},
-  "Shellder": {"lc": {"sets": {"Clamp": {}}}, "petitcup": {"sets": {"Clamp Pivot": {}}}, "lclevel100": {"sets": {"Clamp Pivot": {}}}},
+  "Shellder": {"su": {"sets": {"Explosion": {}}}, "lc": {"sets": {"Clamp": {}}}, "petitcup": {"sets": {"Clamp Pivot": {}}}, "lclevel100": {"sets": {"Clamp Pivot": {}}}},
   "Cloyster": {
     "tradebacksou": {"sets": {"Standard": {}}},
     "stadiumou": {
@@ -545,7 +546,7 @@
       "credits": {"writtenBy": [{"user_id": 236353, "username": "Plague von Karma"}], "teams": [{"name": "Quality checked by", "members": [{"user_id": 123746, "username": "Sceptross"}, {"user_id": 265630, "username": "Amaranth"}]}, {"name": "Grammar checked by", "members": [{"user_id": 517429, "username": "Adeleine"}, {"user_id": 240732, "username": "Astra"}]}]}
     }
   },
-  "Voltorb": {"lc": {"sets": {"Fast Attacker": {}}}, "petitcup": {"sets": {"Explosion": {}}}, "lclevel100": {"sets": {"Explosion": {}}}},
+  "Voltorb": {"su": {"sets": {"Fast Attacker": {"description": "<p>Other Options: Screech, Take Down</p>"}}}, "lc": {"sets": {"Fast Attacker": {}}}, "petitcup": {"sets": {"Explosion": {}}}, "lclevel100": {"sets": {"Explosion": {}}}},
   "Electrode": {"uu": {"sets": {"Offensive": {"description": "<p>Other Options: Take Down, Screech</p>"}}}, "1v1": {"sets": {"Screech + Hyper Beam": {}}}, "pikacup": {"sets": {"Explosion": {}}}, "nc1997": {"sets": {"Explosion": {}}}, "ubers": {"sets": {"Offensive": {}}}, "nu": {"sets": {"Offensive": {"description": "<p>Other Options:</p>"}}}},
   "Exeggcute": {"pu": {"sets": {"Double Powder": {}}}, "nu": {"sets": {"Double Powder": {}}}, "lc": {"sets": {"Status Spreader": {}}}, "petitcup": {"sets": {"Mixed Wall": {}}}, "lclevel100": {"sets": {"Sleeper": {}}}},
   "Exeggutor": {
@@ -586,8 +587,9 @@
     }
   },
   "Cubone": {"lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Mixed Attacker": {}}}, "lclevel100": {"sets": {"Counter": {}}}},
-  "Marowak": {"nc1997": {"sets": {"Counter": {}}}, "zu": {"sets": {"Don't use Marowak": {"description": "<p>Other Options: Substitute, Body Slam</p>"}}}},
+  "Marowak": {"su": {"sets": {"Bulky Attacker": {"description": "<p>Other Options: Counter, Hyper Beam, Rest</p>"}}}, "nc1997": {"sets": {"Counter": {}}}, "zu": {"sets": {"Don't use Marowak": {"description": "<p>Other Options: Substitute, Body Slam</p>"}}}},
   "Hitmonlee": {
+    "su": {"sets": {"Fast Attacker": {"description": "<p>Other Options: Counter, Meditate, Substitute</p>"}}},
     "1v1": {
       "overview": "<p>Despite its pitiful defenses and typing, Hitmonlee finds itself as a niche but quite useful Pokemon in RBY 1v1, thanks to its strong Attack, respectable Speed, and incredibly important matchup against Snorlax, the best Pokemon in the tier.</p>",
       "comments": "<h3>Other Options</h3> <p>Counter can potentially be used to improve odds in Normal- and Fighting-type matchups like Machamp, opposing Hitmonlee, and Persian.</p> <h3>Checks and Counters</h3> <p><strong>Tauros</strong>: Tauros is faster than Hitmonlee and can find easy 2HKOs with Body Slam and Hyper Beam.</p> <p><strong>Rhydon</strong>: While Hitmonlee can attempt to flinch it with Rolling Kick, it is not very likely, and Rhydon’s Earthquake is a 2HKO. Hitmonlee’s Rolling Kick is a 3HKO, and High Jump Kick has a very low chance to 2HKO Rhydon, so the matchup is in Rhydon's favor.</p> <p><strong>Pokemon Hitmonlee Cannot Hit Super Effectively</strong>: Hitmonlee matches up really poorly against every strong special attacker due to its abysmal bulk, and without any super effective damage, Hitmonlee struggles to break through them. It particuarly struggles against Pokemon with Psychic- and Flying-type moves like Alakazam, Starmie, Exeggutor, Slowbro, Jynx, Gengar and Zapdos.</p>",
@@ -600,9 +602,10 @@
     },
     "zu": {"sets": {"Substitute + Counter": {}}}
   },
-  "Hitmonchan": {"zu": {"sets": {"Don't use Hitmonchan": {"description": "<p>Other Options: Ice Punch</p>"}}}},
+  "Hitmonchan": {"zu": {"sets": {"Don't use Hitmonchan": {"description": "<p>Other Options: Ice Punch</p>"}}}, "su": {"sets": {"Agility": {"description": "<p>Other Options: Counter, Substitute</p>"}}}},
   "Lickitung": {
     "zu": {"sets": {"Mixed Attacker": {"description": "<p>Other Options: Hyper Beam</p>"}, "Swords Dance": {"description": "<p>Other Options: Earthquake, Blizzard</p>"}}},
+    "su": {"sets": {"Mixed Attacker": {}, "Swords Dance": {"description": "<p>Other Options: Counter, Surf</p>"}}},
     "ou": {
       "overview": "<p>Lickitung has many desirable traits among OU Swords Dance users that make it stand out from the crowd. These include STAB Body Slam, Hyper Beam, and Wrap, all the physical and special coverage it could ever want, and bulk roughly on par with Tauros. Unfortunately, its wide movepool and STAB Hyper Beam are let down by its abysmal base 55 Attack, making its STAB moves no more powerful than any other Swords Dance user's non-STAB attacks, and its awful base 30 Speed ties it for the slowest fully evolved Pokemon in the entire game. Lickitung is very easy to play around once paralyzed, making it extremely risky to stay in on anything that can paralyze it.</p> <p>Nearly every unique trait Lickitung has is eclipsed by another Pokemon. Its role as a Swords Dance user with Wrap is taken by Victreebel, its Water-type coverage is done better by Kabutops and Kingler, and its ability to hit Gengar with Earthquake is outclassed by Sandslash's STAB Earthquake. Its only redeeming traits are its STAB Hyper Beam and that, unlike other Swords Dance users, it has no blatant defensive weaknesses thanks to its decent bulk and strong Normal typing, which has no common weaknesses and allows it to avoid Body Slam paralysis. Although Lickitung has many positive traits as an OU Swords Dance user, its positives are heavily outweighed by its negatives, making it extremely impractical and difficult to use.</p>",
       "sets": {
@@ -615,7 +618,7 @@
   },
   "Koffing": {"lc": {"sets": {"Mixed Attacker": {}}}, "lclevel100": {"sets": {"Explosion": {}}}},
   "Weezing": {"zu": {"sets": {"Explosion": {"description": "<p>Other Options: Sludge</p>"}}}},
-  "Rhyhorn": {"lc": {"sets": {"Physical Attacker": {}}}, "lclevel100": {"sets": {"Substitute Attacker": {}}}},
+  "Rhyhorn": {"su": {"sets": {"Bulky Attacker": {"description": "<p>Other Options: Rest</p>"}}}, "lc": {"sets": {"Physical Attacker": {}}}, "lclevel100": {"sets": {"Substitute Attacker": {}}}},
   "Rhydon": {
     "tradebacksou": {"sets": {"Standard": {}}},
     "stadiumou": {
@@ -733,9 +736,9 @@
     "nc1997": {"sets": {"Wallbreaker": {}}},
     "stabmons": {"sets": {"STABmons": {}}}
   },
-  "Horsea": {"lc": {"sets": {"Agility Sweeper": {}}}, "petitcup": {"sets": {"Late-game Cleaner": {}}}, "lclevel100": {"sets": {"Agility Sweeper": {}}}},
+  "Horsea": {"su": {"sets": {"Agility": {"description": "<p>Other Options: Substitute</p>"}}}, "lc": {"sets": {"Agility Sweeper": {}}}, "petitcup": {"sets": {"Late-game Cleaner": {}}}, "lclevel100": {"sets": {"Agility Sweeper": {}}}},
   "Seadra": {"nu": {"sets": {"Agility": {}, "Smokescreen + Rest": {}}}},
-  "Goldeen": {"lc": {"sets": {"Agility Sweeper": {}}}, "petitcup": {"sets": {"Bubble Beam + Horn Drill": {}}}, "lclevel100": {"sets": {"Agility Sweeper": {}}}},
+  "Goldeen": {"su": {"sets": {"Agility": {"description": "<p>Other Options: Substitute</p>"}}}, "lc": {"sets": {"Agility Sweeper": {}}}, "petitcup": {"sets": {"Bubble Beam + Horn Drill": {}}}, "lclevel100": {"sets": {"Agility Sweeper": {}}}},
   "Seaking": {
     "tradebacksou": {
       "overview": "<p>With the addition of Swords Dance into its movepool, Seaking manages to function as a competent setup sweeper. With STAB Surf as an added bonus, it also blasts through common Hyper Beam switch-ins, such as Rhydon. Agility distinguishes Seaking from its competing Swords Dance users, as, even when paralyzed, it still poses a threat to sweep if the opposing team has been damaged. Once set up, Seaking can be a difficult Pokemon to stop, KOing frailer Pokemon such as Persian and Jolteon from over 75% HP with Hyper Beam. Seaking is decently sturdy as well, surviving two hits from Starmie's Thunderbolt and Alakazam's Thunder Punch a significant majority of the time, giving it more opportunities to set up than Kingler.</p> <p>However, Seaking has to use both Swords Dance and Agility to pose any threat to the opposition. With only Surf and a single physical attack in its attacking moveset due to this—most likely Hyper Beam or the middling Double-Edge—Seaking is not surpassingly rewarding either, struggling to break through bulky Pokemon like Reflect Chansey. It's also completely incapable of breaking through the common Gengar and is struck with Thunderbolt in return; the improved coverage of staples like Thunder Punch for Alakazam and Hypno does not help its case either. Seaking is rarely seen in Tradebacks OU by account of its committal nature and unexceptional reward, normally finding itself competing with Kingler, which, while lacking Agility, has far better damage output for the effort put in.</p>",
@@ -1098,7 +1101,7 @@
     "nc1999": {"sets": {"Horn Drill": {}}},
     "nc1997": {"sets": {"Double Team + Rest": {}}}
   },
-  "Kabuto": {"lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Mixed Attacker": {}}}, "lclevel100": {"sets": {"Slash": {}}}},
+  "Kabuto": {"su": {"sets": {"Mixed Attacker": {"description": "<p>Other Options: Rest, Substitute</p>"}}}, "lc": {"sets": {"Mixed Attacker": {}}}, "petitcup": {"sets": {"Mixed Attacker": {}}}, "lclevel100": {"sets": {"Slash": {}}}},
   "Kabutops": {
     "stadiumou": {"sets": {"Rest": {}}},
     "stabmons": {"sets": {"STABmons": {}}},
@@ -1282,7 +1285,7 @@
     "nc1999": {"sets": {"Fire Spin": {}}},
     "nc1997": {"sets": {"AgiliSpin": {}}}
   },
-  "Dratini": {"lc": {"sets": {"Agility Sweeper": {}}}, "petitcup": {"sets": {"Agility Sweeper": {}}}, "lclevel100": {"sets": {"AgiliWrap": {}, "Wrap Pivot": {}}}},
+  "Dratini": {"su": {"sets": {"Thunder Wave": {}, "Agility": {"description": "<p>Other Options: Body Slam, Hyper Beam</p>"}}}, "lc": {"sets": {"Agility Sweeper": {}}}, "petitcup": {"sets": {"Agility Sweeper": {}}}, "lclevel100": {"sets": {"AgiliWrap": {}, "Wrap Pivot": {}}}},
   "Dragonair": {
     "pikacup": {"sets": {"Dragon Rage": {}, "AgiliWrap": {}}},
     "zu": {"sets": {"Agility": {}, "Support": {}}},
