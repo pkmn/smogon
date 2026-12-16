@@ -1,5 +1,7 @@
 [
   {
+    "name": "FrilSpikes, LpZ",
+    "author": "BWPUsamples",
     "data": [
       {"species": "Frillish", "gender": "M", "item": "Eviolite", "ability": "Water Absorb", "evs": {"hp": 252, "def": 140, "spd": 84, "spe": 32}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Night Shade", "Recover", "Taunt", "Will-O-Wisp"]},
       {"species": "Glalie", "gender": "M", "item": "Leftovers", "ability": "Inner Focus", "evs": {"hp": 248, "spa": 8, "spe": 252}, "nature": "Naive", "moves": ["Earthquake", "Ice Beam", "Spikes", "Taunt"]},
@@ -10,6 +12,8 @@
     ]
   },
   {
+    "name": "Shiftry Offense, Tack",
+    "author": "BWPUsamples",
     "data": [
       {"species": "Bronzor", "item": "Eviolite", "ability": "Levitate", "evs": {"hp": 252, "def": 140, "spd": 100, "spe": 16}, "nature": "Bold", "moves": ["Psywave", "Rest", "Stealth Rock", "Toxic"]},
       {"species": "Grumpig", "gender": "M", "item": "Choice Scarf", "ability": "Thick Fat", "evs": {"hp": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Heal Bell", "Psychic", "Signal Beam", "Trick"]},
@@ -20,6 +24,8 @@
     ]
   },
   {
+    "name": "Pikachu Bulky Offense, TyCarter",
+    "author": "BWPUsamples",
     "data": [
       {"species": "Clefairy", "gender": "M", "item": "Eviolite", "ability": "Magic Guard", "evs": {"hp": 248, "def": 8, "spd": 208, "spe": 44}, "nature": "Careful", "ivs": {"atk": 0}, "moves": ["Encore", "Heal Bell", "Seismic Toss", "Soft-Boiled"]},
       {"species": "Golduck", "gender": "M", "item": "Choice Scarf", "ability": "Cloud Nine", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Focus Blast", "Hidden Power Electric", "Hydro Pump", "Ice Beam"], "ivs": {"spa": 30}},
@@ -30,6 +36,8 @@
     ]
   },
   {
+    "name": "Vileplume Balance, LpZ",
+    "author": "BWPUsamples",
     "data": [
       {"species": "Bronzor", "item": "Eviolite", "ability": "Levitate", "evs": {"hp": 252, "def": 128, "spd": 116, "spe": 12}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Psywave", "Rest", "Sleep Talk", "Toxic"]},
       {"species": "Clefairy", "gender": "M", "item": "Eviolite", "ability": "Magic Guard", "evs": {"hp": 248, "def": 68, "spd": 144, "spe": 48}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Encore", "Seismic Toss", "Soft-Boiled", "Thunder Wave"]},
@@ -40,6 +48,8 @@
     ]
   },
   {
+    "name": "Muk Offense, Akir",
+    "author": "BWPUsamples",
     "data": [
       {"species": "Golduck", "gender": "F", "item": "Choice Scarf", "ability": "Cloud Nine", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 3, "spa": 30}, "moves": ["Focus Blast", "Hidden Power Electric", "Ice Beam", "Surf"]},
       {"species": "Leafeon", "gender": "M", "item": "Normal Gem", "ability": "Chlorophyll", "evs": {"hp": 40, "atk": 252, "spe": 216}, "nature": "Jolly", "moves": ["Double-Edge", "Leaf Blade", "Swords Dance", "Synthesis"]},
@@ -50,6 +60,8 @@
     ]
   },
   {
+    "name": "SD Monferno Spikes, Accel",
+    "author": "BWPUsamples",
     "data": [
       {"species": "Arbok", "gender": "M", "item": "Black Sludge", "ability": "Intimidate", "evs": {"hp": 200, "def": 228, "spe": 80}, "nature": "Impish", "moves": ["Dragon Tail", "Earthquake", "Poison Jab", "Switcheroo"]},
       {"species": "Maractus", "gender": "F", "item": "Occa Berry", "ability": "Water Absorb", "shiny": true, "evs": {"hp": 252, "def": 48, "spe": 208}, "nature": "Bold", "ivs": {"hp": 30, "atk": 2, "def": 30, "spa": 30, "spd": 30}, "moves": ["Giga Drain", "Hidden Power Flying", "Spikes", "Synthesis"]},
@@ -60,15 +72,15 @@
     ]
   },
   {
-    "name": "Wallbreaker Spam + TR Beheeyem",
-    "author": "TJ",
+    "name": "Stoutland + TR Beheeyem Offense",
+    "author": "BWPUsamples",
     "data": [
-      {"species": "Beheeyem", "gender": "F", "item": "Leftovers", "ability": "Analytic", "evs": {"hp": 252, "spa": 252, "spd": 4}, "nature": "Quiet", "ivs": {"atk": 3, "def": 30, "spa": 30, "spd": 30, "spe": 30}, "moves": ["Hidden Power Fighting", "Nasty Plot", "Psychic", "Trick Room"]},
-      {"species": "Jumpluff", "gender": "M", "item": "Flying Gem", "ability": "Chlorophyll", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Acrobatics", "Aromatherapy", "Synthesis", "U-turn"]},
-      {"species": "Mawile", "gender": "M", "item": "Life Orb", "ability": "Sheer Force", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Ice Punch", "Iron Head", "Sucker Punch", "Swords Dance"]},
+      {"species": "Beheeyem", "gender": "M", "item": "Leftovers", "ability": "Analytic", "evs": {"hp": 252, "spa": 252, "spd": 4}, "nature": "Quiet", "ivs": {"atk": 0}, "moves": ["Nasty Plot", "Psychic", "Signal Beam", "Trick Room"]},
+      {"species": "Jumpluff", "gender": "M", "item": "Flying Gem", "ability": "Chlorophyll", "shiny": true, "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Acrobatics", "Aromatherapy", "Synthesis", "U-turn"]},
+      {"species": "Mawile", "gender": "M", "item": "Life Orb", "ability": "Sheer Force", "shiny": true, "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Ice Punch", "Iron Head", "Sucker Punch", "Swords Dance"]},
       {"species": "Stoutland", "gender": "M", "item": "Choice Band", "ability": "Intimidate", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Facade", "Pursuit", "Return", "Superpower"], "happiness": 255},
-      {"species": "Stunfisk", "gender": "M", "item": "Leftovers", "ability": "Static", "evs": {"hp": 252, "def": 180, "spd": 60, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Discharge", "Earth Power", "Stealth Rock", "Toxic"]},
-      {"species": "Tentacool", "gender": "M", "item": "Eviolite", "ability": "Liquid Ooze", "evs": {"hp": 248, "def": 224, "spd": 4, "spe": 32}, "nature": "Calm", "moves": ["Knock Off", "Rapid Spin", "Scald", "Sludge Bomb"]}
+      {"species": "Stunfisk", "gender": "M", "item": "Leftovers", "ability": "Static", "shiny": true, "evs": {"hp": 252, "def": 180, "spd": 60, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Discharge", "Earth Power", "Stealth Rock", "Toxic"]},
+      {"species": "Tentacool", "gender": "M", "item": "Eviolite", "ability": "Liquid Ooze", "shiny": true, "evs": {"hp": 248, "def": 128, "spd": 4, "spe": 128}, "nature": "Calm", "moves": ["Knock Off", "Rapid Spin", "Scald", "Sludge Bomb"]}
     ]
   },
   {
@@ -117,6 +129,18 @@
       {"species": "Scraggy", "gender": "F", "item": "Eviolite", "ability": "Shed Skin", "evs": {"hp": 248, "spd": 228, "spe": 32}, "nature": "Careful", "moves": ["Bulk Up", "Crunch", "Drain Punch", "Rest"]},
       {"species": "Swoobat", "gender": "M", "item": "Choice Specs", "ability": "Unaware", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Heat Wave", "Psychic", "Signal Beam", "U-turn"]},
       {"species": "Torterra", "gender": "M", "item": "Yache Berry", "ability": "Overgrow", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Rock Polish", "Stone Edge", "Wood Hammer"]}
+    ]
+  },
+  {
+    "name": "Wallbreaker Spam + TR Beheeyem",
+    "author": "TJ",
+    "data": [
+      {"species": "Beheeyem", "gender": "F", "item": "Leftovers", "ability": "Analytic", "evs": {"hp": 252, "spa": 252, "spd": 4}, "nature": "Quiet", "ivs": {"atk": 3, "def": 30, "spa": 30, "spd": 30, "spe": 30}, "moves": ["Hidden Power Fighting", "Nasty Plot", "Psychic", "Trick Room"]},
+      {"species": "Jumpluff", "gender": "M", "item": "Flying Gem", "ability": "Chlorophyll", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Acrobatics", "Aromatherapy", "Synthesis", "U-turn"]},
+      {"species": "Mawile", "gender": "M", "item": "Life Orb", "ability": "Sheer Force", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Ice Punch", "Iron Head", "Sucker Punch", "Swords Dance"]},
+      {"species": "Stoutland", "gender": "M", "item": "Choice Band", "ability": "Intimidate", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Facade", "Pursuit", "Return", "Superpower"], "happiness": 255},
+      {"species": "Stunfisk", "gender": "M", "item": "Leftovers", "ability": "Static", "evs": {"hp": 252, "def": 180, "spd": 60, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Discharge", "Earth Power", "Stealth Rock", "Toxic"]},
+      {"species": "Tentacool", "gender": "M", "item": "Eviolite", "ability": "Liquid Ooze", "evs": {"hp": 248, "def": 224, "spd": 4, "spe": 32}, "nature": "Calm", "moves": ["Knock Off", "Rapid Spin", "Scald", "Sludge Bomb"]}
     ]
   }
 ]
