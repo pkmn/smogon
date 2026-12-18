@@ -128,9 +128,9 @@ describe('Smogon', () => {
       expect((await smogon.sets(gen(9), 'Garchomp', 'gen9championsvgc2026regfoo' as ID))[0].name)
         .toBe('Choice Scarf Attacker');
       expect((await smogon.sets(gen(9), 'Garchomp', 'championsou' as ID))[0].name)
-        .toBe('Mixed Life Orb');
+        .toBe('TankChomp');
       expect((await smogon.sets(gen(9), 'Garchomp', 'gen9championsou' as ID))[0].name)
-        .toBe('Mixed Life Orb');
+        .toBe('TankChomp');
     });
   }
 
