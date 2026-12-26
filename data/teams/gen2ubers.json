@@ -1,31 +1,7 @@
 [
   {
-    "name": "big 6",
-    "author": "Isa",
-    "data": [
-      {"species": "Snorlax", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Double-Edge", "Lovely Kiss", "Rest"]},
-      {"species": "Cloyster", "gender": "M", "item": "Leftovers", "moves": ["Explosion", "Icy Wind", "Spikes", "Surf"]},
-      {"species": "Mew", "item": "Leftovers", "moves": ["Explosion", "Shadow Ball", "Submission", "Swords Dance"]},
-      {"species": "Mewtwo", "item": "Leftovers", "moves": ["Barrier", "Flamethrower", "Recover", "Toxic"]},
-      {"species": "Tyranitar", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Rest", "Roar", "Rock Slide"]},
-      {"species": "Zapdos", "item": "Leftovers", "evs": {"atk": 0}, "ivs": {"hp": 15, "atk": 29, "def": 27}, "moves": ["Hidden Power Water", "Rest", "Sleep Talk", "Thunder"]}
-    ]
-  },
-  {
-    "name": "Ho-Oh Celebi + MeanPass",
-    "author": "Conflict",
-    "data": [
-      {"species": "Snorlax", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Double-Edge", "Lovely Kiss", "Rest"]},
-      {"species": "Celebi", "item": "Leftovers", "moves": ["Giga Drain", "Heal Bell", "Leech Seed", "Recover"]},
-      {"species": "Forretress", "gender": "M", "item": "Leftovers", "moves": ["Explosion", "Rapid Spin", "Spikes", "Toxic"]},
-      {"species": "Golem", "gender": "M", "item": "Leftovers", "moves": ["Earthquake", "Explosion", "Rapid Spin", "Roar"]},
-      {"species": "Ho-Oh", "item": "Leftovers", "moves": ["Flamethrower", "Recover", "Toxic", "Whirlwind"]},
-      {"species": "Umbreon", "gender": "M", "item": "Leftovers", "moves": ["Baton Pass", "Charm", "Mean Look", "Rest"]}
-    ]
-  },
-  {
     "name": "Barrier Mewtwo + Thief Gengar",
-    "author": "Inder",
+    "author": "Suzuya",
     "data": [
       {"species": "Snorlax", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Double-Edge", "Lovely Kiss", "Rest"]},
       {"species": "Forretress", "gender": "M", "item": "Leftovers", "ivs": {"hp": 7, "atk": 29, "def": 25}, "moves": ["Explosion", "Hidden Power Fire", "Rapid Spin", "Spikes"]},
@@ -45,6 +21,30 @@
       {"species": "Mew", "item": "Leftovers", "moves": ["Earthquake", "Explosion", "Rock Slide", "Swords Dance"]},
       {"species": "Mewtwo", "item": "Leftovers", "moves": ["Ice Beam", "Self-Destruct", "Submission", "Thunder"]},
       {"species": "Zapdos", "item": "Leftovers", "ivs": {"hp": 15, "atk": 29, "def": 27}, "moves": ["Hidden Power Water", "Rest", "Sleep Talk", "Thunder"]}
+    ]
+  },
+  {
+    "name": "Cloy boom offense",
+    "author": "64 Squares",
+    "data": [
+      {"species": "Mewtwo", "item": "Leftovers", "moves": ["Blizzard", "Fire Blast", "Psychic", "Self-Destruct"]},
+      {"species": "Cloyster", "gender": "M", "item": "Leftovers", "moves": ["Explosion", "Spikes", "Surf", "Toxic"]},
+      {"species": "Mew", "item": "Leftovers", "moves": ["Shadow Ball", "Soft-Boiled", "Submission", "Swords Dance"]},
+      {"species": "Snorlax", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Double-Edge", "Lovely Kiss", "Rest"]},
+      {"species": "Steelix", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Earthquake", "Explosion", "Roar"]},
+      {"species": "Zapdos", "item": "Leftovers", "ivs": {"hp": 15, "atk": 29, "def": 27}, "moves": ["Hidden Power Water", "Rest", "Sleep Talk", "Thunder"]}
+    ]
+  },
+  {
+    "name": "Ho-Oh Celebi + MeanPass",
+    "author": "Conflict",
+    "data": [
+      {"species": "Snorlax", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Double-Edge", "Lovely Kiss", "Rest"]},
+      {"species": "Celebi", "item": "Leftovers", "moves": ["Giga Drain", "Heal Bell", "Leech Seed", "Recover"]},
+      {"species": "Forretress", "gender": "M", "item": "Leftovers", "moves": ["Explosion", "Rapid Spin", "Spikes", "Toxic"]},
+      {"species": "Golem", "gender": "M", "item": "Leftovers", "moves": ["Earthquake", "Explosion", "Rapid Spin", "Roar"]},
+      {"species": "Ho-Oh", "item": "Leftovers", "moves": ["Flamethrower", "Recover", "Toxic", "Whirlwind"]},
+      {"species": "Umbreon", "gender": "M", "item": "Leftovers", "moves": ["Baton Pass", "Charm", "Mean Look", "Rest"]}
     ]
   },
   {
@@ -72,20 +72,8 @@
     ]
   },
   {
-    "name": "Cloy boom offense",
-    "author": "64 squares",
-    "data": [
-      {"species": "Mewtwo", "item": "Leftovers", "moves": ["Blizzard", "Fire Blast", "Psychic", "Self-Destruct"]},
-      {"species": "Cloyster", "gender": "M", "item": "Leftovers", "moves": ["Explosion", "Spikes", "Surf", "Toxic"]},
-      {"species": "Mew", "item": "Leftovers", "moves": ["Shadow Ball", "Soft-Boiled", "Submission", "Swords Dance"]},
-      {"species": "Snorlax", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Double-Edge", "Lovely Kiss", "Rest"]},
-      {"species": "Steelix", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Earthquake", "Explosion", "Roar"]},
-      {"species": "Zapdos", "item": "Leftovers", "ivs": {"hp": 15, "atk": 29, "def": 27}, "moves": ["Hidden Power Water", "Rest", "Sleep Talk", "Thunder"]}
-    ]
-  },
-  {
     "name": "Rhydon Balance",
-    "author": "Steelskitty",
+    "author": "steelskitty",
     "data": [
       {"species": "Snorlax", "gender": "M", "item": "Leftovers", "moves": ["Body Slam", "Curse", "Lovely Kiss", "Rest"]},
       {"species": "Celebi", "item": "Leftovers", "ivs": {"hp": 7, "atk": 29, "def": 25}, "moves": ["Heal Bell", "Leech Seed", "Recover", "Toxic"]},
@@ -93,6 +81,18 @@
       {"species": "Mew", "item": "Leftovers", "moves": ["Shadow Ball", "Soft-Boiled", "Submission", "Swords Dance"]},
       {"species": "Rhydon", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Earthquake", "Roar", "Rock Slide"]},
       {"species": "Zapdos", "item": "Leftovers", "ivs": {"hp": 15, "atk": 29, "def": 27}, "moves": ["Hidden Power Water", "Rest", "Sleep Talk", "Thunder"]}
+    ]
+  },
+  {
+    "name": "big 6",
+    "author": "Isa",
+    "data": [
+      {"species": "Snorlax", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Double-Edge", "Lovely Kiss", "Rest"]},
+      {"species": "Cloyster", "gender": "M", "item": "Leftovers", "moves": ["Explosion", "Icy Wind", "Spikes", "Surf"]},
+      {"species": "Mew", "item": "Leftovers", "moves": ["Explosion", "Shadow Ball", "Submission", "Swords Dance"]},
+      {"species": "Mewtwo", "item": "Leftovers", "moves": ["Barrier", "Flamethrower", "Recover", "Toxic"]},
+      {"species": "Tyranitar", "gender": "M", "item": "Leftovers", "moves": ["Curse", "Rest", "Roar", "Rock Slide"]},
+      {"species": "Zapdos", "item": "Leftovers", "evs": {"atk": 0}, "ivs": {"hp": 15, "atk": 29, "def": 27}, "moves": ["Hidden Power Water", "Rest", "Sleep Talk", "Thunder"]}
     ]
   }
 ]

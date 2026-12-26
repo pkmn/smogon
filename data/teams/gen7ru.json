@@ -1,7 +1,7 @@
 [
   {
     "name": "Roserade Bulky Offense",
-    "author": "Lighthouses",
+    "author": "lighthouses",
     "data": [
       {"species": "Bewear", "gender": "M", "item": "Choice Band", "ability": "Fluffy", "evs": {"atk": 252, "spe": 252}, "nature": "Adamant", "moves": ["Drain Punch", "Return", "Shadow Claw", "Superpower"], "happiness": 255},
       {"species": "Houndoom", "gender": "M", "item": "Choice Scarf", "ability": "Flash Fire", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Dark Pulse", "Fire Blast", "Hidden Power Ice", "Toxic"], "hpType": "Ice"},
@@ -13,7 +13,7 @@
   },
   {
     "name": "Xatu and Toxicroak Offense",
-    "author": "Lighthouses",
+    "author": "lighthouses",
     "data": [
       {"species": "Flygon", "gender": "M", "item": "Choice Scarf", "ability": "Levitate", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Defog", "Earthquake", "Outrage", "U-turn"]},
       {"species": "Golisopod", "gender": "M", "item": "Sitrus Berry", "ability": "Emergency Exit", "evs": {"hp": 24, "atk": 252, "spe": 232}, "nature": "Adamant", "moves": ["Aqua Jet", "Drill Run", "First Impression", "Leech Life"]},
@@ -104,18 +104,6 @@
     ]
   },
   {
-    "name": "Ninetales and Venusaur Offense",
-    "author": "MrAldo",
-    "data": [
-      {"species": "Mandibuzz", "item": "Leftovers", "ability": "Overcoat", "evs": {"hp": 248, "def": 96, "spe": 164}, "nature": "Impish", "moves": ["Defog", "Foul Play", "Roost", "U-turn"]},
-      {"species": "Metagross", "item": "Choice Scarf", "ability": "Clear Body", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Explosion", "Meteor Mash", "Pursuit", "Zen Headbutt"]},
-      {"species": "Ninetales", "gender": "M", "item": "Firium Z", "ability": "Drought", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Fire Blast", "Hidden Power Electric", "Nasty Plot", "Solar Beam"], "hpType": "Electric"},
-      {"species": "Rhyperior", "gender": "M", "item": "Leftovers", "ability": "Solid Rock", "evs": {"hp": 252, "atk": 16, "spd": 76, "spe": 164}, "nature": "Adamant", "moves": ["Earthquake", "Ice Punch", "Stealth Rock", "Swords Dance"]},
-      {"species": "Slowking", "gender": "M", "item": "Assault Vest", "ability": "Regenerator", "evs": {"hp": 252, "spa": 172, "spe": 84}, "nature": "Modest", "moves": ["Dragon Tail", "Fire Blast", "Psychic", "Scald"]},
-      {"species": "Venusaur", "gender": "M", "item": "Life Orb", "ability": "Chlorophyll", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Rash", "moves": ["Earthquake", "Giga Drain", "Growth", "Sludge Bomb"]}
-    ]
-  },
-  {
     "name": "Metagross Poison Z Toxicroak Offense",
     "author": "Loom",
     "data": [
@@ -125,6 +113,18 @@
       {"species": "Metagross", "item": "Choice Band", "ability": "Clear Body", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Bullet Punch", "Earthquake", "Meteor Mash", "Pursuit"]},
       {"species": "Noivern", "gender": "M", "item": "Choice Scarf", "ability": "Infiltrator", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Draco Meteor", "Hurricane", "Switcheroo", "U-turn"]},
       {"species": "Toxicroak", "gender": "M", "item": "Poisonium Z", "ability": "Dry Skin", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Drain Punch", "Gunk Shot", "Sucker Punch", "Swords Dance"]}
+    ]
+  },
+  {
+    "name": "Ninetales and Venusaur Offense",
+    "author": "MrAldo",
+    "data": [
+      {"species": "Mandibuzz", "item": "Leftovers", "ability": "Overcoat", "evs": {"hp": 248, "def": 96, "spe": 164}, "nature": "Impish", "moves": ["Defog", "Foul Play", "Roost", "U-turn"]},
+      {"species": "Metagross", "item": "Choice Scarf", "ability": "Clear Body", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Explosion", "Meteor Mash", "Pursuit", "Zen Headbutt"]},
+      {"species": "Ninetales", "gender": "M", "item": "Firium Z", "ability": "Drought", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Fire Blast", "Hidden Power Electric", "Nasty Plot", "Solar Beam"], "hpType": "Electric"},
+      {"species": "Rhyperior", "gender": "M", "item": "Leftovers", "ability": "Solid Rock", "evs": {"hp": 252, "atk": 16, "spd": 76, "spe": 164}, "nature": "Adamant", "moves": ["Earthquake", "Ice Punch", "Stealth Rock", "Swords Dance"]},
+      {"species": "Slowking", "gender": "M", "item": "Assault Vest", "ability": "Regenerator", "evs": {"hp": 252, "spa": 172, "spe": 84}, "nature": "Modest", "moves": ["Dragon Tail", "Fire Blast", "Psychic", "Scald"]},
+      {"species": "Venusaur", "gender": "M", "item": "Life Orb", "ability": "Chlorophyll", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Rash", "moves": ["Earthquake", "Giga Drain", "Growth", "Sludge Bomb"]}
     ]
   }
 ]

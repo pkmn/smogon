@@ -11,7 +11,7 @@
   },
   {
     "name": "Traditional Rain Stall",
-    "author": "zf and Exiline",
+    "author": "zf, Exiline",
     "data": [
       {"species": "Kyogre", "item": "Leftovers", "ability": "Drizzle", "evs": {"hp": 252, "def": 224, "spe": 32}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Rest", "Roar", "Surf"]},
       {"species": "Blissey", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 4, "def": 252, "spd": 252}, "nature": "Calm", "moves": ["Heal Bell", "Seismic Toss", "Soft-Boiled", "Toxic"]},
@@ -64,54 +64,6 @@
     ]
   },
   {
-    "name": "Sun Semi-Stall",
-    "author": "Ismakhil",
-    "data": [
-      {"species": "Groudon", "item": "Leftovers", "ability": "Drought", "evs": {"hp": 252, "def": 24, "spd": 232}, "nature": "Careful", "moves": ["Earthquake", "Hidden Power Ghost", "Protect", "Toxic"], "ivs": {"def": 30, "spd": 30}},
-      {"species": "Blissey", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 8, "def": 252, "spd": 248}, "nature": "Careful", "ivs": {"atk": 0}, "moves": ["Heal Bell", "Seismic Toss", "Soft-Boiled", "Toxic"]},
-      {"species": "Deoxys-Attack", "item": "Spell Tag", "ability": "Pressure", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Lonely", "moves": ["Extreme Speed", "Fire Punch", "Shadow Ball", "Superpower"]},
-      {"species": "Forretress", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 252, "spd": 244, "spe": 12}, "nature": "Calm", "moves": ["Explosion", "Hidden Power Fire", "Rapid Spin", "Spikes"], "ivs": {"atk": 30, "spa": 30, "spe": 30}},
-      {"species": "Ho-Oh", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 252, "atk": 80, "def": 92, "spd": 84}, "nature": "Careful", "moves": ["Recover", "Sacred Fire", "Shadow Ball", "Toxic"]},
-      {"species": "Latias", "item": "Soul Dew", "ability": "Levitate", "evs": {"hp": 252, "def": 192, "spe": 64}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Ice Beam", "Recover", "Thunder"]}
-    ]
-  },
-  {
-    "name": "SubSalac Heracross Rain",
-    "author": "0kay",
-    "data": [
-      {"species": "Kyogre", "item": "Leftovers", "ability": "Drizzle", "evs": {"hp": 252, "def": 232, "spe": 24}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Rest", "Roar", "Surf"]},
-      {"species": "Blissey", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 188, "def": 68, "spd": 252}, "nature": "Calm", "moves": ["Aromatherapy", "Seismic Toss", "Soft-Boiled", "Toxic"]},
-      {"species": "Deoxys-Attack", "item": "Choice Band", "ability": "Pressure", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Lonely", "moves": ["Extreme Speed", "Pursuit", "Shadow Ball", "Superpower"]},
-      {"species": "Heracross", "gender": "M", "item": "Salac Berry", "ability": "Swarm", "evs": {"hp": 12, "atk": 244, "spe": 252}, "nature": "Adamant", "moves": ["Hidden Power Rock", "Megahorn", "Substitute", "Swords Dance"], "ivs": {"def": 30, "spd": 30, "spe": 30}},
-      {"species": "Latios", "item": "Soul Dew", "ability": "Levitate", "evs": {"hp": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Ice Beam", "Recover", "Thunder"]},
-      {"species": "Skarmory", "gender": "M", "item": "Leftovers", "ability": "Keen Eye", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Pursuit", "Spikes", "Toxic", "Whirlwind"]}
-    ]
-  },
-  {
-    "name": "Victreebel Balance",
-    "author": "0kay",
-    "data": [
-      {"species": "Ho-Oh", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 252, "def": 64, "spd": 192}, "nature": "Sassy", "moves": ["Recover", "Sacred Fire", "Shadow Ball", "Toxic"]},
-      {"species": "Blissey", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 8, "spa": 252, "spd": 248}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Ice Beam", "Soft-Boiled", "Thunder"]},
-      {"species": "Deoxys-Attack", "item": "Spell Tag", "ability": "Pressure", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naughty", "moves": ["Extreme Speed", "Shadow Ball", "Solar Beam", "Superpower"]},
-      {"species": "Groudon", "item": "Leftovers", "ability": "Drought", "evs": {"hp": 252, "def": 24, "spd": 216, "spe": 16}, "nature": "Impish", "moves": ["Earthquake", "Roar", "Rock Slide", "Toxic"]},
-      {"species": "Magneton", "item": "Leftovers", "ability": "Magnet Pull", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 2, "spa": 30, "spe": 30}, "moves": ["Hidden Power Fire", "Thunderbolt", "Thunder Wave", "Toxic"]},
-      {"species": "Victreebel", "gender": "M", "item": "Poison Barb", "ability": "Chlorophyll", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Hidden Power Fighting", "Sleep Powder", "Sludge Bomb", "Swords Dance"], "ivs": {"def": 30, "spa": 30, "spd": 30, "spe": 30}}
-    ]
-  },
-  {
-    "name": "Mew Offense",
-    "author": "ADV Ubers Community",
-    "data": [
-      {"species": "Mew", "item": "Lum Berry", "ability": "Synchronize", "evs": {"hp": 252, "def": 80, "spa": 104, "spd": 52, "spe": 20}, "nature": "Modest", "moves": ["Explosion", "Fire Blast", "Thunder", "Thunder Wave"]},
-      {"species": "Deoxys-Attack", "item": "Choice Band", "ability": "Pressure", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Extreme Speed", "Rock Slide", "Shadow Ball", "Superpower"]},
-      {"species": "Groudon", "item": "Salac Berry", "ability": "Drought", "evs": {"hp": 60, "atk": 252, "def": 8, "spe": 188}, "nature": "Adamant", "moves": ["Earthquake", "Hidden Power Ghost", "Substitute", "Swords Dance"], "ivs": {"def": 30, "spd": 30}},
-      {"species": "Latios", "item": "Soul Dew", "ability": "Levitate", "evs": {"hp": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Recover", "Refresh", "Thunder"]},
-      {"species": "Metagross", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 252, "atk": 236, "def": 20}, "nature": "Brave", "moves": ["Explosion", "Hidden Power Fire", "Meteor Mash", "Pursuit"], "ivs": {"atk": 30, "spa": 30, "spe": 30}},
-      {"species": "Snorlax", "gender": "M", "item": "Choice Band", "ability": "Immunity", "evs": {"hp": 52, "atk": 252, "def": 28, "spd": 176}, "nature": "Brave", "moves": ["Body Slam", "Fire Blast", "Self-Destruct", "Shadow Ball"]}
-    ]
-  },
-  {
     "name": "Boom Spam Special Offense",
     "author": "Exiline",
     "data": [
@@ -136,8 +88,20 @@
     ]
   },
   {
+    "name": "Mew Offense",
+    "author": "ADV Ubers Community",
+    "data": [
+      {"species": "Mew", "item": "Lum Berry", "ability": "Synchronize", "evs": {"hp": 252, "def": 80, "spa": 104, "spd": 52, "spe": 20}, "nature": "Modest", "moves": ["Explosion", "Fire Blast", "Thunder", "Thunder Wave"]},
+      {"species": "Deoxys-Attack", "item": "Choice Band", "ability": "Pressure", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Extreme Speed", "Rock Slide", "Shadow Ball", "Superpower"]},
+      {"species": "Groudon", "item": "Salac Berry", "ability": "Drought", "evs": {"hp": 60, "atk": 252, "def": 8, "spe": 188}, "nature": "Adamant", "moves": ["Earthquake", "Hidden Power Ghost", "Substitute", "Swords Dance"], "ivs": {"def": 30, "spd": 30}},
+      {"species": "Latios", "item": "Soul Dew", "ability": "Levitate", "evs": {"hp": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Recover", "Refresh", "Thunder"]},
+      {"species": "Metagross", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 252, "atk": 236, "def": 20}, "nature": "Brave", "moves": ["Explosion", "Hidden Power Fire", "Meteor Mash", "Pursuit"], "ivs": {"atk": 30, "spa": 30, "spe": 30}},
+      {"species": "Snorlax", "gender": "M", "item": "Choice Band", "ability": "Immunity", "evs": {"hp": 52, "atk": 252, "def": 28, "spd": 176}, "nature": "Brave", "moves": ["Body Slam", "Fire Blast", "Self-Destruct", "Shadow Ball"]}
+    ]
+  },
+  {
     "name": "Rayquaza Rain Bulky Offense",
-    "author": "Holy Ghost",
+    "author": "byulharang",
     "data": [
       {"species": "Kyogre", "item": "Lum Berry", "ability": "Drizzle", "evs": {"hp": 160, "def": 48, "spa": 252, "spe": 48}, "nature": "Modest", "moves": ["Hydro Pump", "Ice Beam", "Thunder", "Thunder Wave"]},
       {"species": "Blissey", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 4, "def": 252, "spd": 252}, "nature": "Bold", "moves": ["Seismic Toss", "Soft-Boiled", "Toxic", "Wish"]},
@@ -145,6 +109,42 @@
       {"species": "Forretress", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 252, "atk": 92, "spd": 164}, "nature": "Adamant", "moves": ["Earthquake", "Explosion", "Rapid Spin", "Spikes"]},
       {"species": "Latios", "item": "Soul Dew", "ability": "Levitate", "evs": {"hp": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Dragon Claw", "Recover", "Refresh", "Thunder"]},
       {"species": "Rayquaza", "item": "Choice Band", "ability": "Air Lock", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Double-Edge", "Extreme Speed", "Hidden Power Flying", "Overheat"], "ivs": {"hp": 30, "atk": 30, "def": 30, "spa": 30, "spd": 30}}
+    ]
+  },
+  {
+    "name": "SubSalac Heracross Rain",
+    "author": "0kay",
+    "data": [
+      {"species": "Kyogre", "item": "Leftovers", "ability": "Drizzle", "evs": {"hp": 252, "def": 232, "spe": 24}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Rest", "Roar", "Surf"]},
+      {"species": "Blissey", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 188, "def": 68, "spd": 252}, "nature": "Calm", "moves": ["Aromatherapy", "Seismic Toss", "Soft-Boiled", "Toxic"]},
+      {"species": "Deoxys-Attack", "item": "Choice Band", "ability": "Pressure", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Lonely", "moves": ["Extreme Speed", "Pursuit", "Shadow Ball", "Superpower"]},
+      {"species": "Heracross", "gender": "M", "item": "Salac Berry", "ability": "Swarm", "evs": {"hp": 12, "atk": 244, "spe": 252}, "nature": "Adamant", "moves": ["Hidden Power Rock", "Megahorn", "Substitute", "Swords Dance"], "ivs": {"def": 30, "spd": 30, "spe": 30}},
+      {"species": "Latios", "item": "Soul Dew", "ability": "Levitate", "evs": {"hp": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Ice Beam", "Recover", "Thunder"]},
+      {"species": "Skarmory", "gender": "M", "item": "Leftovers", "ability": "Keen Eye", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Pursuit", "Spikes", "Toxic", "Whirlwind"]}
+    ]
+  },
+  {
+    "name": "Sun Semi-Stall",
+    "author": "Ismakhil",
+    "data": [
+      {"species": "Groudon", "item": "Leftovers", "ability": "Drought", "evs": {"hp": 252, "def": 24, "spd": 232}, "nature": "Careful", "moves": ["Earthquake", "Hidden Power Ghost", "Protect", "Toxic"], "ivs": {"def": 30, "spd": 30}},
+      {"species": "Blissey", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 8, "def": 252, "spd": 248}, "nature": "Careful", "ivs": {"atk": 0}, "moves": ["Heal Bell", "Seismic Toss", "Soft-Boiled", "Toxic"]},
+      {"species": "Deoxys-Attack", "item": "Spell Tag", "ability": "Pressure", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Lonely", "moves": ["Extreme Speed", "Fire Punch", "Shadow Ball", "Superpower"]},
+      {"species": "Forretress", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 252, "spd": 244, "spe": 12}, "nature": "Calm", "moves": ["Explosion", "Hidden Power Fire", "Rapid Spin", "Spikes"], "ivs": {"atk": 30, "spa": 30, "spe": 30}},
+      {"species": "Ho-Oh", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 252, "atk": 80, "def": 92, "spd": 84}, "nature": "Careful", "moves": ["Recover", "Sacred Fire", "Shadow Ball", "Toxic"]},
+      {"species": "Latias", "item": "Soul Dew", "ability": "Levitate", "evs": {"hp": 252, "def": 192, "spe": 64}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Ice Beam", "Recover", "Thunder"]}
+    ]
+  },
+  {
+    "name": "Victreebel Balance",
+    "author": "0kay",
+    "data": [
+      {"species": "Ho-Oh", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 252, "def": 64, "spd": 192}, "nature": "Sassy", "moves": ["Recover", "Sacred Fire", "Shadow Ball", "Toxic"]},
+      {"species": "Blissey", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 8, "spa": 252, "spd": 248}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Ice Beam", "Soft-Boiled", "Thunder"]},
+      {"species": "Deoxys-Attack", "item": "Spell Tag", "ability": "Pressure", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naughty", "moves": ["Extreme Speed", "Shadow Ball", "Solar Beam", "Superpower"]},
+      {"species": "Groudon", "item": "Leftovers", "ability": "Drought", "evs": {"hp": 252, "def": 24, "spd": 216, "spe": 16}, "nature": "Impish", "moves": ["Earthquake", "Roar", "Rock Slide", "Toxic"]},
+      {"species": "Magneton", "item": "Leftovers", "ability": "Magnet Pull", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 2, "spa": 30, "spe": 30}, "moves": ["Hidden Power Fire", "Thunderbolt", "Thunder Wave", "Toxic"]},
+      {"species": "Victreebel", "gender": "M", "item": "Poison Barb", "ability": "Chlorophyll", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Hidden Power Fighting", "Sleep Powder", "Sludge Bomb", "Swords Dance"], "ivs": {"def": 30, "spa": 30, "spd": 30, "spe": 30}}
     ]
   }
 ]

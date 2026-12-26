@@ -1,7 +1,7 @@
 [
   {
     "name": "Bait Balance",
-    "author": "Rosa",
+    "author": "The Official Glyx",
     "data": [
       {"species": "Charizard", "gender": "M", "item": "Charizardite X", "ability": "Blaze", "evs": {"hp": 252, "spd": 160, "spe": 96}, "nature": "Jolly", "moves": ["Flame Charge", "Flare Blitz", "Outrage", "Will-O-Wisp"]},
       {"species": "Pheromosa", "item": "Fightinium Z", "ability": "Beast Boost", "evs": {"def": 160, "spa": 188, "spe": 160}, "nature": "Modest", "moves": ["Bug Buzz", "Focus Blast", "Ice Beam", "Lunge"]},
@@ -19,7 +19,7 @@
   },
   {
     "name": "Triple Bulk Balance",
-    "author": "Lancer Fr",
+    "author": "lancert",
     "data": [
       {"species": "Mawile", "gender": "M", "item": "Mawilite", "ability": "Intimidate", "evs": {"hp": 252, "atk": 20, "def": 112, "spd": 124}, "nature": "Adamant", "moves": ["Fire Fang", "Metal Burst", "Play Rough", "Sucker Punch"]},
       {"species": "Type: Null", "item": "Eviolite", "ability": "Battle Armor", "evs": {"hp": 252, "def": 96, "spd": 140, "spe": 20}, "nature": "Impish", "moves": ["Confide", "Iron Defense", "Rest", "Return"], "happiness": 255},
@@ -54,10 +54,17 @@
     ]
   },
   {
+    "data": [
+      {"species": "Charizard", "gender": "M", "item": "Charizardite Y", "ability": "Blaze", "evs": {"def": 152, "spa": 148, "spe": 208}, "nature": "Timid", "moves": ["Blast Burn", "Flame Charge", "Hidden Power Electric", "Solar Beam"], "ivs": {"spa": 30}, "hpType": "Electric"},
+      {"species": "Dragonite", "gender": "M", "item": "Flyinium Z", "ability": "Multiscale", "evs": {"hp": 192, "atk": 136, "def": 28, "spe": 152}, "nature": "Adamant", "moves": ["Dragon Dance", "Earthquake", "Extreme Speed", "Fly"]},
+      {"species": "Tapu Fini", "item": "Tapunium Z", "ability": "Misty Surge", "evs": {"hp": 228, "def": 96, "spa": 68, "spe": 116}, "nature": "Bold", "moves": ["Brine", "Moonblast", "Nature's Madness", "Taunt"]}
+    ]
+  },
+  {
     "name": "2 Cores 1 Team",
     "author": "Synonimous",
     "data": [
-      {"species": "Charizard", "gender": "M", "item": "Charizardite Y", "ability": "Blaze", "evs": {"def": 152, "spa": 148, "spe": 208}, "nature": "Timid", "moves": ["Blast Burn", "Flame Charge", "Hidden Power Electric", "Solar Beam"], "ivs": {"spa": 30}, "hpType": "Electric"},
+      {"species": "Charizard", "gender": "M", "item": "Charizardite Y", "ability": "Blaze", "evs": {"def": 152, "spa": 148, "spe": 208}, "nature": "Timid", "moves": ["Blast Burn", "Flame Charge", "Hidden Power Electric", "Solar Beam"], "hpType": "Electric"},
       {"species": "Dragonite", "gender": "M", "item": "Flyinium Z", "ability": "Multiscale", "evs": {"hp": 192, "atk": 136, "def": 28, "spe": 152}, "nature": "Adamant", "moves": ["Dragon Dance", "Earthquake", "Extreme Speed", "Fly"]},
       {"species": "Tapu Fini", "item": "Tapunium Z", "ability": "Misty Surge", "evs": {"hp": 228, "def": 96, "spa": 68, "spe": 116}, "nature": "Bold", "moves": ["Brine", "Moonblast", "Nature's Madness", "Taunt"]}
     ]

@@ -132,7 +132,7 @@
   },
   {
     "name": "Will of Fire Diancie HO",
-    "author": "will of fire",
+    "author": "Will of Fire",
     "data": [
       {"species": "Diancie", "item": "Diancite", "ability": "Clear Body", "evs": {"hp": 244, "def": 12, "spe": 252}, "nature": "Jolly", "moves": ["Diamond Storm", "Endeavor", "Stealth Rock", "Substitute"]},
       {"species": "Kartana", "item": "Choice Scarf", "ability": "Beast Boost", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Knock Off", "Leaf Blade", "Sacred Sword", "Smart Strike"]},
@@ -282,6 +282,42 @@
       {"species": "Slowbro", "gender": "F", "item": "Slowbronite", "ability": "Regenerator", "evs": {"hp": 248, "def": 172, "spa": 88}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Ice Beam", "Psychic", "Scald", "Slack Off"]},
       {"species": "Tornadus-Therian", "item": "Flyinium Z", "ability": "Regenerator", "evs": {"hp": 108, "def": 60, "spa": 148, "spe": 192}, "nature": "Timid", "moves": ["Defog", "Hurricane", "Knock Off", "U-turn"]},
       {"species": "Toxapex", "gender": "M", "item": "Black Sludge", "ability": "Regenerator", "evs": {"hp": 248, "def": 60, "spd": 200}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Haze", "Recover", "Scald", "Toxic Spikes"]}
+    ]
+  },
+  {
+    "name": "Mega Gyarados + Z-Dig Greninja Offense",
+    "author": "Skypenguin",
+    "data": [
+      {"species": "Greninja", "gender": "M", "item": "Groundium Z", "ability": "Protean", "evs": {"atk": 240, "spa": 16, "spe": 252}, "nature": "Hasty", "moves": ["Dig", "Hidden Power Fire", "Ice Beam", "Spikes"], "hpType": "Fire"},
+      {"species": "Gyarados", "gender": "M", "item": "Gyaradosite", "ability": "Intimidate", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Crunch", "Dragon Dance", "Earthquake", "Taunt"]},
+      {"species": "Kartana", "item": "Choice Scarf", "ability": "Beast Boost", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Knock Off", "Leaf Blade", "Sacred Sword", "Smart Strike"]},
+      {"species": "Landorus-Therian", "item": "Yache Berry", "ability": "Intimidate", "evs": {"hp": 248, "def": 168, "spd": 76, "spe": 16}, "nature": "Impish", "moves": ["Earthquake", "Knock Off", "Stealth Rock", "U-turn"]},
+      {"species": "Magearna", "item": "Wiki Berry", "ability": "Soul-Heart", "evs": {"hp": 248, "def": 36, "spa": 204, "spd": 16, "spe": 4}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Fleur Cannon", "Focus Blast", "Thunderbolt"]},
+      {"species": "Victini", "item": "Choice Scarf", "ability": "Victory Star", "evs": {"hp": 252, "atk": 4, "spe": 252}, "nature": "Jolly", "moves": ["Final Gambit", "Trick", "U-turn", "V-create"]}
+    ]
+  },
+  {
+    "name": "Toad + Cress balance",
+    "author": "Skypenguin",
+    "data": [
+      {"species": "Charizard", "gender": "M", "item": "Charizardite X", "ability": "Blaze", "evs": {"hp": 248, "atk": 24, "def": 140, "spe": 96}, "nature": "Impish", "ivs": {"spa": 19}, "moves": ["Dragon Claw", "Flare Blitz", "Roost", "Swords Dance"]},
+      {"species": "Cresselia", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 248, "def": 136, "spa": 108, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Ice Beam", "Moonlight", "Psyshock"]},
+      {"species": "Ditto", "item": "Choice Scarf", "ability": "Imposter", "evs": {"hp": 252, "def": 4, "spa": 252}, "nature": "Quiet", "ivs": {"spa": 30, "spd": 30, "spe": 1}, "moves": ["Transform"]},
+      {"species": "Magearna", "item": "Leftovers", "ability": "Soul-Heart", "evs": {"hp": 248, "def": 28, "spd": 232}, "nature": "Calm", "ivs": {"atk": 0, "spe": 30}, "moves": ["Fleur Cannon", "Heal Bell", "Pain Split", "Volt Switch"]},
+      {"species": "Seismitoad", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 232, "def": 36, "spd": 216, "spe": 24}, "nature": "Careful", "moves": ["Earthquake", "Refresh", "Scald", "Stealth Rock"]},
+      {"species": "Tornadus-Therian", "item": "Flyinium Z", "ability": "Regenerator", "evs": {"hp": 128, "def": 52, "spa": 108, "spe": 220}, "nature": "Timid", "moves": ["Defog", "Hurricane", "Knock Off", "U-turn"]}
+    ]
+  },
+  {
+    "name": "Xtra HO",
+    "author": "xtra$hine",
+    "data": [
+      {"species": "Hawlucha", "gender": "M", "item": "Electric Seed", "ability": "Unburden", "evs": {"hp": 88, "atk": 252, "spd": 36, "spe": 132}, "nature": "Adamant", "moves": ["Acrobatics", "High Jump Kick", "Stone Edge", "Swords Dance"]},
+      {"species": "Kyurem-Black", "item": "Icium Z", "ability": "Teravolt", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Freeze Shock", "Fusion Bolt", "Ice Beam", "Substitute"]},
+      {"species": "Landorus-Therian", "item": "Rocky Helmet", "ability": "Intimidate", "evs": {"hp": 252, "def": 236, "spe": 20}, "nature": "Impish", "moves": ["Earthquake", "Hidden Power Fire", "Stealth Rock", "U-turn"], "hpType": "Fire"},
+      {"species": "Magearna", "item": "Assault Vest", "ability": "Soul-Heart", "evs": {"hp": 248, "def": 72, "spd": 188}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Fleur Cannon", "Hidden Power Fire", "Ice Beam", "Volt Switch"], "hpType": "Fire"},
+      {"species": "Medicham", "gender": "M", "item": "Medichamite", "ability": "Pure Power", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Fake Out", "High Jump Kick", "Ice Punch", "Thunder Punch"]},
+      {"species": "Tapu Koko", "item": "Choice Specs", "ability": "Electric Surge", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dazzling Gleam", "Hidden Power Ice", "Thunderbolt", "Volt Switch"], "hpType": "Ice"}
     ]
   }
 ]

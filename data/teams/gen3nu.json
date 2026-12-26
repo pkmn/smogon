@@ -130,6 +130,17 @@
     ]
   },
   {
+    "name": "Flying-type Spam",
+    "data": [
+      {"species": "Metang", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 252, "def": 120, "spd": 124, "spe": 12}, "nature": "Careful", "moves": ["Earthquake", "Meteor Mash", "Protect", "Toxic"]},
+      {"species": "Chimecho", "gender": "F", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 252, "def": 168, "spd": 56, "spe": 32}, "nature": "Bold", "ivs": {"atk": 2, "spa": 30, "spe": 30}, "moves": ["Calm Mind", "Heal Bell", "Hidden Power Fire", "Psychic"]},
+      {"species": "Murkrow", "gender": "M", "item": "Choice Band", "ability": "Insomnia", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Drill Peck", "Haze", "Hidden Power Ground", "Shadow Ball"], "ivs": {"spa": 30, "spd": 30}},
+      {"species": "Roselia", "gender": "M", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 252, "spd": 236, "spe": 20}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Giga Drain", "Spikes", "Stun Spore", "Synthesis"]},
+      {"species": "Tropius", "gender": "M", "item": "Leftovers", "ability": "Chlorophyll", "evs": {"hp": 252, "atk": 52, "spd": 60, "spe": 144}, "nature": "Careful", "moves": ["Earthquake", "Hidden Power Flying", "Swords Dance", "Synthesis"], "ivs": {"hp": 30, "atk": 30, "def": 30, "spa": 30, "spd": 30}},
+      {"species": "Wailord", "gender": "M", "item": "Leftovers", "ability": "Water Veil", "evs": {"spa": 252, "spd": 176, "spe": 80}, "nature": "Modest", "moves": ["Hidden Power Grass", "Ice Beam", "Self-Destruct", "Surf"], "ivs": {"atk": 30, "spa": 30}}
+    ]
+  },
+  {
     "name": "Lead Octillery",
     "data": [
       {"species": "Octillery", "gender": "F", "item": "Lum Berry", "ability": "Suction Cups", "evs": {"hp": 172, "spa": 252, "spe": 84}, "nature": "Modest", "ivs": {"atk": 3, "spa": 30}, "moves": ["Fire Blast", "Hidden Power Electric", "Surf", "Thunder Wave"]},
@@ -152,17 +163,6 @@
     ]
   },
   {
-    "name": "Swords Dance Lead Crawdaunt",
-    "data": [
-      {"species": "Crawdaunt", "gender": "M", "item": "Lum Berry", "ability": "Hyper Cutter", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Ancient Power", "Double-Edge", "Hidden Power Ground", "Swords Dance"], "ivs": {"spa": 30, "spd": 30}},
-      {"species": "Haunter", "gender": "M", "ability": "Levitate", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Naive", "moves": ["Explosion", "Psychic", "Thief", "Thunderbolt"]},
-      {"species": "Metang", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 116, "atk": 252, "spe": 140}, "nature": "Adamant", "moves": ["Agility", "Earthquake", "Explosion", "Meteor Mash"]},
-      {"species": "Murkrow", "gender": "M", "item": "Lum Berry", "ability": "Insomnia", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Drill Peck", "Haze", "Hidden Power Ground", "Shadow Ball"], "ivs": {"spa": 30, "spd": 30}},
-      {"species": "Roselia", "gender": "M", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 252, "def": 20, "spd": 216, "spe": 20}, "nature": "Calm", "moves": ["Giga Drain", "Sludge Bomb", "Spikes", "Synthesis"]},
-      {"species": "Wailord", "gender": "M", "item": "Leftovers", "ability": "Oblivious", "evs": {"hp": 60, "def": 252, "spd": 136, "spe": 60}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Rest", "Roar", "Sleep Talk", "Surf"]}
-    ]
-  },
-  {
     "name": "Offensive Calm Mind Chimecho",
     "data": [
       {"species": "Wailord", "gender": "M", "item": "Leftovers", "ability": "Water Veil", "evs": {"spa": 252, "spd": 200, "spe": 56}, "nature": "Mild", "moves": ["Hidden Power Electric", "Ice Beam", "Self-Destruct", "Surf"], "ivs": {"spa": 30}},
@@ -174,14 +174,14 @@
     ]
   },
   {
-    "name": "Flying-type Spam",
+    "name": "Swords Dance Lead Crawdaunt",
     "data": [
-      {"species": "Metang", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 252, "def": 120, "spd": 124, "spe": 12}, "nature": "Careful", "moves": ["Earthquake", "Meteor Mash", "Protect", "Toxic"]},
-      {"species": "Chimecho", "gender": "F", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 252, "def": 168, "spd": 56, "spe": 32}, "nature": "Bold", "ivs": {"atk": 2, "spa": 30, "spe": 30}, "moves": ["Calm Mind", "Heal Bell", "Hidden Power Fire", "Psychic"]},
-      {"species": "Murkrow", "gender": "M", "item": "Choice Band", "ability": "Insomnia", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Drill Peck", "Haze", "Hidden Power Ground", "Shadow Ball"], "ivs": {"spa": 30, "spd": 30}},
-      {"species": "Roselia", "gender": "M", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 252, "spd": 236, "spe": 20}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Giga Drain", "Spikes", "Stun Spore", "Synthesis"]},
-      {"species": "Tropius", "gender": "M", "item": "Leftovers", "ability": "Chlorophyll", "evs": {"hp": 252, "atk": 52, "spd": 60, "spe": 144}, "nature": "Careful", "moves": ["Earthquake", "Hidden Power Flying", "Swords Dance", "Synthesis"], "ivs": {"hp": 30, "atk": 30, "def": 30, "spa": 30, "spd": 30}},
-      {"species": "Wailord", "gender": "M", "item": "Leftovers", "ability": "Water Veil", "evs": {"spa": 252, "spd": 176, "spe": 80}, "nature": "Modest", "moves": ["Hidden Power Grass", "Ice Beam", "Self-Destruct", "Surf"], "ivs": {"atk": 30, "spa": 30}}
+      {"species": "Crawdaunt", "gender": "M", "item": "Lum Berry", "ability": "Hyper Cutter", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Ancient Power", "Double-Edge", "Hidden Power Ground", "Swords Dance"], "ivs": {"spa": 30, "spd": 30}},
+      {"species": "Haunter", "gender": "M", "ability": "Levitate", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Naive", "moves": ["Explosion", "Psychic", "Thief", "Thunderbolt"]},
+      {"species": "Metang", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 116, "atk": 252, "spe": 140}, "nature": "Adamant", "moves": ["Agility", "Earthquake", "Explosion", "Meteor Mash"]},
+      {"species": "Murkrow", "gender": "M", "item": "Lum Berry", "ability": "Insomnia", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Drill Peck", "Haze", "Hidden Power Ground", "Shadow Ball"], "ivs": {"spa": 30, "spd": 30}},
+      {"species": "Roselia", "gender": "M", "item": "Leftovers", "ability": "Natural Cure", "evs": {"hp": 252, "def": 20, "spd": 216, "spe": 20}, "nature": "Calm", "moves": ["Giga Drain", "Sludge Bomb", "Spikes", "Synthesis"]},
+      {"species": "Wailord", "gender": "M", "item": "Leftovers", "ability": "Oblivious", "evs": {"hp": 60, "def": 252, "spd": 136, "spe": 60}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Rest", "Roar", "Sleep Talk", "Surf"]}
     ]
   }
 ]

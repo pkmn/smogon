@@ -391,14 +391,25 @@
     ]
   },
   {
-    "name": "Vincune + Rest Mega Gyarados Water",
+    "name": "Balanced Steel",
     "data": [
-      {"species": "Cloyster", "gender": "M", "item": "Choice Scarf", "ability": "Skill Link", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Ice Shard", "Icicle Spear", "Rock Blast", "Toxic Spikes"]},
-      {"species": "Gyarados", "gender": "M", "item": "Gyaradosite", "ability": "Intimidate", "evs": {"hp": 248, "def": 92, "spd": 68, "spe": 100}, "nature": "Careful", "moves": ["Dragon Dance", "Rest", "Sleep Talk", "Waterfall"]},
-      {"species": "Rotom-Wash", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 252, "spd": 128, "spe": 128}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Hydro Pump", "Pain Split", "Volt Switch", "Will-O-Wisp"]},
-      {"species": "Suicune", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 252, "spa": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Protect", "Scald", "Substitute"]},
-      {"species": "Swampert", "gender": "M", "item": "Leftovers", "ability": "Torrent", "evs": {"hp": 252, "atk": 4, "def": 252}, "nature": "Impish", "moves": ["Earthquake", "Roar", "Scald", "Stealth Rock"]},
-      {"species": "Tentacruel", "gender": "M", "item": "Black Sludge", "ability": "Liquid Ooze", "evs": {"hp": 252, "spd": 76, "spe": 180}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Rapid Spin", "Scald", "Sludge Bomb", "Toxic Spikes"]}
+      {"species": "Bisharp", "gender": "M", "item": "Life Orb", "ability": "Defiant", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "ivs": {"hp": 29}, "moves": ["Iron Head", "Knock Off", "Sucker Punch", "Swords Dance"]},
+      {"species": "Excadrill", "gender": "M", "item": "Choice Scarf", "ability": "Mold Breaker", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Rock Slide"]},
+      {"species": "Ferrothorn", "gender": "M", "item": "Leftovers", "ability": "Iron Barbs", "evs": {"hp": 252, "def": 80, "spd": 176}, "nature": "Careful", "moves": ["Leech Seed", "Power Whip", "Protect", "Spikes"]},
+      {"species": "Heatran", "gender": "M", "item": "Air Balloon", "ability": "Flash Fire", "evs": {"hp": 80, "atk": 28, "spa": 148, "spe": 252}, "nature": "Timid", "moves": ["Earth Power", "Hidden Power Ice", "Lava Plume", "Stone Edge"], "ivs": {"atk": 30, "def": 30}},
+      {"species": "Scizor", "gender": "M", "item": "Scizorite", "ability": "Technician", "evs": {"hp": 248, "atk": 28, "def": 176, "spe": 56}, "nature": "Adamant", "moves": ["Bullet Punch", "Roost", "Swords Dance", "U-turn"]},
+      {"species": "Skarmory", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 252, "def": 252, "spe": 4}, "nature": "Impish", "moves": ["Brave Bird", "Roost", "Stealth Rock", "Whirlwind"]}
+    ]
+  },
+  {
+    "name": "Balanced Steel #2",
+    "data": [
+      {"species": "Excadrill", "gender": "M", "item": "Choice Scarf", "ability": "Mold Breaker", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Earthquake", "Iron Head", "Rapid Spin", "Rock Slide"]},
+      {"species": "Ferrothorn", "gender": "M", "item": "Leftovers", "ability": "Iron Barbs", "evs": {"hp": 252, "def": 80, "spd": 176}, "nature": "Careful", "moves": ["Leech Seed", "Power Whip", "Protect", "Spikes"]},
+      {"species": "Heatran", "gender": "M", "item": "Air Balloon", "ability": "Flash Fire", "evs": {"atk": 24, "spa": 176, "spd": 56, "spe": 252}, "nature": "Timid", "moves": ["Earth Power", "Magma Storm", "Stone Edge", "Taunt"]},
+      {"species": "Magnezone", "item": "Choice Specs", "ability": "Magnet Pull", "evs": {"hp": 72, "def": 4, "spa": 252, "spe": 180}, "nature": "Modest", "ivs": {"atk": 0, "def": 30}, "moves": ["Flash Cannon", "Hidden Power Ice", "Thunderbolt", "Volt Switch"]},
+      {"species": "Scizor", "gender": "M", "item": "Scizorite", "ability": "Technician", "evs": {"hp": 248, "atk": 28, "def": 176, "spe": 56}, "nature": "Adamant", "moves": ["Bullet Punch", "Roost", "Swords Dance", "U-turn"]},
+      {"species": "Skarmory", "gender": "M", "item": "Rocky Helmet", "ability": "Sturdy", "evs": {"hp": 252, "def": 252, "spe": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Roost", "Stealth Rock", "Toxic", "Whirlwind"]}
     ]
   },
   {
@@ -411,39 +422,6 @@
       {"species": "Thundurus", "item": "Magnet", "ability": "Prankster", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Grass Knot", "Hidden Power Ice", "Taunt", "Thunderbolt"]},
       {"species": "Tornadus-Therian", "item": "Assault Vest", "ability": "Regenerator", "evs": {"hp": 248, "spa": 28, "spd": 24, "spe": 208}, "nature": "Timid", "moves": ["Heat Wave", "Hurricane", "Knock Off", "U-turn"]},
       {"species": "Zapdos", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 248, "spd": 148, "spe": 112}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Defog", "Discharge", "Heat Wave", "Roost"]}
-    ]
-  },
-  {
-    "name": "Mega Latias Dragon",
-    "data": [
-      {"species": "Dragonite", "gender": "M", "item": "Choice Band", "ability": "Multiscale", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Extreme Speed", "Fire Punch", "Outrage", "Superpower"]},
-      {"species": "Garchomp", "gender": "M", "item": "Rocky Helmet", "ability": "Rough Skin", "evs": {"hp": 252, "def": 32, "spe": 224}, "nature": "Impish", "moves": ["Dragon Tail", "Earthquake", "Stealth Rock", "Toxic"]},
-      {"species": "Hydreigon", "gender": "M", "item": "Expert Belt", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dark Pulse", "Earth Power", "Fire Blast", "Roost"]},
-      {"species": "Kyurem-Black", "item": "Life Orb", "ability": "Teravolt", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Naive", "ivs": {"hp": 29}, "moves": ["Earth Power", "Fusion Bolt", "Ice Beam", "Roost"]},
-      {"species": "Latias", "item": "Latiasite", "ability": "Levitate", "evs": {"hp": 252, "spa": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Refresh", "Roost", "Stored Power"]},
-      {"species": "Latios", "item": "Choice Scarf", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Draco Meteor", "Psychic", "Trick"]}
-    ]
-  },
-  {
-    "name": "SR Mega Diancie + CM Clefable Fairy",
-    "data": [
-      {"species": "Azumarill", "gender": "M", "item": "Sitrus Berry", "ability": "Huge Power", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Aqua Jet", "Belly Drum", "Knock Off", "Play Rough"]},
-      {"species": "Clefable", "gender": "M", "item": "Leftovers", "ability": "Magic Guard", "evs": {"hp": 252, "def": 168, "spd": 72, "spe": 16}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Flamethrower", "Moonblast", "Soft-Boiled"]},
-      {"species": "Diancie", "item": "Diancite", "ability": "Clear Body", "evs": {"atk": 28, "spa": 228, "spe": 252}, "nature": "Naive", "moves": ["Diamond Storm", "Moonblast", "Protect", "Stealth Rock"]},
-      {"species": "Gardevoir", "gender": "M", "item": "Choice Scarf", "ability": "Trace", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Moonblast", "Psyshock", "Trick"]},
-      {"species": "Klefki", "gender": "M", "item": "Light Clay", "ability": "Prankster", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Foul Play", "Light Screen", "Reflect", "Thunder Wave"]},
-      {"species": "Togekiss", "gender": "M", "item": "Babiri Berry", "ability": "Serene Grace", "evs": {"hp": 248, "def": 36, "spa": 48, "spe": 176}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Air Slash", "Aura Sphere", "Fire Blast", "Roost"]}
-    ]
-  },
-  {
-    "name": "Mega Heracross + Yanmega Bug",
-    "data": [
-      {"species": "Armaldo", "gender": "M", "item": "Leftovers", "ability": "Battle Armor", "evs": {"hp": 252, "def": 84, "spd": 156, "spe": 16}, "nature": "Careful", "moves": ["Knock Off", "Rapid Spin", "Rock Blast", "Stealth Rock"]},
-      {"species": "Galvantula", "gender": "M", "item": "Focus Sash", "ability": "Compound Eyes", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Energy Ball", "Hidden Power Ice", "Sticky Web", "Thunder"]},
-      {"species": "Heracross", "gender": "M", "item": "Heracronite", "ability": "Moxie", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Pin Missile", "Rock Blast", "Substitute"]},
-      {"species": "Scizor", "gender": "M", "item": "Choice Band", "ability": "Technician", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Bullet Punch", "Pursuit", "Superpower", "U-turn"]},
-      {"species": "Volcarona", "gender": "M", "item": "Lum Berry", "ability": "Flame Body", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30, "spd": 30}, "moves": ["Fire Blast", "Giga Drain", "Hidden Power Ground", "Quiver Dance"]},
-      {"species": "Yanmega", "gender": "M", "item": "Life Orb", "ability": "Speed Boost", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0, "def": 30}, "moves": ["Air Slash", "Bug Buzz", "Hidden Power Ice", "Protect"]}
     ]
   },
   {
@@ -469,6 +447,28 @@
     ]
   },
   {
+    "name": "Mega Heracross + Yanmega Bug",
+    "data": [
+      {"species": "Armaldo", "gender": "M", "item": "Leftovers", "ability": "Battle Armor", "evs": {"hp": 252, "def": 84, "spd": 156, "spe": 16}, "nature": "Careful", "moves": ["Knock Off", "Rapid Spin", "Rock Blast", "Stealth Rock"]},
+      {"species": "Galvantula", "gender": "M", "item": "Focus Sash", "ability": "Compound Eyes", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "def": 30}, "moves": ["Energy Ball", "Hidden Power Ice", "Sticky Web", "Thunder"]},
+      {"species": "Heracross", "gender": "M", "item": "Heracronite", "ability": "Moxie", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Pin Missile", "Rock Blast", "Substitute"]},
+      {"species": "Scizor", "gender": "M", "item": "Choice Band", "ability": "Technician", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Bullet Punch", "Pursuit", "Superpower", "U-turn"]},
+      {"species": "Volcarona", "gender": "M", "item": "Lum Berry", "ability": "Flame Body", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30, "spd": 30}, "moves": ["Fire Blast", "Giga Drain", "Hidden Power Ground", "Quiver Dance"]},
+      {"species": "Yanmega", "gender": "M", "item": "Life Orb", "ability": "Speed Boost", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0, "def": 30}, "moves": ["Air Slash", "Bug Buzz", "Hidden Power Ice", "Protect"]}
+    ]
+  },
+  {
+    "name": "Mega Latias Dragon",
+    "data": [
+      {"species": "Dragonite", "gender": "M", "item": "Choice Band", "ability": "Multiscale", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Extreme Speed", "Fire Punch", "Outrage", "Superpower"]},
+      {"species": "Garchomp", "gender": "M", "item": "Rocky Helmet", "ability": "Rough Skin", "evs": {"hp": 252, "def": 32, "spe": 224}, "nature": "Impish", "moves": ["Dragon Tail", "Earthquake", "Stealth Rock", "Toxic"]},
+      {"species": "Hydreigon", "gender": "M", "item": "Expert Belt", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dark Pulse", "Earth Power", "Fire Blast", "Roost"]},
+      {"species": "Kyurem-Black", "item": "Life Orb", "ability": "Teravolt", "evs": {"atk": 4, "spa": 252, "spe": 252}, "nature": "Naive", "ivs": {"hp": 29}, "moves": ["Earth Power", "Fusion Bolt", "Ice Beam", "Roost"]},
+      {"species": "Latias", "item": "Latiasite", "ability": "Levitate", "evs": {"hp": 252, "spa": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Refresh", "Roost", "Stored Power"]},
+      {"species": "Latios", "item": "Choice Scarf", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Draco Meteor", "Psychic", "Trick"]}
+    ]
+  },
+  {
     "name": "Mega Lopunny Normal",
     "data": [
       {"species": "Chansey", "item": "Eviolite", "ability": "Natural Cure", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Seismic Toss", "Soft-Boiled", "Stealth Rock", "Toxic"]},
@@ -477,6 +477,28 @@
       {"species": "Lopunny", "gender": "M", "item": "Lopunnite", "ability": "Limber", "happiness": 0, "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Fake Out", "Frustration", "High Jump Kick", "Ice Punch"]},
       {"species": "Porygon2", "item": "Eviolite", "ability": "Trace", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0, "spa": 30, "spe": 30}, "moves": ["Hidden Power Fire", "Ice Beam", "Recover", "Thunder Wave"]},
       {"species": "Staraptor", "gender": "M", "item": "Leftovers", "ability": "Intimidate", "evs": {"hp": 228, "def": 172, "spe": 108}, "nature": "Impish", "moves": ["Brave Bird", "Close Combat", "Defog", "Roost"]}
+    ]
+  },
+  {
+    "name": "SR Mega Diancie + CM Clefable Fairy",
+    "data": [
+      {"species": "Azumarill", "gender": "M", "item": "Sitrus Berry", "ability": "Huge Power", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Aqua Jet", "Belly Drum", "Knock Off", "Play Rough"]},
+      {"species": "Clefable", "gender": "M", "item": "Leftovers", "ability": "Magic Guard", "evs": {"hp": 252, "def": 168, "spd": 72, "spe": 16}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Flamethrower", "Moonblast", "Soft-Boiled"]},
+      {"species": "Diancie", "item": "Diancite", "ability": "Clear Body", "evs": {"atk": 28, "spa": 228, "spe": 252}, "nature": "Naive", "moves": ["Diamond Storm", "Moonblast", "Protect", "Stealth Rock"]},
+      {"species": "Gardevoir", "gender": "M", "item": "Choice Scarf", "ability": "Trace", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Moonblast", "Psyshock", "Trick"]},
+      {"species": "Klefki", "gender": "M", "item": "Light Clay", "ability": "Prankster", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Foul Play", "Light Screen", "Reflect", "Thunder Wave"]},
+      {"species": "Togekiss", "gender": "M", "item": "Babiri Berry", "ability": "Serene Grace", "evs": {"hp": 248, "def": 36, "spa": 48, "spe": 176}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Air Slash", "Aura Sphere", "Fire Blast", "Roost"]}
+    ]
+  },
+  {
+    "name": "Vincune + Rest Mega Gyarados Water",
+    "data": [
+      {"species": "Cloyster", "gender": "M", "item": "Choice Scarf", "ability": "Skill Link", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Ice Shard", "Icicle Spear", "Rock Blast", "Toxic Spikes"]},
+      {"species": "Gyarados", "gender": "M", "item": "Gyaradosite", "ability": "Intimidate", "evs": {"hp": 248, "def": 92, "spd": 68, "spe": 100}, "nature": "Careful", "moves": ["Dragon Dance", "Rest", "Sleep Talk", "Waterfall"]},
+      {"species": "Rotom-Wash", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 252, "spd": 128, "spe": 128}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Hydro Pump", "Pain Split", "Volt Switch", "Will-O-Wisp"]},
+      {"species": "Suicune", "item": "Leftovers", "ability": "Pressure", "evs": {"hp": 252, "spa": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Protect", "Scald", "Substitute"]},
+      {"species": "Swampert", "gender": "M", "item": "Leftovers", "ability": "Torrent", "evs": {"hp": 252, "atk": 4, "def": 252}, "nature": "Impish", "moves": ["Earthquake", "Roar", "Scald", "Stealth Rock"]},
+      {"species": "Tentacruel", "gender": "M", "item": "Black Sludge", "ability": "Liquid Ooze", "evs": {"hp": 252, "spd": 76, "spe": 180}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Rapid Spin", "Scald", "Sludge Bomb", "Toxic Spikes"]}
     ]
   }
 ]

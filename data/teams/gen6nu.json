@@ -55,6 +55,30 @@
     ]
   },
   {
+    "name": "Copycat + Nasty Plot Liepard",
+    "author": "Abejas",
+    "data": [
+      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 52, "atk": 252, "spe": 204}, "nature": "Jolly", "moves": ["Drain Punch", "Gunk Shot", "Seed Bomb", "Spikes"]},
+      {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Thick Fat", "evs": {"atk": 216, "spd": 220, "spe": 72}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Knock Off", "Thunder Punch"]},
+      {"species": "Kangaskhan", "item": "Silk Scarf", "ability": "Scrappy", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Double-Edge", "Earthquake", "Fake Out", "Sucker Punch"]},
+      {"species": "Liepard", "gender": "M", "item": "Black Glasses", "ability": "Prankster", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Copycat", "Dark Pulse", "Encore", "Nasty Plot"]},
+      {"species": "Rotom", "item": "Choice Scarf", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Shadow Ball", "Thunderbolt", "Trick", "Volt Switch"]},
+      {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 248, "atk": 56, "spd": 204}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]}
+    ]
+  },
+  {
+    "name": "Malamar Bulky Offense",
+    "author": "Abejas",
+    "data": [
+      {"species": "Archeops", "gender": "M", "ability": "Defeatist", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Acrobatics", "Earthquake", "Roost", "Stone Edge"]},
+      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 252, "def": 200, "spe": 56}, "nature": "Impish", "moves": ["Gunk Shot", "Seed Bomb", "Spikes", "Toxic Spikes"]},
+      {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Thick Fat", "evs": {"atk": 216, "spd": 220, "spe": 72}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Fake Out", "Knock Off"]},
+      {"species": "Malamar", "gender": "M", "item": "Leftovers", "ability": "Contrary", "evs": {"hp": 252, "spd": 240, "spe": 16}, "nature": "Careful", "moves": ["Knock Off", "Rest", "Sleep Talk", "Superpower"]},
+      {"species": "Pelipper", "gender": "M", "item": "Leftovers", "ability": "Keen Eye", "evs": {"hp": 252, "def": 252, "spa": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Hurricane", "Roost", "Scald"]},
+      {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 248, "atk": 56, "spd": 204}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]}
+    ]
+  },
+  {
     "name": "Sash Archeops Hyper Offense",
     "author": "Shaneghoul",
     "data": [
@@ -79,30 +103,6 @@
     ]
   },
   {
-    "name": "Work Up Tauros",
-    "author": "Eternally",
-    "data": [
-      {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Guts", "evs": {"atk": 252, "spd": 204, "spe": 52}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Knock Off", "Stone Edge"]},
-      {"species": "Magmortar", "gender": "M", "item": "Assault Vest", "ability": "Vital Spirit", "evs": {"hp": 96, "spa": 252, "spe": 160}, "nature": "Modest", "moves": ["Earthquake", "Fire Blast", "Hidden Power Grass", "Thunderbolt"], "ivs": {"atk": 30, "spa": 30}},
-      {"species": "Mesprit", "item": "Choice Specs", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Healing Wish", "Ice Beam", "Psychic", "Signal Beam"]},
-      {"species": "Pelipper", "gender": "M", "item": "Leftovers", "ability": "Keen Eye", "evs": {"hp": 248, "def": 156, "spd": 104}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Hurricane", "Roost", "Scald"]},
-      {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 244, "atk": 96, "spd": 164}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]},
-      {"species": "Tauros", "item": "Life Orb", "ability": "Sheer Force", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Earthquake", "Fire Blast", "Rock Climb", "Work Up"]}
-    ]
-  },
-  {
-    "name": "Malamar Bulky Offense",
-    "author": "Abejas",
-    "data": [
-      {"species": "Archeops", "gender": "M", "ability": "Defeatist", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Acrobatics", "Earthquake", "Roost", "Stone Edge"]},
-      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 252, "def": 200, "spe": 56}, "nature": "Impish", "moves": ["Gunk Shot", "Seed Bomb", "Spikes", "Toxic Spikes"]},
-      {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Thick Fat", "evs": {"atk": 216, "spd": 220, "spe": 72}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Fake Out", "Knock Off"]},
-      {"species": "Malamar", "gender": "M", "item": "Leftovers", "ability": "Contrary", "evs": {"hp": 252, "spd": 240, "spe": 16}, "nature": "Careful", "moves": ["Knock Off", "Rest", "Sleep Talk", "Superpower"]},
-      {"species": "Pelipper", "gender": "M", "item": "Leftovers", "ability": "Keen Eye", "evs": {"hp": 252, "def": 252, "spa": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Hurricane", "Roost", "Scald"]},
-      {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 248, "atk": 56, "spd": 204}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]}
-    ]
-  },
-  {
     "name": "Standard ORAS NU",
     "author": "Teddeh",
     "data": [
@@ -115,15 +115,15 @@
     ]
   },
   {
-    "name": "Copycat + Nasty Plot Liepard",
-    "author": "Abejas",
+    "name": "Work Up Tauros",
+    "author": "etern",
     "data": [
-      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 52, "atk": 252, "spe": 204}, "nature": "Jolly", "moves": ["Drain Punch", "Gunk Shot", "Seed Bomb", "Spikes"]},
-      {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Thick Fat", "evs": {"atk": 216, "spd": 220, "spe": 72}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Knock Off", "Thunder Punch"]},
-      {"species": "Kangaskhan", "item": "Silk Scarf", "ability": "Scrappy", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Double-Edge", "Earthquake", "Fake Out", "Sucker Punch"]},
-      {"species": "Liepard", "gender": "M", "item": "Black Glasses", "ability": "Prankster", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Copycat", "Dark Pulse", "Encore", "Nasty Plot"]},
-      {"species": "Rotom", "item": "Choice Scarf", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Shadow Ball", "Thunderbolt", "Trick", "Volt Switch"]},
-      {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 248, "atk": 56, "spd": 204}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]}
+      {"species": "Hariyama", "gender": "M", "item": "Assault Vest", "ability": "Guts", "evs": {"atk": 252, "spd": 204, "spe": 52}, "nature": "Adamant", "moves": ["Bullet Punch", "Close Combat", "Knock Off", "Stone Edge"]},
+      {"species": "Magmortar", "gender": "M", "item": "Assault Vest", "ability": "Vital Spirit", "evs": {"hp": 96, "spa": 252, "spe": 160}, "nature": "Modest", "moves": ["Earthquake", "Fire Blast", "Hidden Power Grass", "Thunderbolt"], "ivs": {"atk": 30, "spa": 30}},
+      {"species": "Mesprit", "item": "Choice Specs", "ability": "Levitate", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Healing Wish", "Ice Beam", "Psychic", "Signal Beam"]},
+      {"species": "Pelipper", "gender": "M", "item": "Leftovers", "ability": "Keen Eye", "evs": {"hp": 248, "def": 156, "spd": 104}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Hurricane", "Roost", "Scald"]},
+      {"species": "Steelix", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 244, "atk": 96, "spd": 164}, "nature": "Adamant", "moves": ["Earthquake", "Heavy Slam", "Stealth Rock", "Toxic"]},
+      {"species": "Tauros", "item": "Life Orb", "ability": "Sheer Force", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Earthquake", "Fire Blast", "Rock Climb", "Work Up"]}
     ]
   }
 ]

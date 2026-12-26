@@ -1,35 +1,13 @@
 [
   {
-    "name": "[PvK] Normal with Kang",
+    "name": "[PvK] Electric ScreechBoom Trode",
     "data": [
-      {"species": "Chansey", "moves": ["Ice Beam", "Reflect", "Sing", "Soft-Boiled"]},
-      {"species": "Dodrio", "moves": ["Agility", "Body Slam", "Drill Peck", "Hyper Beam"]},
-      {"species": "Kangaskhan", "moves": ["Body Slam", "Counter", "Earthquake", "Hyper Beam"]},
-      {"species": "Persian", "moves": ["Bubble Beam", "Hyper Beam", "Slash", "Thunderbolt"]},
-      {"species": "Snorlax", "moves": ["Amnesia", "Blizzard", "Body Slam", "Self-Destruct"]},
-      {"species": "Tauros", "moves": ["Blizzard", "Body Slam", "Earthquake", "Hyper Beam"]}
-    ]
-  },
-  {
-    "name": "[PvK] Psychic with Mr. Mime",
-    "data": [
-      {"species": "Jynx", "moves": ["Blizzard", "Counter", "Lovely Kiss", "Psychic"]},
-      {"species": "Alakazam", "moves": ["Psychic", "Recover", "Seismic Toss", "Thunder Wave"]},
-      {"species": "Exeggutor", "moves": ["Explosion", "Psychic", "Sleep Powder", "Stun Spore"]},
-      {"species": "Mr. Mime", "moves": ["Barrier", "Psychic", "Thunderbolt", "Thunder Wave"]},
-      {"species": "Slowbro", "moves": ["Amnesia", "Rest", "Surf", "Thunder Wave"]},
-      {"species": "Starmie", "moves": ["Blizzard", "Psychic", "Recover", "Thunder Wave"]}
-    ]
-  },
-  {
-    "name": "[PvK] Water LeadWrath",
-    "data": [
-      {"species": "Poliwrath", "moves": ["Amnesia", "Hydro Pump", "Hypnosis", "Submission"]},
-      {"species": "Cloyster", "moves": ["Blizzard", "Clamp", "Explosion", "Surf"]},
-      {"species": "Gyarados", "moves": ["Blizzard", "Body Slam", "Hyper Beam", "Thunderbolt"]},
-      {"species": "Lapras", "moves": ["Blizzard", "Body Slam", "Sing", "Thunderbolt"]},
-      {"species": "Slowbro", "moves": ["Amnesia", "Rest", "Surf", "Thunder Wave"]},
-      {"species": "Starmie", "moves": ["Psychic", "Recover", "Thunderbolt", "Thunder Wave"]}
+      {"species": "Electrode", "moves": ["Explosion", "Screech", "Thunderbolt", "Thunder Wave"]},
+      {"species": "Electabuzz", "moves": ["Psychic", "Submission", "Thunderbolt", "Thunder Wave"]},
+      {"species": "Jolteon", "moves": ["Double Kick", "Pin Missile", "Thunderbolt", "Thunder Wave"]},
+      {"species": "Magneton", "moves": ["Double-Edge", "Thunder", "Thunderbolt", "Thunder Wave"]},
+      {"species": "Raichu", "moves": ["Agility", "Surf", "Thunderbolt", "Thunder Wave"]},
+      {"species": "Zapdos", "moves": ["Agility", "Drill Peck", "Thunderbolt", "Thunder Wave"]}
     ]
   },
   {
@@ -55,28 +33,6 @@
     ]
   },
   {
-    "name": "[PvK] Electric ScreechBoom Trode",
-    "data": [
-      {"species": "Electrode", "moves": ["Explosion", "Screech", "Thunderbolt", "Thunder Wave"]},
-      {"species": "Electabuzz", "moves": ["Psychic", "Submission", "Thunderbolt", "Thunder Wave"]},
-      {"species": "Jolteon", "moves": ["Double Kick", "Pin Missile", "Thunderbolt", "Thunder Wave"]},
-      {"species": "Magneton", "moves": ["Double-Edge", "Thunder", "Thunderbolt", "Thunder Wave"]},
-      {"species": "Raichu", "moves": ["Agility", "Surf", "Thunderbolt", "Thunder Wave"]},
-      {"species": "Zapdos", "moves": ["Agility", "Drill Peck", "Thunderbolt", "Thunder Wave"]}
-    ]
-  },
-  {
-    "name": "[PvK] Rock LeadAero",
-    "data": [
-      {"species": "Aerodactyl", "moves": ["Double-Edge", "Fire Blast", "Hyper Beam", "Toxic"]},
-      {"species": "Golem", "moves": ["Body Slam", "Earthquake", "Explosion", "Rock Slide"]},
-      {"species": "Kabutops", "moves": ["Hyper Beam", "Submission", "Surf", "Swords Dance"]},
-      {"species": "Omastar", "moves": ["Blizzard", "Body Slam", "Seismic Toss", "Surf"]},
-      {"species": "Onix", "moves": ["Bind", "Earthquake", "Rock Slide", "Toxic"]},
-      {"species": "Rhydon", "moves": ["Body Slam", "Earthquake", "Rock Slide", "Substitute"]}
-    ]
-  },
-  {
     "name": "[PvK] Ground Lead Bind Onix",
     "data": [
       {"species": "Onix", "moves": ["Bind", "Earthquake", "Explosion", "Rock Slide"]},
@@ -85,6 +41,28 @@
       {"species": "Nidoking", "moves": ["Blizzard", "Body Slam", "Earthquake", "Thunderbolt"]},
       {"species": "Rhydon", "moves": ["Body Slam", "Earthquake", "Rock Slide", "Substitute"]},
       {"species": "Sandslash", "moves": ["Earthquake", "Rock Slide", "Submission", "Swords Dance"]}
+    ]
+  },
+  {
+    "name": "[PvK] Normal with Counter Kang v2",
+    "data": [
+      {"species": "Dodrio", "moves": ["Agility", "Body Slam", "Drill Peck", "Hyper Beam"]},
+      {"species": "Chansey", "moves": ["Ice Beam", "Reflect", "Sing", "Soft-Boiled"]},
+      {"species": "Kangaskhan", "moves": ["Body Slam", "Counter", "Earthquake", "Hyper Beam"]},
+      {"species": "Persian", "moves": ["Bubble Beam", "Hyper Beam", "Slash", "Thunderbolt"]},
+      {"species": "Snorlax", "moves": ["Amnesia", "Blizzard", "Body Slam", "Self-Destruct"]},
+      {"species": "Tauros", "moves": ["Body Slam", "Earthquake", "Hyper Beam", "Thunderbolt"]}
+    ]
+  },
+  {
+    "name": "[PvK] Normal with Kang",
+    "data": [
+      {"species": "Chansey", "moves": ["Ice Beam", "Reflect", "Sing", "Soft-Boiled"]},
+      {"species": "Dodrio", "moves": ["Agility", "Body Slam", "Drill Peck", "Hyper Beam"]},
+      {"species": "Kangaskhan", "moves": ["Body Slam", "Counter", "Earthquake", "Hyper Beam"]},
+      {"species": "Persian", "moves": ["Bubble Beam", "Hyper Beam", "Slash", "Thunderbolt"]},
+      {"species": "Snorlax", "moves": ["Amnesia", "Blizzard", "Body Slam", "Self-Destruct"]},
+      {"species": "Tauros", "moves": ["Blizzard", "Body Slam", "Earthquake", "Hyper Beam"]}
     ]
   },
   {
@@ -110,14 +88,36 @@
     ]
   },
   {
-    "name": "[PvK] Normal with Counter Kang v2",
+    "name": "[PvK] Psychic with Mr. Mime",
     "data": [
-      {"species": "Dodrio", "moves": ["Agility", "Body Slam", "Drill Peck", "Hyper Beam"]},
-      {"species": "Chansey", "moves": ["Ice Beam", "Reflect", "Sing", "Soft-Boiled"]},
-      {"species": "Kangaskhan", "moves": ["Body Slam", "Counter", "Earthquake", "Hyper Beam"]},
-      {"species": "Persian", "moves": ["Bubble Beam", "Hyper Beam", "Slash", "Thunderbolt"]},
-      {"species": "Snorlax", "moves": ["Amnesia", "Blizzard", "Body Slam", "Self-Destruct"]},
-      {"species": "Tauros", "moves": ["Body Slam", "Earthquake", "Hyper Beam", "Thunderbolt"]}
+      {"species": "Jynx", "moves": ["Blizzard", "Counter", "Lovely Kiss", "Psychic"]},
+      {"species": "Alakazam", "moves": ["Psychic", "Recover", "Seismic Toss", "Thunder Wave"]},
+      {"species": "Exeggutor", "moves": ["Explosion", "Psychic", "Sleep Powder", "Stun Spore"]},
+      {"species": "Mr. Mime", "moves": ["Barrier", "Psychic", "Thunderbolt", "Thunder Wave"]},
+      {"species": "Slowbro", "moves": ["Amnesia", "Rest", "Surf", "Thunder Wave"]},
+      {"species": "Starmie", "moves": ["Blizzard", "Psychic", "Recover", "Thunder Wave"]}
+    ]
+  },
+  {
+    "name": "[PvK] Rock LeadAero",
+    "data": [
+      {"species": "Aerodactyl", "moves": ["Double-Edge", "Fire Blast", "Hyper Beam", "Toxic"]},
+      {"species": "Golem", "moves": ["Body Slam", "Earthquake", "Explosion", "Rock Slide"]},
+      {"species": "Kabutops", "moves": ["Hyper Beam", "Submission", "Surf", "Swords Dance"]},
+      {"species": "Omastar", "moves": ["Blizzard", "Body Slam", "Seismic Toss", "Surf"]},
+      {"species": "Onix", "moves": ["Bind", "Earthquake", "Rock Slide", "Toxic"]},
+      {"species": "Rhydon", "moves": ["Body Slam", "Earthquake", "Rock Slide", "Substitute"]}
+    ]
+  },
+  {
+    "name": "[PvK] Water LeadWrath",
+    "data": [
+      {"species": "Poliwrath", "moves": ["Amnesia", "Hydro Pump", "Hypnosis", "Submission"]},
+      {"species": "Cloyster", "moves": ["Blizzard", "Clamp", "Explosion", "Surf"]},
+      {"species": "Gyarados", "moves": ["Blizzard", "Body Slam", "Hyper Beam", "Thunderbolt"]},
+      {"species": "Lapras", "moves": ["Blizzard", "Body Slam", "Sing", "Thunderbolt"]},
+      {"species": "Slowbro", "moves": ["Amnesia", "Rest", "Surf", "Thunder Wave"]},
+      {"species": "Starmie", "moves": ["Psychic", "Recover", "Thunderbolt", "Thunder Wave"]}
     ]
   }
 ]

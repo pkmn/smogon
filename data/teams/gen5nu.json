@@ -1,26 +1,14 @@
 [
   {
-    "name": "SD Buck Spikes",
-    "author": "Links and Expulso",
+    "name": "Camel Spikes",
+    "author": "Togkey",
     "data": [
-      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 252, "def": 240, "spe": 16}, "nature": "Impish", "moves": ["Explosion", "Gunk Shot", "Seed Bomb", "Spikes"]},
-      {"species": "Regirock", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 252, "def": 56, "spd": 200}, "nature": "Impish", "moves": ["Drain Punch", "Rock Slide", "Stealth Rock", "Thunder Wave"]},
-      {"species": "Rotom-Fan", "item": "Choice Scarf", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 2, "spa": 30}, "moves": ["Air Slash", "Hidden Power Grass", "Trick", "Volt Switch"]},
-      {"species": "Sawsbuck", "gender": "M", "item": "Normal Gem", "ability": "Sap Sipper", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Hasty", "moves": ["Double-Edge", "Horn Leech", "Nature Power", "Swords Dance"]},
-      {"species": "Seismitoad", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 212, "def": 104, "spe": 192}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Hydro Pump", "Substitute", "Toxic"]},
-      {"species": "Skuntank", "gender": "M", "item": "Lum Berry", "ability": "Aftermath", "evs": {"hp": 72, "atk": 208, "spe": 228}, "nature": "Jolly", "moves": ["Crunch", "Explosion", "Pursuit", "Sucker Punch"]}
-    ]
-  },
-  {
-    "name": "Sawk NormalSpam",
-    "author": "5Dots",
-    "data": [
-      {"species": "Golem", "gender": "M", "item": "Custap Berry", "ability": "Sturdy", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Earthquake", "Explosion", "Stealth Rock", "Stone Edge"]},
-      {"species": "Musharna", "gender": "M", "item": "Leftovers", "ability": "Synchronize", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Barrier", "Calm Mind", "Moonlight", "Stored Power"]},
-      {"species": "Rotom-Frost", "item": "Choice Specs", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Blizzard", "Thunderbolt", "Trick", "Volt Switch"]},
-      {"species": "Sawk", "item": "Choice Band", "ability": "Mold Breaker", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Earthquake", "Ice Punch", "Stone Edge"]},
-      {"species": "Swellow", "gender": "M", "item": "Toxic Orb", "ability": "Guts", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Brave Bird", "Facade", "Quick Attack", "U-turn"]},
-      {"species": "Zangoose", "gender": "M", "item": "Toxic Orb", "ability": "Toxic Boost", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Facade", "Night Slash", "Quick Attack"]}
+      {"species": "Alomomola", "gender": "M", "item": "Rocky Helmet", "ability": "Regenerator", "evs": {"hp": 104, "def": 252, "spd": 152}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Healing Wish", "Protect", "Scald", "Wish"]},
+      {"species": "Camerupt", "gender": "M", "item": "Leftovers", "ability": "Solid Rock", "evs": {"hp": 252, "spa": 4, "spd": 252}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Earth Power", "Lava Plume", "Roar", "Stealth Rock"]},
+      {"species": "Garbodor", "gender": "M", "item": "Choice Scarf", "ability": "Aftermath", "shiny": true, "evs": {"hp": 48, "atk": 252, "spe": 208}, "nature": "Adamant", "moves": ["Gunk Shot", "Rock Blast", "Seed Bomb", "Spikes"]},
+      {"species": "Rotom-Fan", "item": "Expert Belt", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 2, "spa": 30}, "moves": ["Air Slash", "Hidden Power Grass", "Thunderbolt", "Volt Switch"]},
+      {"species": "Serperior", "gender": "F", "item": "Life Orb", "ability": "Overgrow", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 3, "def": 30, "spd": 30, "spe": 30}, "moves": ["Calm Mind", "Giga Drain", "Hidden Power Rock", "Substitute"]},
+      {"species": "Skuntank", "gender": "M", "item": "Lum Berry", "ability": "Aftermath", "evs": {"atk": 252, "spd": 72, "spe": 184}, "nature": "Adamant", "moves": ["Crunch", "Pursuit", "Sucker Punch", "Taunt"]}
     ]
   },
   {
@@ -36,27 +24,15 @@
     ]
   },
   {
-    "name": "Samurott Offense",
-    "author": "Bughouse",
+    "name": "Eel KangaSpikes",
+    "author": "Nara",
     "data": [
-      {"species": "Eelektross", "gender": "M", "item": "Choice Specs", "ability": "Levitate", "evs": {"hp": 168, "spa": 252, "spe": 88}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Giga Drain", "Thunderbolt", "Volt Switch"]},
-      {"species": "Golurk", "item": "Yache Berry", "ability": "No Guard", "evs": {"hp": 184, "atk": 96, "def": 16, "spd": 140, "spe": 72}, "nature": "Adamant", "moves": ["Dynamic Punch", "Earthquake", "Stealth Rock", "Stone Edge"]},
+      {"species": "Alomomola", "gender": "M", "item": "Leftovers", "ability": "Regenerator", "evs": {"hp": 104, "def": 252, "spd": 152}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Protect", "Scald", "Toxic", "Wish"]},
+      {"species": "Eelektross", "gender": "M", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 172, "spa": 252, "spe": 84}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Giga Drain", "Thunderbolt", "Volt Switch"]},
+      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 252, "def": 240, "spe": 16}, "nature": "Impish", "moves": ["Gunk Shot", "Pain Split", "Spikes", "Toxic"]},
+      {"species": "Golurk", "item": "Colbur Berry", "ability": "No Guard", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Dynamic Punch", "Earthquake", "Stealth Rock", "Stone Edge"]},
       {"species": "Kangaskhan", "item": "Silk Scarf", "ability": "Scrappy", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Double-Edge", "Earthquake", "Fake Out", "Sucker Punch"]},
-      {"species": "Primeape", "gender": "M", "item": "Choice Band", "ability": "Vital Spirit", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Ice Punch", "Stone Edge", "U-turn"]},
-      {"species": "Samurott", "gender": "M", "item": "Rindo Berry", "ability": "Torrent", "evs": {"hp": 168, "atk": 252, "spe": 88}, "nature": "Adamant", "moves": ["Aqua Jet", "Megahorn", "Swords Dance", "Waterfall"]},
-      {"species": "Skuntank", "gender": "M", "item": "Black Glasses", "ability": "Aftermath", "evs": {"atk": 252, "spd": 104, "spe": 152}, "nature": "Adamant", "moves": ["Crunch", "Pursuit", "Sucker Punch", "Taunt"]}
-    ]
-  },
-  {
-    "name": "Zard Offense",
-    "author": "CB Aaron Judge",
-    "data": [
-      {"species": "Alomomola", "gender": "F", "item": "Leftovers", "ability": "Regenerator", "evs": {"hp": 228, "def": 28, "spd": 252}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Mirror Coat", "Protect", "Scald", "Wish"]},
-      {"species": "Charizard", "gender": "M", "item": "Choice Specs", "ability": "Blaze", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "moves": ["Air Slash", "Fire Blast", "Flamethrower", "Hidden Power Grass"], "ivs": {"atk": 30, "spa": 30}},
-      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 224, "def": 160, "spe": 124}, "nature": "Impish", "moves": ["Gunk Shot", "Pain Split", "Spikes", "Toxic Spikes"]},
-      {"species": "Golurk", "item": "Yache Berry", "ability": "No Guard", "evs": {"hp": 248, "atk": 104, "def": 88, "spd": 52, "spe": 16}, "nature": "Adamant", "moves": ["Dynamic Punch", "Earthquake", "Stealth Rock", "Stone Edge"]},
-      {"species": "Skuntank", "gender": "M", "item": "Dread Plate", "ability": "Aftermath", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Crunch", "Pursuit", "Sucker Punch", "Taunt"]},
-      {"species": "Vileplume", "gender": "F", "item": "Life Orb", "ability": "Effect Spore", "evs": {"hp": 172, "spa": 252, "spe": 84}, "nature": "Modest", "moves": ["Giga Drain", "Moonlight", "Sleep Powder", "Sludge Bomb"]}
+      {"species": "Mandibuzz", "item": "Leftovers", "ability": "Big Pecks", "evs": {"hp": 248, "spd": 148, "spe": 112}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Foul Play", "Roost", "Taunt", "Toxic"]}
     ]
   },
   {
@@ -72,27 +48,39 @@
     ]
   },
   {
-    "name": "Camel Spikes",
-    "author": "Togkey",
+    "name": "SD Buck Spikes",
+    "author": "Links, Expulso",
     "data": [
-      {"species": "Alomomola", "gender": "M", "item": "Rocky Helmet", "ability": "Regenerator", "evs": {"hp": 104, "def": 252, "spd": 152}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Healing Wish", "Protect", "Scald", "Wish"]},
-      {"species": "Camerupt", "gender": "M", "item": "Leftovers", "ability": "Solid Rock", "evs": {"hp": 252, "spa": 4, "spd": 252}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Earth Power", "Lava Plume", "Roar", "Stealth Rock"]},
-      {"species": "Garbodor", "gender": "M", "item": "Choice Scarf", "ability": "Aftermath", "shiny": true, "evs": {"hp": 48, "atk": 252, "spe": 208}, "nature": "Adamant", "moves": ["Gunk Shot", "Rock Blast", "Seed Bomb", "Spikes"]},
-      {"species": "Rotom-Fan", "item": "Expert Belt", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 2, "spa": 30}, "moves": ["Air Slash", "Hidden Power Grass", "Thunderbolt", "Volt Switch"]},
-      {"species": "Serperior", "gender": "F", "item": "Life Orb", "ability": "Overgrow", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 3, "def": 30, "spd": 30, "spe": 30}, "moves": ["Calm Mind", "Giga Drain", "Hidden Power Rock", "Substitute"]},
-      {"species": "Skuntank", "gender": "M", "item": "Lum Berry", "ability": "Aftermath", "evs": {"atk": 252, "spd": 72, "spe": 184}, "nature": "Adamant", "moves": ["Crunch", "Pursuit", "Sucker Punch", "Taunt"]}
+      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 252, "def": 240, "spe": 16}, "nature": "Impish", "moves": ["Explosion", "Gunk Shot", "Seed Bomb", "Spikes"]},
+      {"species": "Regirock", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 252, "def": 56, "spd": 200}, "nature": "Impish", "moves": ["Drain Punch", "Rock Slide", "Stealth Rock", "Thunder Wave"]},
+      {"species": "Rotom-Fan", "item": "Choice Scarf", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 2, "spa": 30}, "moves": ["Air Slash", "Hidden Power Grass", "Trick", "Volt Switch"]},
+      {"species": "Sawsbuck", "gender": "M", "item": "Normal Gem", "ability": "Sap Sipper", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Hasty", "moves": ["Double-Edge", "Horn Leech", "Nature Power", "Swords Dance"]},
+      {"species": "Seismitoad", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 212, "def": 104, "spe": 192}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Hydro Pump", "Substitute", "Toxic"]},
+      {"species": "Skuntank", "gender": "M", "item": "Lum Berry", "ability": "Aftermath", "evs": {"hp": 72, "atk": 208, "spe": 228}, "nature": "Jolly", "moves": ["Crunch", "Explosion", "Pursuit", "Sucker Punch"]}
     ]
   },
   {
-    "name": "Eel KangaSpikes",
-    "author": "SBPC",
+    "name": "Samurott Offense",
+    "author": "Bughouse",
     "data": [
-      {"species": "Alomomola", "gender": "M", "item": "Leftovers", "ability": "Regenerator", "evs": {"hp": 104, "def": 252, "spd": 152}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Protect", "Scald", "Toxic", "Wish"]},
-      {"species": "Eelektross", "gender": "M", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 172, "spa": 252, "spe": 84}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Giga Drain", "Thunderbolt", "Volt Switch"]},
-      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 252, "def": 240, "spe": 16}, "nature": "Impish", "moves": ["Gunk Shot", "Pain Split", "Spikes", "Toxic"]},
-      {"species": "Golurk", "item": "Colbur Berry", "ability": "No Guard", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Dynamic Punch", "Earthquake", "Stealth Rock", "Stone Edge"]},
+      {"species": "Eelektross", "gender": "M", "item": "Choice Specs", "ability": "Levitate", "evs": {"hp": 168, "spa": 252, "spe": 88}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Giga Drain", "Thunderbolt", "Volt Switch"]},
+      {"species": "Golurk", "item": "Yache Berry", "ability": "No Guard", "evs": {"hp": 184, "atk": 96, "def": 16, "spd": 140, "spe": 72}, "nature": "Adamant", "moves": ["Dynamic Punch", "Earthquake", "Stealth Rock", "Stone Edge"]},
       {"species": "Kangaskhan", "item": "Silk Scarf", "ability": "Scrappy", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Double-Edge", "Earthquake", "Fake Out", "Sucker Punch"]},
-      {"species": "Mandibuzz", "item": "Leftovers", "ability": "Big Pecks", "evs": {"hp": 248, "spd": 148, "spe": 112}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Foul Play", "Roost", "Taunt", "Toxic"]}
+      {"species": "Primeape", "gender": "M", "item": "Choice Band", "ability": "Vital Spirit", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Ice Punch", "Stone Edge", "U-turn"]},
+      {"species": "Samurott", "gender": "M", "item": "Rindo Berry", "ability": "Torrent", "evs": {"hp": 168, "atk": 252, "spe": 88}, "nature": "Adamant", "moves": ["Aqua Jet", "Megahorn", "Swords Dance", "Waterfall"]},
+      {"species": "Skuntank", "gender": "M", "item": "Black Glasses", "ability": "Aftermath", "evs": {"atk": 252, "spd": 104, "spe": 152}, "nature": "Adamant", "moves": ["Crunch", "Pursuit", "Sucker Punch", "Taunt"]}
+    ]
+  },
+  {
+    "name": "Sawk NormalSpam",
+    "author": "5Dots",
+    "data": [
+      {"species": "Golem", "gender": "M", "item": "Custap Berry", "ability": "Sturdy", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Earthquake", "Explosion", "Stealth Rock", "Stone Edge"]},
+      {"species": "Musharna", "gender": "M", "item": "Leftovers", "ability": "Synchronize", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Barrier", "Calm Mind", "Moonlight", "Stored Power"]},
+      {"species": "Rotom-Frost", "item": "Choice Specs", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Blizzard", "Thunderbolt", "Trick", "Volt Switch"]},
+      {"species": "Sawk", "item": "Choice Band", "ability": "Mold Breaker", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Earthquake", "Ice Punch", "Stone Edge"]},
+      {"species": "Swellow", "gender": "M", "item": "Toxic Orb", "ability": "Guts", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Brave Bird", "Facade", "Quick Attack", "U-turn"]},
+      {"species": "Zangoose", "gender": "M", "item": "Toxic Orb", "ability": "Toxic Boost", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Facade", "Night Slash", "Quick Attack"]}
     ]
   },
   {
@@ -105,6 +93,18 @@
       {"species": "Regirock", "item": "Leftovers", "ability": "Clear Body", "evs": {"hp": 252, "atk": 240, "def": 16}, "nature": "Impish", "moves": ["Earthquake", "Stealth Rock", "Stone Edge", "Thunder Wave"]},
       {"species": "Seismitoad", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Grass Knot", "Hydro Pump", "Sludge Wave"]},
       {"species": "Skuntank", "gender": "M", "item": "Black Glasses", "ability": "Aftermath", "evs": {"atk": 252, "spd": 112, "spe": 144}, "nature": "Adamant", "moves": ["Crunch", "Pursuit", "Sucker Punch", "Taunt"]}
+    ]
+  },
+  {
+    "name": "Zard Offense",
+    "author": "cb aaron judge",
+    "data": [
+      {"species": "Alomomola", "gender": "F", "item": "Leftovers", "ability": "Regenerator", "evs": {"hp": 228, "def": 28, "spd": 252}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Mirror Coat", "Protect", "Scald", "Wish"]},
+      {"species": "Charizard", "gender": "M", "item": "Choice Specs", "ability": "Blaze", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "moves": ["Air Slash", "Fire Blast", "Flamethrower", "Hidden Power Grass"], "ivs": {"atk": 30, "spa": 30}},
+      {"species": "Garbodor", "gender": "M", "item": "Rocky Helmet", "ability": "Aftermath", "evs": {"hp": 224, "def": 160, "spe": 124}, "nature": "Impish", "moves": ["Gunk Shot", "Pain Split", "Spikes", "Toxic Spikes"]},
+      {"species": "Golurk", "item": "Yache Berry", "ability": "No Guard", "evs": {"hp": 248, "atk": 104, "def": 88, "spd": 52, "spe": 16}, "nature": "Adamant", "moves": ["Dynamic Punch", "Earthquake", "Stealth Rock", "Stone Edge"]},
+      {"species": "Skuntank", "gender": "M", "item": "Dread Plate", "ability": "Aftermath", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Crunch", "Pursuit", "Sucker Punch", "Taunt"]},
+      {"species": "Vileplume", "gender": "F", "item": "Life Orb", "ability": "Effect Spore", "evs": {"hp": 172, "spa": 252, "spe": 84}, "nature": "Modest", "moves": ["Giga Drain", "Moonlight", "Sleep Powder", "Sludge Bomb"]}
     ]
   }
 ]

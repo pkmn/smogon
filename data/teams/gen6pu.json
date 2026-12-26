@@ -1,38 +1,14 @@
 [
   {
-    "name": "Muk+Trapper",
-    "author": "Anty",
-    "data": [
-      {"species": "Clefairy", "gender": "M", "item": "Eviolite", "ability": "Magic Guard", "evs": {"hp": 252, "spa": 4, "spd": 252}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Moonblast", "Soft-Boiled", "Stealth Rock", "Thunder Wave"]},
-      {"species": "Leafeon", "gender": "M", "item": "Yache Berry", "ability": "Chlorophyll", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Knock Off", "Leaf Blade", "Swords Dance", "Synthesis"]},
-      {"species": "Mr. Mime", "gender": "M", "item": "Choice Scarf", "ability": "Soundproof", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dazzling Gleam", "Focus Blast", "Healing Wish", "Psychic"]},
-      {"species": "Muk", "gender": "M", "item": "Black Sludge", "ability": "Sticky Hold", "evs": {"hp": 252, "def": 12, "spd": 244}, "nature": "Careful", "moves": ["Curse", "Poison Jab", "Rest", "Sleep Talk"]},
-      {"species": "Probopass", "gender": "M", "item": "Air Balloon", "ability": "Magnet Pull", "evs": {"hp": 172, "spa": 252, "spe": 84}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Earth Power", "Flash Cannon", "Taunt", "Volt Switch"]},
-      {"species": "Vullaby", "item": "Eviolite", "ability": "Overcoat", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Impish", "moves": ["Defog", "Foul Play", "Roost", "U-turn"]}
-    ]
-  },
-  {
-    "name": "Muk+Articuno",
-    "author": "False.",
-    "data": [
-      {"species": "Articuno", "item": "Leftovers", "ability": "Pressure", "shiny": true, "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Hurricane", "Ice Beam", "Roost", "Substitute"]},
-      {"species": "Grumpig", "gender": "M", "item": "Choice Scarf", "ability": "Thick Fat", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Psychic", "Shadow Ball", "Trick"]},
-      {"species": "Leafeon", "gender": "M", "item": "Yache Berry", "ability": "Leaf Guard", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Knock Off", "Leaf Blade", "Swords Dance", "Synthesis"]},
-      {"species": "Lumineon", "gender": "M", "item": "Leftovers", "ability": "Storm Drain", "evs": {"hp": 244, "def": 188, "spe": 76}, "nature": "Bold", "moves": ["Defog", "Scald", "Toxic", "U-turn"]},
-      {"species": "Muk", "gender": "M", "item": "Black Sludge", "ability": "Sticky Hold", "evs": {"hp": 252, "def": 8, "spd": 236, "spe": 12}, "nature": "Careful", "moves": ["Curse", "Poison Jab", "Rest", "Sleep Talk"]},
-      {"species": "Probopass", "gender": "M", "item": "Air Balloon", "ability": "Magnet Pull", "evs": {"hp": 80, "spa": 252, "spe": 176}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Earth Power", "Flash Cannon", "Stealth Rock", "Volt Switch"]}
-    ]
-  },
-  {
-    "name": "Rotom-S Bulky Offense",
+    "name": "Crutch",
     "author": "RawMelon",
     "data": [
-      {"species": "Bouffalant", "gender": "M", "item": "Leftovers", "ability": "Sap Sipper", "happiness": 0, "evs": {"hp": 120, "atk": 252, "spe": 136}, "nature": "Adamant", "moves": ["Earthquake", "Frustration", "Substitute", "Swords Dance"]},
-      {"species": "Golem", "gender": "M", "item": "Choice Band", "ability": "Sturdy", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Earthquake", "Explosion", "Stone Edge", "Sucker Punch"]},
-      {"species": "Mr. Mime", "gender": "M", "item": "Choice Scarf", "ability": "Soundproof", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dazzling Gleam", "Healing Wish", "Psychic", "Trick"]},
-      {"species": "Prinplup", "gender": "M", "item": "Eviolite", "ability": "Torrent", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Scald", "Signal Beam", "Stealth Rock"]},
-      {"species": "Rapidash", "gender": "M", "item": "Leftovers", "ability": "Flash Fire", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Drill Run", "Flare Blitz", "Morning Sun", "Will-O-Wisp"]},
-      {"species": "Rotom-Fan", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 248, "def": 208, "spe": 52}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Air Slash", "Pain Split", "Volt Switch", "Will-O-Wisp"]}
+      {"species": "Bouffalant", "gender": "M", "item": "Assault Vest", "ability": "Sap Sipper", "happiness": 0, "evs": {"hp": 248, "atk": 252, "spd": 8}, "nature": "Adamant", "moves": ["Earthquake", "Facade", "Frustration", "Pursuit"]},
+      {"species": "Floatzel", "gender": "M", "item": "Choice Scarf", "ability": "Water Veil", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Modest", "moves": ["Hidden Power Grass", "Hydro Pump", "Ice Beam", "Switcheroo"], "ivs": {"atk": 30, "spa": 30}},
+      {"species": "Golem", "gender": "M", "item": "Weakness Policy", "ability": "Sturdy", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Earthquake", "Rock Blast", "Stealth Rock", "Sucker Punch"]},
+      {"species": "Grumpig", "gender": "M", "item": "Colbur Berry", "ability": "Thick Fat", "evs": {"hp": 80, "spa": 252, "spe": 176}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Psychic", "Taunt", "Thunder Wave"]},
+      {"species": "Monferno", "gender": "M", "item": "Eviolite", "ability": "Iron Fist", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Close Combat", "Fire Punch", "Mach Punch", "Swords Dance"]},
+      {"species": "Rotom-Frost", "item": "Leftovers", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Blizzard", "Substitute", "Thunderbolt", "Will-O-Wisp"]}
     ]
   },
   {
@@ -48,18 +24,6 @@
     ]
   },
   {
-    "name": "Stout-Muk Balance",
-    "author": "Megazard",
-    "data": [
-      {"species": "Mr. Mime", "gender": "M", "item": "Twisted Spoon", "ability": "Soundproof", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dazzling Gleam", "Focus Blast", "Nasty Plot", "Psyshock"]},
-      {"species": "Muk", "gender": "M", "item": "Black Sludge", "ability": "Sticky Hold", "evs": {"hp": 252, "spd": 252, "spe": 4}, "nature": "Careful", "moves": ["Curse", "Poison Jab", "Rest", "Sleep Talk"]},
-      {"species": "Prinplup", "gender": "M", "item": "Eviolite", "ability": "Torrent", "evs": {"hp": 248, "def": 252, "spe": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Scald", "Signal Beam", "Yawn"]},
-      {"species": "Probopass", "gender": "M", "item": "Air Balloon", "ability": "Magnet Pull", "evs": {"hp": 168, "spa": 252, "spe": 88}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Earth Power", "Flash Cannon", "Stealth Rock", "Volt Switch"]},
-      {"species": "Stoutland", "gender": "M", "item": "Choice Band", "ability": "Scrappy", "happiness": 0, "evs": {"hp": 4, "atk": 252, "spe": 252}, "nature": "Jolly", "moves": ["Facade", "Frustration", "Pursuit", "Superpower"]},
-      {"species": "Zebstrika", "gender": "M", "item": "Life Orb", "ability": "Lightning Rod", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30}, "moves": ["Hidden Power Grass", "Overheat", "Thunderbolt", "Volt Switch"]}
-    ]
-  },
-  {
     "name": "Monferno Offense",
     "author": "2xTheTap",
     "data": [
@@ -72,15 +36,75 @@
     ]
   },
   {
-    "name": "Crutch",
+    "name": "Muk+Articuno",
+    "author": "false",
+    "data": [
+      {"species": "Articuno", "item": "Leftovers", "ability": "Pressure", "shiny": true, "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Hurricane", "Ice Beam", "Roost", "Substitute"]},
+      {"species": "Grumpig", "gender": "M", "item": "Choice Scarf", "ability": "Thick Fat", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Psychic", "Shadow Ball", "Trick"]},
+      {"species": "Leafeon", "gender": "M", "item": "Yache Berry", "ability": "Leaf Guard", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Jolly", "moves": ["Knock Off", "Leaf Blade", "Swords Dance", "Synthesis"]},
+      {"species": "Lumineon", "gender": "M", "item": "Leftovers", "ability": "Storm Drain", "evs": {"hp": 244, "def": 188, "spe": 76}, "nature": "Bold", "moves": ["Defog", "Scald", "Toxic", "U-turn"]},
+      {"species": "Muk", "gender": "M", "item": "Black Sludge", "ability": "Sticky Hold", "evs": {"hp": 252, "def": 8, "spd": 236, "spe": 12}, "nature": "Careful", "moves": ["Curse", "Poison Jab", "Rest", "Sleep Talk"]},
+      {"species": "Probopass", "gender": "M", "item": "Air Balloon", "ability": "Magnet Pull", "evs": {"hp": 80, "spa": 252, "spe": 176}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Earth Power", "Flash Cannon", "Stealth Rock", "Volt Switch"]}
+    ]
+  },
+  {
+    "name": "Muk+Trapper",
+    "author": "Anty",
+    "data": [
+      {"species": "Clefairy", "gender": "M", "item": "Eviolite", "ability": "Magic Guard", "evs": {"hp": 252, "spa": 4, "spd": 252}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Moonblast", "Soft-Boiled", "Stealth Rock", "Thunder Wave"]},
+      {"species": "Leafeon", "gender": "M", "item": "Yache Berry", "ability": "Chlorophyll", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Knock Off", "Leaf Blade", "Swords Dance", "Synthesis"]},
+      {"species": "Mr. Mime", "gender": "M", "item": "Choice Scarf", "ability": "Soundproof", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dazzling Gleam", "Focus Blast", "Healing Wish", "Psychic"]},
+      {"species": "Muk", "gender": "M", "item": "Black Sludge", "ability": "Sticky Hold", "evs": {"hp": 252, "def": 12, "spd": 244}, "nature": "Careful", "moves": ["Curse", "Poison Jab", "Rest", "Sleep Talk"]},
+      {"species": "Probopass", "gender": "M", "item": "Air Balloon", "ability": "Magnet Pull", "evs": {"hp": 172, "spa": 252, "spe": 84}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Earth Power", "Flash Cannon", "Taunt", "Volt Switch"]},
+      {"species": "Vullaby", "item": "Eviolite", "ability": "Overcoat", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Impish", "moves": ["Defog", "Foul Play", "Roost", "U-turn"]}
+    ]
+  },
+  {
+    "name": "Rotom-S Bulky Offense",
     "author": "RawMelon",
     "data": [
-      {"species": "Bouffalant", "gender": "M", "item": "Assault Vest", "ability": "Sap Sipper", "happiness": 0, "evs": {"hp": 248, "atk": 252, "spd": 8}, "nature": "Adamant", "moves": ["Earthquake", "Facade", "Frustration", "Pursuit"]},
-      {"species": "Floatzel", "gender": "M", "item": "Choice Scarf", "ability": "Water Veil", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Modest", "moves": ["Hidden Power Grass", "Hydro Pump", "Ice Beam", "Switcheroo"], "ivs": {"atk": 30, "spa": 30}},
-      {"species": "Golem", "gender": "M", "item": "Weakness Policy", "ability": "Sturdy", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Earthquake", "Rock Blast", "Stealth Rock", "Sucker Punch"]},
-      {"species": "Grumpig", "gender": "M", "item": "Colbur Berry", "ability": "Thick Fat", "evs": {"hp": 80, "spa": 252, "spe": 176}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Psychic", "Taunt", "Thunder Wave"]},
-      {"species": "Monferno", "gender": "M", "item": "Eviolite", "ability": "Iron Fist", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Close Combat", "Fire Punch", "Mach Punch", "Swords Dance"]},
-      {"species": "Rotom-Frost", "item": "Leftovers", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Blizzard", "Substitute", "Thunderbolt", "Will-O-Wisp"]}
+      {"species": "Bouffalant", "gender": "M", "item": "Leftovers", "ability": "Sap Sipper", "happiness": 0, "evs": {"hp": 120, "atk": 252, "spe": 136}, "nature": "Adamant", "moves": ["Earthquake", "Frustration", "Substitute", "Swords Dance"]},
+      {"species": "Golem", "gender": "M", "item": "Choice Band", "ability": "Sturdy", "evs": {"atk": 252, "def": 4, "spe": 252}, "nature": "Adamant", "moves": ["Earthquake", "Explosion", "Stone Edge", "Sucker Punch"]},
+      {"species": "Mr. Mime", "gender": "M", "item": "Choice Scarf", "ability": "Soundproof", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dazzling Gleam", "Healing Wish", "Psychic", "Trick"]},
+      {"species": "Prinplup", "gender": "M", "item": "Eviolite", "ability": "Torrent", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Scald", "Signal Beam", "Stealth Rock"]},
+      {"species": "Rapidash", "gender": "M", "item": "Leftovers", "ability": "Flash Fire", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Drill Run", "Flare Blitz", "Morning Sun", "Will-O-Wisp"]},
+      {"species": "Rotom-Fan", "item": "Leftovers", "ability": "Levitate", "evs": {"hp": 248, "def": 208, "spe": 52}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Air Slash", "Pain Split", "Volt Switch", "Will-O-Wisp"]}
+    ]
+  },
+  {
+    "name": "STANDARD BORING OL' CRUSTLE SPIKES HO",
+    "author": "galbia",
+    "data": [
+      {"species": "Crustle", "gender": "M", "item": "Custap Berry", "ability": "Sturdy", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Knock Off", "Spikes", "Stealth Rock", "X-Scissor"]},
+      {"species": "Electrode", "item": "Life Orb", "ability": "Soundproof", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Hidden Power Ice", "Signal Beam", "Thunderbolt", "Volt Switch"], "ivs": {"atk": 30, "def": 30}},
+      {"species": "Floatzel", "gender": "M", "item": "Life Orb", "ability": "Water Veil", "evs": {"atk": 252, "spa": 4, "spe": 252}, "nature": "Naive", "moves": ["Aqua Jet", "Ice Beam", "Ice Punch", "Waterfall"]},
+      {"species": "Misdreavus", "gender": "M", "item": "Eviolite", "ability": "Levitate", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "moves": ["Dazzling Gleam", "Nasty Plot", "Shadow Ball", "Taunt"]},
+      {"species": "Monferno", "gender": "M", "item": "Life Orb", "ability": "Iron Fist", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Adamant", "moves": ["Close Combat", "Fire Punch", "Mach Punch", "U-turn"]},
+      {"species": "Stoutland", "gender": "M", "item": "Choice Band", "ability": "Scrappy", "happiness": 0, "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Crunch", "Facade", "Frustration", "Superpower"]}
+    ]
+  },
+  {
+    "name": "Scarf Dodrio Balance",
+    "author": "2xTheTap",
+    "data": [
+      {"species": "Dodrio", "gender": "M", "item": "Choice Scarf", "ability": "Early Bird", "happiness": 0, "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Brave Bird", "Frustration", "Knock Off", "Pursuit"]},
+      {"species": "Golem", "gender": "M", "item": "Leftovers", "ability": "Sturdy", "evs": {"hp": 248, "atk": 32, "def": 16, "spd": 208, "spe": 4}, "nature": "Impish", "moves": ["Earthquake", "Stealth Rock", "Stone Edge", "Toxic"]},
+      {"species": "Grumpig", "gender": "M", "item": "Colbur Berry", "ability": "Thick Fat", "evs": {"hp": 80, "spa": 252, "spe": 176}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Psychic", "Shadow Ball", "Thunder Wave"]},
+      {"species": "Leafeon", "gender": "M", "item": "Life Orb", "ability": "Chlorophyll", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "ivs": {"hp": 29}, "moves": ["Aerial Ace", "Knock Off", "Leaf Blade", "Swords Dance"]},
+      {"species": "Lumineon", "gender": "M", "item": "Leftovers", "ability": "Storm Drain", "evs": {"hp": 248, "def": 248, "spe": 12}, "nature": "Bold", "moves": ["Defog", "Protect", "Scald", "U-turn"]},
+      {"species": "Zebstrika", "gender": "M", "item": "Life Orb", "ability": "Sap Sipper", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"hp": 29, "atk": 0, "def": 30}, "moves": ["Hidden Power Ice", "Overheat", "Thunderbolt", "Volt Switch"]}
+    ]
+  },
+  {
+    "name": "Stout-Muk Balance",
+    "author": "MZ",
+    "data": [
+      {"species": "Mr. Mime", "gender": "M", "item": "Twisted Spoon", "ability": "Soundproof", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dazzling Gleam", "Focus Blast", "Nasty Plot", "Psyshock"]},
+      {"species": "Muk", "gender": "M", "item": "Black Sludge", "ability": "Sticky Hold", "evs": {"hp": 252, "spd": 252, "spe": 4}, "nature": "Careful", "moves": ["Curse", "Poison Jab", "Rest", "Sleep Talk"]},
+      {"species": "Prinplup", "gender": "M", "item": "Eviolite", "ability": "Torrent", "evs": {"hp": 248, "def": 252, "spe": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Defog", "Scald", "Signal Beam", "Yawn"]},
+      {"species": "Probopass", "gender": "M", "item": "Air Balloon", "ability": "Magnet Pull", "evs": {"hp": 168, "spa": 252, "spe": 88}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Earth Power", "Flash Cannon", "Stealth Rock", "Volt Switch"]},
+      {"species": "Stoutland", "gender": "M", "item": "Choice Band", "ability": "Scrappy", "happiness": 0, "evs": {"hp": 4, "atk": 252, "spe": 252}, "nature": "Jolly", "moves": ["Facade", "Frustration", "Pursuit", "Superpower"]},
+      {"species": "Zebstrika", "gender": "M", "item": "Life Orb", "ability": "Lightning Rod", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0, "spa": 30}, "moves": ["Hidden Power Grass", "Overheat", "Thunderbolt", "Volt Switch"]}
     ]
   }
 ]

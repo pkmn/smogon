@@ -11,6 +11,28 @@
     ]
   },
   {
+    "name": "Choice Specs Sigilyph + Calm Mind Comfey",
+    "data": [
+      {"species": "Comfey", "gender": "M", "item": "Life Orb", "ability": "Triage", "evs": {"hp": 144, "spa": 252, "spe": 112}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Draining Kiss", "Giga Drain", "Hidden Power Ground"], "hpType": "Ground"},
+      {"species": "Dhelmise", "item": "Steelium Z", "ability": "Steelworker", "evs": {"hp": 52, "atk": 252, "spe": 204}, "nature": "Adamant", "moves": ["Anchor Shot", "Power Whip", "Rapid Spin", "Synthesis"]},
+      {"species": "Incineroar", "gender": "M", "item": "Figy Berry", "ability": "Intimidate", "evs": {"hp": 244, "def": 100, "spd": 164}, "nature": "Impish", "moves": ["Flare Blitz", "Knock Off", "Toxic", "U-turn"]},
+      {"species": "Seismitoad", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 252, "def": 112, "spe": 144}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Refresh", "Scald", "Stealth Rock"]},
+      {"species": "Sigilyph", "gender": "M", "item": "Choice Specs", "ability": "Tinted Lens", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Air Slash", "Energy Ball", "Heat Wave", "Psyshock"]},
+      {"species": "Togedemaru", "gender": "M", "item": "Choice Scarf", "ability": "Lightning Rod", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Iron Head", "Nuzzle", "U-turn", "Zing Zap"]}
+    ]
+  },
+  {
+    "name": "Dragon Dance Scrafty",
+    "data": [
+      {"species": "Aerodactyl", "gender": "M", "item": "Choice Band", "ability": "Unnerve", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Aerial Ace", "Earthquake", "Pursuit", "Stone Edge"]},
+      {"species": "Dhelmise", "item": "Steelium Z", "ability": "Steelworker", "evs": {"hp": 40, "atk": 252, "spe": 216}, "nature": "Adamant", "moves": ["Anchor Shot", "Power Whip", "Rapid Spin", "Synthesis"]},
+      {"species": "Scrafty", "gender": "M", "item": "Chople Berry", "ability": "Shed Skin", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Dragon Dance", "Drain Punch", "High Jump Kick", "Knock Off"]},
+      {"species": "Seismitoad", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 252, "def": 112, "spe": 144}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Refresh", "Scald", "Stealth Rock"]},
+      {"species": "Togedemaru", "gender": "M", "item": "Choice Scarf", "ability": "Lightning Rod", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Iron Head", "Nuzzle", "U-turn", "Zing Zap"]},
+      {"species": "Weezing", "gender": "M", "item": "Rocky Helmet", "ability": "Levitate", "evs": {"hp": 252, "def": 152, "spd": 88, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Pain Split", "Sludge Bomb", "Toxic Spikes"]}
+    ]
+  },
+  {
     "name": "Flyinium Z Braviary + Calm Mind Comfey",
     "data": [
       {"species": "Braviary", "item": "Flyinium Z", "ability": "Defiant", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Brave Bird", "Bulk Up", "Roost", "Superpower"]},
@@ -33,17 +55,6 @@
     ]
   },
   {
-    "name": "Choice Specs Sigilyph + Calm Mind Comfey",
-    "data": [
-      {"species": "Comfey", "gender": "M", "item": "Life Orb", "ability": "Triage", "evs": {"hp": 144, "spa": 252, "spe": 112}, "nature": "Modest", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Draining Kiss", "Giga Drain", "Hidden Power Ground"], "hpType": "Ground"},
-      {"species": "Dhelmise", "item": "Steelium Z", "ability": "Steelworker", "evs": {"hp": 52, "atk": 252, "spe": 204}, "nature": "Adamant", "moves": ["Anchor Shot", "Power Whip", "Rapid Spin", "Synthesis"]},
-      {"species": "Incineroar", "gender": "M", "item": "Figy Berry", "ability": "Intimidate", "evs": {"hp": 244, "def": 100, "spd": 164}, "nature": "Impish", "moves": ["Flare Blitz", "Knock Off", "Toxic", "U-turn"]},
-      {"species": "Seismitoad", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 252, "def": 112, "spe": 144}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Refresh", "Scald", "Stealth Rock"]},
-      {"species": "Sigilyph", "gender": "M", "item": "Choice Specs", "ability": "Tinted Lens", "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Air Slash", "Energy Ball", "Heat Wave", "Psyshock"]},
-      {"species": "Togedemaru", "gender": "M", "item": "Choice Scarf", "ability": "Lightning Rod", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Iron Head", "Nuzzle", "U-turn", "Zing Zap"]}
-    ]
-  },
-  {
     "name": "VapoVally Balance",
     "data": [
       {"species": "Incineroar", "gender": "M", "item": "Incinium Z", "ability": "Intimidate", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Darkest Lariat", "Earthquake", "Flare Blitz", "Swords Dance"]},
@@ -63,17 +74,6 @@
       {"species": "Passimian", "gender": "M", "item": "Choice Scarf", "ability": "Defiant", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Close Combat", "Earthquake", "Knock Off", "U-turn"]},
       {"species": "Rotom", "item": "Colbur Berry", "ability": "Levitate", "evs": {"hp": 248, "spa": 8, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Defog", "Hex", "Volt Switch", "Will-O-Wisp"]},
       {"species": "Steelix", "gender": "M", "item": "Figy Berry", "ability": "Sturdy", "evs": {"hp": 252, "atk": 108, "spd": 148}, "nature": "Brave", "ivs": {"spe": 0}, "moves": ["Curse", "Earthquake", "Gyro Ball", "Stealth Rock"]}
-    ]
-  },
-  {
-    "name": "Dragon Dance Scrafty",
-    "data": [
-      {"species": "Aerodactyl", "gender": "M", "item": "Choice Band", "ability": "Unnerve", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Aerial Ace", "Earthquake", "Pursuit", "Stone Edge"]},
-      {"species": "Dhelmise", "item": "Steelium Z", "ability": "Steelworker", "evs": {"hp": 40, "atk": 252, "spe": 216}, "nature": "Adamant", "moves": ["Anchor Shot", "Power Whip", "Rapid Spin", "Synthesis"]},
-      {"species": "Scrafty", "gender": "M", "item": "Chople Berry", "ability": "Shed Skin", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Dragon Dance", "Drain Punch", "High Jump Kick", "Knock Off"]},
-      {"species": "Seismitoad", "gender": "M", "item": "Leftovers", "ability": "Water Absorb", "evs": {"hp": 252, "def": 112, "spe": 144}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Refresh", "Scald", "Stealth Rock"]},
-      {"species": "Togedemaru", "gender": "M", "item": "Choice Scarf", "ability": "Lightning Rod", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Iron Head", "Nuzzle", "U-turn", "Zing Zap"]},
-      {"species": "Weezing", "gender": "M", "item": "Rocky Helmet", "ability": "Levitate", "evs": {"hp": 252, "def": 152, "spd": 88, "spe": 16}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Flamethrower", "Pain Split", "Sludge Bomb", "Toxic Spikes"]}
     ]
   }
 ]

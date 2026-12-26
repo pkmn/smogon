@@ -294,5 +294,39 @@
       {"species": "Tapu Koko", "item": "Choice Specs", "ability": "Electric Surge", "shiny": true, "evs": {"spa": 252, "spd": 4, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Dazzling Gleam", "Grass Knot", "Thunderbolt", "Volt Switch"]},
       {"species": "Urshifu-Rapid-Strike", "gender": "M", "item": "Choice Band", "ability": "Unseen Fist", "evs": {"atk": 252, "spd": 4, "spe": 252}, "nature": "Jolly", "moves": ["Aqua Jet", "Close Combat", "Surging Strikes", "U-turn"]}
     ]
+  },
+  {
+    "name": "AV dtail King + LS Pex (Gastro can be leftovers)",
+    "data": [
+      {"species": "Clefable", "gender": "M", "item": "Leftovers", "ability": "Unaware", "evs": {"hp": 252, "def": 252, "spe": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Aromatherapy", "Calm Mind", "Moonblast", "Soft-Boiled"]},
+      {"species": "Corviknight", "gender": "M", "item": "Shed Shell", "ability": "Pressure", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Body Press", "Defog", "Iron Defense", "Roost"]},
+      {"species": "Dragonite", "gender": "M", "item": "Heavy-Duty Boots", "ability": "Multiscale", "evs": {"hp": 248, "def": 116, "spe": 144}, "nature": "Jolly", "moves": ["Defog", "Flamethrower", "Roost", "Superpower"]},
+      {"species": "Gastrodon", "gender": "M", "item": "Heavy-Duty Boots", "ability": "Storm Drain", "evs": {"hp": 252, "def": 4, "spd": 252}, "nature": "Sassy", "moves": ["Earthquake", "Recover", "Scald", "Toxic"]},
+      {"species": "Slowking", "gender": "M", "item": "Assault Vest", "ability": "Regenerator", "evs": {"hp": 252, "spa": 156, "spd": 100}, "nature": "Quiet", "moves": ["Dragon Tail", "Future Sight", "Scald", "Zap Cannon"]},
+      {"species": "Toxapex", "gender": "M", "item": "Black Sludge", "ability": "Regenerator", "evs": {"hp": 248, "def": 20, "spd": 240}, "nature": "Sassy", "moves": ["Baneful Bunker", "Knock Off", "Light Screen", "Recover"]}
+    ]
+  },
+  {
+    "name": "Nature Power Heatran",
+    "data": [
+      {"species": "Clefable", "gender": "M", "item": "Rocky Helmet", "ability": "Magic Guard", "evs": {"hp": 252, "def": 200, "spd": 56}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Aromatherapy", "Moonblast", "Soft-Boiled", "Stealth Rock"]},
+      {"species": "Gastrodon", "gender": "M", "item": "Leftovers", "ability": "Storm Drain", "evs": {"hp": 252, "def": 64, "spd": 192}, "nature": "Calm", "ivs": {"atk": 0}, "moves": ["Earth Power", "Recover", "Scald", "Toxic"]},
+      {"species": "Heatran", "gender": "M", "item": "Leftovers", "ability": "Flash Fire", "evs": {"def": 4, "spa": 252, "spe": 252}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Earth Power", "Magma Storm", "Nature Power", "Taunt"]},
+      {"species": "Melmetal", "item": "Leftovers", "ability": "Iron Fist", "evs": {"atk": 252, "spd": 204, "spe": 52}, "nature": "Adamant", "moves": ["Double Iron Bash", "Protect", "Superpower", "Thunder Punch"]},
+      {"species": "Rillaboom", "gender": "M", "item": "Leftovers", "ability": "Grassy Surge", "evs": {"hp": 248, "atk": 252, "spd": 8}, "nature": "Adamant", "moves": ["Grassy Glide", "Knock Off", "Superpower", "Swords Dance"]},
+      {"species": "Tornadus-Therian", "item": "Heavy-Duty Boots", "ability": "Regenerator", "evs": {"hp": 248, "def": 92, "spe": 168}, "nature": "Timid", "moves": ["Defog", "Hurricane", "Knock Off", "U-turn"]}
+    ]
+  },
+  {
+    "name": "Torn-T Doomstack",
+    "author": "Modern Gastro",
+    "data": [
+      {"species": "Blissey", "item": "Heavy-Duty Boots", "ability": "Natural Cure", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Heal Bell", "Seismic Toss", "Soft-Boiled", "Stealth Rock"]},
+      {"species": "Clefable", "gender": "M", "item": "Leftovers", "ability": "Unaware", "evs": {"hp": 252, "def": 196, "spd": 56, "spe": 4}, "nature": "Bold", "ivs": {"atk": 0}, "moves": ["Calm Mind", "Flamethrower", "Moonblast", "Soft-Boiled"]},
+      {"species": "Corviknight", "gender": "M", "item": "Shed Shell", "ability": "Pressure", "evs": {"hp": 252, "def": 252, "spd": 4}, "nature": "Relaxed", "ivs": {"atk": 0, "spe": 30}, "moves": ["Body Press", "Defog", "Iron Defense", "Roost"]},
+      {"species": "Gastrodon", "gender": "M", "item": "Heavy-Duty Boots", "ability": "Sticky Hold", "evs": {"hp": 252, "def": 76, "spd": 180}, "nature": "Sassy", "moves": ["Earthquake", "Recover", "Scald", "Toxic"]},
+      {"species": "Tornadus-Therian", "item": "Heavy-Duty Boots", "ability": "Regenerator", "evs": {"hp": 252, "spa": 88, "spe": 168}, "nature": "Timid", "ivs": {"atk": 0}, "moves": ["Focus Blast", "Hurricane", "Nasty Plot", "Taunt"]},
+      {"species": "Toxapex", "gender": "M", "item": "Shed Shell", "ability": "Regenerator", "evs": {"hp": 248, "def": 252, "spd": 8}, "nature": "Bold", "moves": ["Knock Off", "Light Screen", "Recover", "Toxic"]}
+    ]
   }
 ]
