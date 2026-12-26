@@ -2,7 +2,7 @@
 
 The teams API aggregates all of the sample teams scraped from threads linked in Pokémon Showdown's
 [`config/formats.ts`](https://github.com/smogon/pokemon-showdown/blob/master/config/formats.ts) and
-from [www.smogon.com/roa/](http://www.smogon.com/roa/) and exposes the valid teams for each format
+from [www.smogon.com/dex/](https://www.smogon.com/dex/) and exposes the valid teams for each format
 at `/teams/FORMAT.json` _e.g._, [`/teams/gen9ou.json`](https://data.pkmn.cc/teams/gen9ou.json).
 
 Teams optionally include `name` and `author` fields in addition to the required `data` which is

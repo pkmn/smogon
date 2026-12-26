@@ -5,7 +5,7 @@ import sourceMapSupport from 'source-map-support';
 sourceMapSupport.install();
 
 // This script scrapes sample team information from threads linked in Pokémon
-// Showdown's config/formats.ts and from https://www.smogon.com/roa/ and produces:
+// Showdown's config/formats.ts and from https://www.smogon.com/dex/ and produces:
 //
 //   - data/teams/*.json: teams for each supported format, optionally with names
 //     and author information.
@@ -19,10 +19,11 @@ import * as util from 'util';
 import * as zlib from 'zlib';
 const gzip = util.promisify(zlib.gzip);
 
-import {Team, Teams} from '@pkmn/sets';
+import {Team} from '@pkmn/sets';
 import {Dex, TeamValidator, toID} from '@pkmn/sim';
 import {JSDOM} from 'jsdom';
 import stringify from 'json-stringify-pretty-compact';
+import {Analyses} from 'smogon';
 import ts from 'typescript';
 import * as wrapr from 'wrapr';
 
@@ -45,6 +46,19 @@ const request = wrap(async url => {
   const text = await response.text();
   return JSON.parse(text.startsWith(']') ? text.slice(1) : text);
 });
+
+const rpc = wrapr.retrying(wrapr.throttling(async ({endpoint, body}) => {
+  const response = await fetch(`${Analyses.URL}_rpc/${endpoint}`, {
+    method: 'POST',
+    headers: {'content-type': 'application/json'},
+    body: JSON.stringify(body),
+  });
+  if (!response.ok) {
+    console.error(endpoint, body, response.status);
+    throw new Error(response.status);
+  }
+  return response.json();
+}, 20, 1000), 5, 2000);
 
 const forum = wrap(async url => {
   const clean = url.split('#')[0];
@@ -80,12 +94,26 @@ const POST = /(?:posts\/|#?post-)(\d+)\/?$/;
 const POKEPASTES = /^https?:\/\/pokepast\.es\/([0-9a-f]+)\/?$/;
 const PSIM = /^https?:\/\/psim\.us\/t\/([0-9]+)(?:-([0-9a-z]+))?\/?$/;
 const SAMPLE = /sample/i;
-const SCMS = /<script>window.scmsJSON = ({.*})<\/script>/;
 const BY = /(.*)(?: \(by (.*)\)| (?:submitted )?by (.*)| \[(.*)\]$|, (.*)$| - ([^-]*)$)/;
 const UNTITLED = /Untitled \d+/;
 const GUEST = /Guest \d+/;
 const ARCHIVE =
   /\b(?:archiv\w*|old|outdated|past|previous|changelog|compendium|example|history|viability|vr|speed)\b/i;
+
+const FORMATS = {
+  ag: 'anythinggoes',
+  bh: 'balancedhackmons',
+  doubles: 'doublesou',
+  dwou: 'dreamworldou',
+  inh: 'inheritance',
+  lgpeou: 'letsgoou',
+  nintendocup1997: 'nc1997',
+  nintendocup1998: 'nc1998',
+  nintendocup1999: 'nc1999',
+  pic: 'partnersincrime',
+  uber: 'ubers',
+  '2v2': '2v2doubles',
+};
 
 const FALLBACKS = {
   gen9championsou: 'https://www.smogon.com/forums/threads/champions-ou-sample-teams.3783102/',
@@ -139,7 +167,10 @@ const IGNORE = [
       }
     }
     thread ||= FALLBACKS[format.id];
-    if (!thread || thread.startsWith(SMOGON) || seen.has(thread)) continue;
+    if (!thread || thread.startsWith(SMOGON) || thread.startsWith(Analyses.URL) ||
+        seen.has(thread)) {
+      continue;
+    }
     if (IGNORE.includes(thread)) {
       ignored.add(thread);
       continue;
@@ -159,11 +190,28 @@ const IGNORE = [
     throw new Error(`Mismatched ignored URLs:\n\n${msg}`);
   }
 
-  const html = await (await fetch(SMOGON)).text();
-  const m = SCMS.exec(html);
-  for (const f of JSON.parse(m[1]).FORMATS) {
-    if (!f.startsWith('gen')) continue;
-    const dex = mods[f] ?? await getMod(f.slice(0, 4));
+  const dexTeams = {};
+  for (let i = 0; i <= 9; i++) {
+    const gen = Analyses.gen(i === 0 ? 'champions' : i);
+    const entries = await rpc({endpoint: 'dump-teams', body: {gen}});
+    const details = await Promise.all(entries.map(async entry => ({
+      short_id: entry.short_id,
+      gen,
+      detail: await rpc({endpoint: 'dump-team', body: {gen, short_id: entry.short_id}}),
+    })));
+    for (const item of details) {
+      const tier = toID(item.detail.format);
+      const id = FORMATS[tier] || tier;
+      const f = i === 0
+        ? (id.startsWith('champions') ? `gen9${id}` : `gen9champions${id}`)
+        : `gen${i}${id}`;
+      (dexTeams[f] ||= []).push(item);
+    }
+  }
+
+  for (const [f, items] of Object.entries(dexTeams)) {
+    const mod = f.startsWith('gen9champions') ? 'champions' : f.slice(0, 4);
+    const dex = mods[f] ?? await getMod(mod);
     if (!dex) continue;
     const format = dex.formats.get(f);
     if (!format.exists) {
@@ -173,12 +221,11 @@ const IGNORE = [
       format.mod = dex.currentMod;
     }
 
-    const url = `https://www.smogon.com/roa/sample-files/${format.id}.txt`;
     // Awkward because of concurrency, but we ultimately want to be able to dedupe the team info in
-    // case both the threads and the ROA archives have the same data (which honestly should be
+    // case both the threads and the Smogon dex have the same data (which honestly should be
     // common but realistically one or both are going to be out of date)
     const existing = await formats[format.id] ?? [];
-    const teams = await scrapeArchive(dex, format, url, existing);
+    const teams = scrapeDex(dex, format, items, existing);
     if (teams.length) {
       formats[format.id] = Promise.resolve([...existing, ...teams]);
     }
@@ -207,7 +254,7 @@ async function getMod(mod = 'gen9') {
   }
 }
 
-async function scrapeArchive(dex, format, url, existing) {
+function scrapeDex(dex, format, items, existing) {
   const teams = [];
 
   const validator = new TeamValidator(format, dex);
@@ -216,24 +263,31 @@ async function scrapeArchive(dex, format, url, existing) {
   const seen = new Map();
   for (const t of existing) seen.set(JSON.stringify(t.data), t);
 
-  const imports = Teams.importTeams(await (await fetch(url)).text());
-  for (let {team, name} of imports) {
-    team = team.filter(s => s.moves?.length);
+  for (const {gen, short_id, detail} of items) {
+    let team = detail.parts.flatMap(p => p.movesets)
+      .map(ms => toSet(ms, dex))
+      .filter(s => s.moves?.length);
     if (team.length !== (validator.ruleTable?.maxTeamSize ?? 6)) continue;
     try {
       team = clean(dex, validator, team);
     } catch (e) {
-      console.error(`Failed to parse team from text (${url})\n`, e);
+      const url = `${Analyses.URL}${gen}/teams/${short_id}/${detail.slug}/`;
+      console.error(`Failed to parse team from dex (${url})\n`, e);
       continue;
     }
 
-    let author = undefined;
-    // There's really no consistency with respect to distinguishing the author from the team name
-    // but we make a best-effort attempt to do so
-    const m = BY.exec(name);
-    if (m) {
-      name = m[1];
-      author = m[2] ?? m[3] ?? m[4] ?? m[5] ?? m[6];
+    let name = detail.name?.trim() || undefined;
+    let author = detail.by?.length
+      ? detail.by.map(b => b.username).join(', ')
+      : undefined;
+    if (name && !author) {
+      // There's really no consistency with respect to distinguishing the author from the team name
+      // but we make a best-effort attempt to do so
+      const m = BY.exec(name);
+      if (m) {
+        name = m[1];
+        author = m[2] ?? m[3] ?? m[4] ?? m[5] ?? m[6];
+      }
     }
 
     const key = JSON.stringify(team);
@@ -250,6 +304,34 @@ async function scrapeArchive(dex, format, url, existing) {
   }
 
   return teams;
+}
+
+function toSet(ms, dex) {
+  // Match the property insertion order of Team.import so JSON.stringify deduplication matches
+  const set = {
+    name: '',
+    species: ms.pokemon,
+    gender: ms.gender && ms.gender !== 'DC' ? ms.gender : '',
+  };
+  const item = ms.items[0];
+  if (item && item !== 'No Item') set.item = item;
+  if (ms.abilities[0]) set.ability = ms.abilities[0];
+  if (ms.levels[0]) set.level = ms.levels[0];
+  if (ms.shiny) set.shiny = true;
+  if (ms.happiness !== null && ms.happiness !== undefined) set.happiness = ms.happiness;
+  if (ms.teratypes[0]) set.teraType = ms.teratypes[0];
+  const base = dex.gen >= 3 ? 0 : 252;
+  if (ms.evconfigs[0] && Object.values(ms.evconfigs[0]).some(v => v !== base)) {
+    set.evs = {...ms.evconfigs[0]};
+  }
+  if (ms.natures[0]) set.nature = ms.natures[0];
+  if (ms.ivconfigs[0] && Object.values(ms.ivconfigs[0]).some(v => v !== 31)) {
+    set.ivs = {...ms.ivconfigs[0]};
+  }
+  set.moves = ms.moveslots
+    .filter(s => s.length)
+    .map(s => s[0].type ? `${s[0].move} ${s[0].type}` : s[0].move);
+  return set;
 }
 
 async function scrapeThread(dex, format, url) {
